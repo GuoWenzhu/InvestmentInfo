@@ -11688,6 +11688,226 @@
    "first_collected_at": "2026-11-26T00:04:51+00:00",
    "issue_id": "01a21527-50c8-7d94-a0f3-c3a17064d7f4",
    "disposition": "investor_official_verification"
+  },
+  {
+   "url": "https://sifted.eu/articles/exclusive-starforge-fundraise-nuclear-fusion-reactors",
+   "canonical_url": "https://sifted.eu/articles/exclusive-starforge-fundraise-nuclear-fusion-reactors",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "accepted_event_evidence",
+   "event_id": "starforge-20261126-equity"
+  },
+  {
+   "url": "https://www.firstmomentum.vc/insights/making-fusion-cheap-why-we-incubated-starforge",
+   "canonical_url": "https://www.firstmomentum.vc/insights/making-fusion-cheap-why-we-incubated-starforge",
+   "source_id": "company_official",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "investor_official_verification",
+   "event_id": "starforge-20261126-equity"
+  },
+  {
+   "url": "https://starforge-energy.notion.site/press-kit",
+   "canonical_url": "https://starforge-energy.notion.site/press-kit",
+   "source_id": "company_official",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "official_pr_verification",
+   "event_id": "starforge-20261126-equity"
+  },
+  {
+   "url": "https://www.starforge.energy/",
+   "canonical_url": "https://www.starforge.energy/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "official_domain_verification",
+   "event_id": "starforge-20261126-equity"
+  },
+  {
+   "url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
+   "canonical_url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_opinion"
+  },
+  {
+   "url": "https://sifted.eu/articles/europe-neolab-live-up-to-hype/",
+   "canonical_url": "https://sifted.eu/articles/europe-neolab-live-up-to-hype/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_directory_analysis"
+  },
+  {
+   "url": "https://sifted.eu/articles/ramp-europe-expansion-interview/",
+   "canonical_url": "https://sifted.eu/articles/ramp-europe-expansion-interview/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_opinion_interview"
+  },
+  {
+   "url": "https://sifted.eu/articles/conduct-ceo-on-building-an-ai-operating-system-for-enterprise-it-teams/",
+   "canonical_url": "https://sifted.eu/articles/conduct-ceo-on-building-an-ai-operating-system-for-enterprise-it-teams/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_opinion_interview"
+  },
+  {
+   "url": "https://sifted.eu/articles/the-skinner-shah-award-for-journalism/",
+   "canonical_url": "https://sifted.eu/articles/the-skinner-shah-award-for-journalism/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_internal"
+  },
+  {
+   "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
+   "canonical_url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_unconfirmed_talks"
+  },
+  {
+   "url": "https://sifted.eu/articles/goldfish-slush-100-winners/",
+   "canonical_url": "https://sifted.eu/articles/goldfish-slush-100-winners/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_directory"
+  },
+  {
+   "url": "https://sifted.eu/articles/bolt-markus-villig-ceo-interview-europe/",
+   "canonical_url": "https://sifted.eu/articles/bolt-markus-villig-ceo-interview-europe/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_opinion_interview"
+  },
+  {
+   "url": "https://sifted.eu/articles/anthropic-monzo-tom-blomfield-quits/",
+   "canonical_url": "https://sifted.eu/articles/anthropic-monzo-tom-blomfield-quits/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_personnel"
+  },
+  {
+   "url": "https://sifted.eu/articles/proxima-fusion-ceo-ai-bubble-japan-supply-chain/",
+   "canonical_url": "https://sifted.eu/articles/proxima-fusion-ceo-ai-bubble-japan-supply-chain/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_opinion"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "canonical_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+   "canonical_url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+   "canonical_url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+   "canonical_url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+   "canonical_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "canonical_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "canonical_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "canonical_url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "canonical_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-29T00:04:03+00:00",
+   "last_collected_at": "2026-11-29T00:04:03+00:00",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "disposition": "excluded_not_financing"
   }
  ],
  "_meta": {

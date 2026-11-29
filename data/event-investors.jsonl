@@ -885,3 +885,10 @@
 {"event_id": "lute-20261125-equity", "investor_id": "borusan-ventures", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["lute-official-1", "lute-otb-1"]}
 {"event_id": "lute-20261125-equity", "investor_id": "ff-venture-capital", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["lute-official-1", "lute-otb-1"]}
 {"event_id": "lute-20261125-equity", "investor_id": "naval-ravikant", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["lute-official-1", "lute-otb-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "aenu", "role": "co_lead", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "first-momentum-ventures", "role": "co_lead", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "auxxo", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "kvanted", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "silicon-roundabout-ventures", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "unternehmertum-funding-for-innovators", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "starforge-20261126-equity", "investor_id": "arcas", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}

@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+ "issue_identifier": "TECH-174",
+ "collected_at": "2026-11-29T00:04:03+00:00",
+ "window_start": "2026-11-26T00:04:51+00:00",
+ "window_end": "2026-11-29T00:04:03+00:00",
+ "window_note": "11-27与11-28无运行记录（无对应Issue），本窗自上轮window_end延长至72小时覆盖调度缺口；8启用入口全窗扫描无遗漏证据。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，最大16886B）；窗内（≥11-26T00:04Z）新增10条全部非融资排除留痕：11-26五条（Nvidia暂停东南亚芯片出货、Alice Huang间谍报道、X家长控制、iPhone Duo评测、GTA VI效率评论）+11-28五条（伊朗Starlink报道、Anthropic否认Claude sabotage、OpenAI反诉Apple、Rival女子体育App上线=产品发布无融资事实、Sakana AI CEO专访=观点）；11-25条目上轮已处理不重复计。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条，9728B）；窗内新增11条：Starforge €6.6M pre-seed独家入账（正文页AWS WAF仅Cookie声明可读，经领投方First Momentum官网博客+官方press kit+官网starforge.energy三方核验，同Lute先例）；ElevenLabs \"$33bn估值融资谈判中（reports say）\"=未确认传闻按Muse先例排除留痕；其余9条排除（venture feudalism观点、neolabs分析、Ramp专访、Conduct CEO专访、Skinner-Shah奖=内部、Goldfish Slush百强=目录、Bolt CEO观点、Blomfield离职Anthropic=人事、Proxima Fusion CEO观点）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（119KB）连续2次可达；窗内零新增（feed最新为11-25两条观点，上轮已处理）；主页核验Nov21-27周榜仍未发布（主页周榜组件仍为11-20 \"$400M For Neurotech Leads\"），连续缺位留痕下轮复核。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200（550KB）；53条/news链接与上轮一致，文档序最新仍11-23 Marlowe公告；零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；最新仍Vol.37（2026.11.24，上轮已处理），无Vol.38；页面其余条目日期≤2026.11.18均已在档；零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "200（174KB，浏览器头直连成功）；仍Q3 2026 Venture Monitor口径；季度统计不生成离散事件。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态（250KB）；连续47个成功采集日零产出（降级处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-11-29T00:04:03+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "Starforge事件核验链：官网starforge.energy 200（www跳转，官方域名落定）→领投方firstmomentum.vc博客全文200核验（co-led oversubscribed €6.6m pre-seed）→官方press kit（starforge-energy.notion.site）200但正文JS渲染直采受限，字段经检索快照+TNW/EU-Startups/Vestbee三方印证；7家机构名单落定（AENU/FM领投，Auxxo/Kvanted/SRV/UFFI/Arcas参投）。"
+  }
+ ]
+}

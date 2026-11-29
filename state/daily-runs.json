@@ -881,6 +881,22 @@
    "report_path": "reports/2026-11-26-daily.md",
    "publication_comment_id": "01a2152c-f026-71ba-ae05-6bfa7d8cc4c6",
    "publication_note": "已交付Issue评论并附日报/追踪附件（2026-11-26T00:11Z）；同Issue不重复发布。窗口内新增1笔：Lute $20M pre-seed+seed合并公告（OTB+FORWARD.one联合领投seed、Credo+Seedcamp领投pre-seed，lute.one+otb.vc双官方核验、域名当日落定，跨轮累计口径exact、round=multiple）；0更正0回补；8启用源全部成功（CBN上轮SSL故障本轮恢复）；主提交c2d6da5已推送，回执提交随后。"
+  },
+  {
+   "date": "2026-11-29",
+   "run_key": "2026-11-29",
+   "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
+   "issue_identifier": "TECH-174",
+   "event_ids": [
+    "starforge-20261126-equity"
+   ],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-11-26T00:04:51+00:00",
+   "window_end": "2026-11-29T00:04:03+00:00",
+   "report_path": "reports/2026-11-29-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。窗口缺口：11-27/11-28无运行记录，本窗延长72小时覆盖。"
   }
  ]
 }

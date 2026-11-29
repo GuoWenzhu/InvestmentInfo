@@ -629,3 +629,8 @@
 {"investor_id": "borusan-ventures", "name": "Borusan Ventures", "aliases": [], "parent_id": null}
 {"investor_id": "ff-venture-capital", "name": "ff Venture Capital", "aliases": ["ffVC"], "parent_id": null}
 {"investor_id": "naval-ravikant", "name": "Naval Ravikant（个人天使投资人，AngelList联合创始人）", "aliases": [], "parent_id": null}
+{"investor_id": "aenu", "name": "AENU", "aliases": [], "parent_id": null}
+{"investor_id": "auxxo", "name": "Auxxo", "aliases": ["Auxxo Female Catalyst Fund"], "parent_id": null}
+{"investor_id": "silicon-roundabout-ventures", "name": "Silicon Roundabout Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "unternehmertum-funding-for-innovators", "name": "UnternehmerTUM Funding for Innovators", "aliases": ["UFFI"], "parent_id": null}
+{"investor_id": "arcas", "name": "Arcas", "aliases": [], "parent_id": null}
