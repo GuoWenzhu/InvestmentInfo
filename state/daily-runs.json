@@ -891,12 +891,12 @@
     "starforge-20261126-equity"
    ],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-11-26T00:04:51+00:00",
    "window_end": "2026-11-29T00:04:03+00:00",
    "report_path": "reports/2026-11-29-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。窗口缺口：11-27/11-28无运行记录，本窗延长72小时覆盖。"
+   "publication_comment_id": "01a2249f-59ab-762b-80cf-35ed7498f336",
+   "publication_note": "已交付Issue评论并附日报/追踪附件（2026-11-29T00:05:52Z）；同Issue不重复发布。窗口内新增1笔：Starforge €6.6M pre-seed（AENU+First Momentum联合领投，慕尼黑工厂化聚变堆，starforge.energy官方域名当日落定，Sifted独家正文WAF拦截经领投方博客+官方press kit三方核验）；ElevenLabs $33bn谈判传闻按先例排除；0更正0回补；窗口延长72小时覆盖11-27/11-28无运行缺口，8入口全部成功（CBN Nov21-27周榜连续2轮缺位留痕）；主提交ba7204a已推送，回执提交随后。"
   }
  ]
 }
