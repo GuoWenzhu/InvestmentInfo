@@ -634,3 +634,6 @@
 {"investor_id": "silicon-roundabout-ventures", "name": "Silicon Roundabout Ventures", "aliases": [], "parent_id": null}
 {"investor_id": "unternehmertum-funding-for-innovators", "name": "UnternehmerTUM Funding for Innovators", "aliases": ["UFFI"], "parent_id": null}
 {"investor_id": "arcas", "name": "Arcas", "aliases": [], "parent_id": null}
+{"investor_id": "adia", "name": "Abu Dhabi Investment Authority（ADIA，经未具名子公司参投）", "aliases": ["ADIA"], "parent_id": null}
+{"investor_id": "stargazer-fund", "name": "Stargazer Fund", "aliases": [], "parent_id": null}
+{"investor_id": "all-in-capital", "name": "All In Capital", "aliases": [], "parent_id": null}

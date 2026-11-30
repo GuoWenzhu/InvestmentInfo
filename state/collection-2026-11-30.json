@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+ "issue_identifier": "TECH-177",
+ "collected_at": "2026-11-30T00:02:30+00:00",
+ "window_start": "2026-11-28T00:00:29Z",
+ "window_end": "2026-11-30T00:00:29Z",
+ "window_note": "标准48小时窗口；11-27/11-28缺口已由上轮（TECH-174）72小时窗覆盖，无重复。8启用入口全窗扫描。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，lastBuild 2026-11-30T00:00Z）；窗内新增11条：Astrobase $75M Series A独家入账（Peak XV领投，官网域名核验+业务交叉，融资字段暂单一来源中置信）；11-29九条非融资排除（可穿戴特稿/约会录音评论/newsletter分析/WLFI代币/QuietOn评测/Cadillac评测/Mobility newsletter/Rocket关停留痕/礼品指南）；11-28五条上轮已处理；11-26条目窗外。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；最新条目仍2026-11-27 10:58（venture feudalism/neolabs/Ramp专访/Conduct专访，上轮已处理）；窗内（≥11-28T00:00Z）零新增。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuild 2026-11-25 15:05Z，无更新）；最新两条11-25观点上轮已处理；主页核验周榜组件仍为11-20 Neurotech榜，Nov21-27周榜连续第3轮缺位留痕下轮复核。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；文档序最新仍11-23 Marlowe公告，条目与上轮一致；零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；新增名录类条目\"21家启明创投投资企业入选36氪WISE2026年度企业系列名册\"（目录收录非融资，排除留痕）；周报仍Vol.37（2026.11.24，已处理），无Vol.38；零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "200（浏览器头直连）；仍Q3 2026 Venture Monitor（美元VC deal value $515.8B、AI占82.7%等季度口径）；季度统计不生成离散事件。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续48个成功采集日零产出（降级处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-11-30T00:02:30+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "Astrobase核验链：astrobase.in 200官方域名落定（主体名Astrobase Space Technologies；Everest 800kN FFSC液氧甲烷/班加罗尔制造+安得拉邦测试场与TC报道一致）→官网/news页200但截至采集时点无Series A公告（最新2026-11-12设施公告）→融资字段暂TC独家单一来源，事件中置信留审。"
+  }
+ ]
+}

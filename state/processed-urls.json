@@ -11908,6 +11908,128 @@
    "last_collected_at": "2026-11-29T00:04:03+00:00",
    "issue_id": "01a2249a-78f2-70b4-9e5e-ff34306a0265",
    "disposition": "excluded_not_financing"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "accepted_event_evidence",
+   "event_id": "astrobase-20261130-equity"
+  },
+  {
+   "url": "https://www.astrobase.in/",
+   "canonical_url": "https://www.astrobase.in/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "domain_verification",
+   "note": "官方域名核验200；业务事实（Everest 800kN FFSC液氧甲烷/班加罗尔制造+安得拉邦测试场）与TC报道交叉一致；无融资公告",
+   "event_id": "astrobase-20261130-equity"
+  },
+  {
+   "url": "https://www.astrobase.in/news",
+   "canonical_url": "https://www.astrobase.in/news",
+   "source_id": "company_official",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "official_no_announcement_note",
+   "note": "官网新闻页最新为2026-11-12设施扩张公告（360英亩/₹800 crore）；截至采集时点无Series A融资公告，融资字段不被官方来源覆盖",
+   "event_id": "astrobase-20261130-equity"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "可穿戴技术特稿（xpanceo等产品进展），无新融资事实"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "AI应用评论/轶事，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "行业分析（Substack/beehiiv），非离散融资事件"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "WLFI代币行情，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "产品评测，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "汽车评测，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "Mobility newsletter聚合，无新增离散融资事实"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "关停新闻（Accel/Salesforce Ventures支持，投资方取消拟议轮），负向事件非新融资，留痕"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+   "canonical_url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-11-30T00:02:30+00:00",
+   "last_collected_at": "2026-11-30T00:02:30+00:00",
+   "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
+   "disposition": "excluded_not_financing",
+   "note": "礼品指南，非融资"
   }
  ],
  "_meta": {

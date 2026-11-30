@@ -892,3 +892,7 @@
 {"event_id": "starforge-20261126-equity", "investor_id": "silicon-roundabout-ventures", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
 {"event_id": "starforge-20261126-equity", "investor_id": "unternehmertum-funding-for-innovators", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
 {"event_id": "starforge-20261126-equity", "investor_id": "arcas", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["starforge-sifted-1", "starforge-fm-1", "starforge-presskit-1"]}
+{"event_id": "astrobase-20261130-equity", "investor_id": "peak-xv-partners", "role": "lead", "investment_amount": null, "currency": "UNK", "evidence_ids": ["astrobase-tc-1"]}
+{"event_id": "astrobase-20261130-equity", "investor_id": "adia", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["astrobase-tc-1"]}
+{"event_id": "astrobase-20261130-equity", "investor_id": "stargazer-fund", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["astrobase-tc-1"]}
+{"event_id": "astrobase-20261130-equity", "investor_id": "all-in-capital", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["astrobase-tc-1"]}
