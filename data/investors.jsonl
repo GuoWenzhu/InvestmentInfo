@@ -637,3 +637,15 @@
 {"investor_id": "adia", "name": "Abu Dhabi Investment Authority（ADIA，经未具名子公司参投）", "aliases": ["ADIA"], "parent_id": null}
 {"investor_id": "stargazer-fund", "name": "Stargazer Fund", "aliases": [], "parent_id": null}
 {"investor_id": "all-in-capital", "name": "All In Capital", "aliases": [], "parent_id": null}
+{"investor_id": "arm", "name": "Arm（战略投资方）", "aliases": ["Arm Holdings"], "parent_id": null}
+{"investor_id": "verdict-capital", "name": "Verdict Capital（2026年由前General Catalyst合伙人Niko Bonatsos与企业家Michael Fertik共同创立）", "aliases": [], "parent_id": null}
+{"investor_id": "planet-first-partners", "name": "Planet First Partners（成长期股权/影响力投资机构，Riverlane Series D领投方）", "aliases": [], "parent_id": null}
+{"investor_id": "rigetti-computing", "name": "Rigetti Computing（纳斯达克上市全栈量子-经典计算公司，本轮出资$15M获少数股权，据其官方公告）", "aliases": ["Rigetti"], "parent_id": null}
+{"investor_id": "fidelity-international", "name": "Fidelity International（代表若干基金参投）", "aliases": ["Fidelity"], "parent_id": null}
+{"investor_id": "ten-eleven-ventures", "name": "Ten Eleven Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "railpen", "name": "Railpen（约£36bn铁路养老金计划管理人）", "aliases": [], "parent_id": null}
+{"investor_id": "liberty-global", "name": "Liberty Global", "aliases": [], "parent_id": null}
+{"investor_id": "future-planet-capital", "name": "Future Planet Capital", "aliases": [], "parent_id": null}
+{"investor_id": "cambridge-innovation-capital", "name": "Cambridge Innovation Capital（CIC，Riverlane现有投资方，2019年起多轮支持）", "aliases": ["CIC"], "parent_id": null}
+{"investor_id": "etf-partners", "name": "ETF Partners（现有投资方，本轮继续参投）", "aliases": [], "parent_id": null}
+{"investor_id": "paeonia-group", "name": "Paeonia Group（现有投资方，本轮继续参投）", "aliases": [], "parent_id": null}

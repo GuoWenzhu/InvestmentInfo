@@ -913,6 +913,24 @@
    "report_path": "reports/2026-11-30-daily.md",
    "publication_comment_id": "01a229c4-fe6a-7d95-b998-8eb6138030bd",
    "publication_note": "已交付Issue评论并附日报/采集日志/追踪附件（2026-11-30T00:05:05Z）；同Issue不重复发布。窗口内新增1笔：astrobase-20261130-equity（Astrobase $75M Series A，Peak XV领投，TC独家+官方域名核验，中置信留审）；Rocket关停负向事件留痕排除；0更正0回补；8入口全部成功（CBN Nov21-27周榜连续第3轮缺位留痕）；主提交ed42e8b已推送，回执提交随后。"
+  },
+  {
+   "date": "2026-12-01",
+   "run_key": "2026-12-01",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "issue_identifier": "TECH-180",
+   "event_ids": [
+    "riverlane-20261130-equity",
+    "nuvacore-20261130-equity",
+    "caelus-space-20261130-equity"
+   ],
+   "revision": 1,
+   "status": "publishing",
+   "window_start": "2026-11-30T00:00:29Z",
+   "window_end": "2026-12-01T00:07:00Z",
+   "report_path": "reports/2026-12-01-daily.md",
+   "publication_comment_id": null,
+   "publication_note": null
   }
  ]
 }

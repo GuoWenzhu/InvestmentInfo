@@ -12030,13 +12030,293 @@
    "issue_id": "01a229c0-c57b-7e69-98e0-150b7b63af40",
    "disposition": "excluded_not_financing",
    "note": "礼品指南，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "accepted_event_evidence",
+   "note": "事件入账nuvacore-20261130-equity"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "accepted_event_evidence",
+   "note": "事件入账caelus-space-20261130-equity"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "Allstate系统中断安全事故续报，负向事件非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "礼品指南"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_opinion",
+   "note": "AI政策表态"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "公司治理报道"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "AI能力报道"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_personnel",
+   "note": "裁员负向事件非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "安全事件"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "科学研究进展"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "政策变动"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "合规/运营"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "产品评测"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "产品/政策"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "调查报道"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "供应链澄清"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "产品功能"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "内容合作非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "产品功能"
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "canonical_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "产品发布"
+  },
+  {
+   "url": "https://sifted.eu/articles/exclusive-aria-legal-battle/",
+   "canonical_url": "https://sifted.eu/articles/exclusive-aria-legal-battle/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_not_financing",
+   "note": "ARIA承包商法律纠纷独家，非融资"
+  },
+  {
+   "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
+   "canonical_url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "accepted_event_evidence",
+   "note": "事件入账riverlane-20261130-equity（正文WAF 403，官方公告链核验）"
+  },
+  {
+   "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
+   "canonical_url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_opinion",
+   "note": "观点/科普"
+  },
+  {
+   "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+   "canonical_url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "excluded_opinion_interview",
+   "note": "MadronaMatt McIlwain企业AI支出访谈，机构观点非融资"
+  },
+  {
+   "url": "https://nuvacore.ai/",
+   "canonical_url": "https://nuvacore.ai/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "official_domain_verification",
+   "note": "nuvacore-20261130-equity官方域名核验200+首页确认raise over $200M Series A"
+  },
+  {
+   "url": "https://www.cic.vc/portfolio-company-riverlane-has-received-a-140-million-investment-to-deepen-its-global-lead-in-qec-technology/",
+   "canonical_url": "https://www.cic.vc/portfolio-company-riverlane-has-received-a-140-million-investment-to-deepen-its-global-lead-in-qec-technology/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "investor_official_verification",
+   "note": "Riverlane Series D领投方链官方公告全文200核验"
+  },
+  {
+   "url": "https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d",
+   "canonical_url": "https://www.riverlane.com/press-release/riverlane-raises-140-million-series-d",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "official_pr_verification",
+   "note": "Riverlane官方新闻稿URL（官网直连403，存在性经CIC/多渠道交叉确认）"
+  },
+  {
+   "url": "https://caelus.space/",
+   "canonical_url": "https://caelus.space/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-01T00:06:55+00:00",
+   "last_collected_at": "2026-12-01T00:06:55+00:00",
+   "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+   "disposition": "official_domain_verification",
+   "note": "caelus-space-20261130-equity官方域名核验200（业务一致，无融资公告）"
   }
  ],
  "_meta": {
-  "last_updated": "2026-11-26T00:04:51+00:00",
-  "issue_id": "01a21527-50c8-7d94-a0f3-c3a17064d7f4",
-  "total": 1027,
-  "last_issue": "TECH-164",
-  "last_updated_at": "2026-11-26T00:04:51+00:00"
+  "last_updated": "2026-12-01T00:07:16+00:00",
+  "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+  "total": 1091,
+  "last_issue": "TECH-180",
+  "last_updated_at": "2026-12-01T00:07:16+00:00"
  }
 }

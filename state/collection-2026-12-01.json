@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
+ "issue_identifier": "TECH-180",
+ "collected_at": "2026-12-01T00:06:55+00:00",
+ "window_start": "2026-11-30T00:00:29Z",
+ "window_end": "2026-12-01T00:07:00Z",
+ "window_note": "标准48小时窗口，与上轮（TECH-177）window_end无缝衔接。8启用入口全窗扫描。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，lastBuild 2026-11-30T23:57Z，条目全部11-30 13:47-23:27Z窗内）；窗内新增2笔：Nuvacore >$200M Series A（Coatue领投，官网nuvacore.ai首页官方确认raise over $200M Series A→官方公告+媒体双源高置信）+ Caelus Space $3M pre-seed（Verdict Capital独投，官网业务核验一致无融资公告→单一来源中置信留审）；17条非融资排除（Allstate中断/Automattic裁员为负向事件留痕）；Nuvacore文内d-Matrix $5B谈判传闻（The Information转述）按未确认谈判先例排除留痕。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；窗内新增3条：Riverlane $140M Series D独家入账（正文AWS WAF 403与Starforge先例同型→CIC官方公告全文200+官网新闻稿多渠道交叉核验，高置信）+2条非融资排除（ARIA法律纠纷独家/AI数学观点文）；11-27四条上轮已处理。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed经抓取工具200读取（curl直连403 Cloudflare'Just a moment'，连续第1轮直连受限但替代入口可达计成功）；窗内新增1条11-30 Madrona访谈排除（机构观点非融资）；Nov21-27周榜（The Week's 10 Biggest）连续第4轮在feed缺位——本轮经naming文内链接回查确认链接指向的是10-23旧Tenstorrent榜，非缺位周榜，覆盖缺口继续留痕。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；文档序最新仍11-23 Marlowe公告（另有11-19等更早条目），与上轮一致；零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；新闻列表与上轮一致（最新仍WISE2026名录条目+曜影医疗投资企业新闻+周报Vol.37 2026.11.24），无Vol.38、无新融资条目；零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "curl直连403（Cloudflare）连续第1轮，抓取工具替代入口200可达计成功；仍Q3 2026 Venture Monitor（页面modified 2026-10-08，美元VC deal value $515.8B、AI占82.7%等季度口径）；季度统计不生成离散事件。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态（29 unicorns/$318B market cap等静态口径）；连续49个成功采集日零产出（降级处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-01T00:06:55+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "三事件核验链：Nuvacore——nuvacore.ai 200官方域名落定，首页横幅官方确认融资事实（\"NUVACORE to raise over $200M Series A\"）→官方公告+媒体双源高置信（领投方/Arm/估值暂TC单一来源留核）；Riverlane——riverlane.com全站直连403（curl+抓取工具均拦），官方新闻稿URL存在性经CIC官方公告全文200+Businesswire/Rigetti GNW/SEC 8-K/Telegraph多渠道交叉确认，event高置信，官网原文待可达补核；Caelus Space——caelus.space 200官方域名落定，业务定位与TC一致但无融资公告，融资字段单一来源中置信留审。"
+  }
+ ]
+}
