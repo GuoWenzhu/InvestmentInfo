@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+ "issue_identifier": "TECH-186",
+ "collected_at": "2026-12-03T00:12:43+00:00",
+ "window_start": "2026-12-01T00:07:00Z",
+ "window_end": "2026-12-03T00:12:43+00:00",
+ "window_note": "标准48小时窗口，与上轮（TECH-180）window_end无缝衔接；2026-12-02无运行记录（无当日Issue），本窗实际覆盖约48.1小时。8启用入口扫描：7入口可达（CBN双入口403失败留痕）。TC 12-01条目已滚出feed，经日期归档页（/2026/12/01/）回补扫描，回补发现6笔窗内事件（Khosla/Eon/Aries/Soket/Pure/FoodMarble）并补齐Planet A的TC独家证据，避免覆盖缺口。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，全部12-02窗内：Apple iPhone Duo缺货至Spotify Wrapped等）；12-01条目已滚出feed→日期归档页（https://techcrunch.com/2026/12/01/）200回补扫描。窗内合计新增10笔：Discovery Loop $1.2B seed（官方博客+TC+Axios/Reuters，高置信）、Aries Global $500M非稀释增长融资（官方newsroom+TC，高置信）、Eon $250M Series E @$7B（官方博客+Georgian官方+TC/Axios，高置信）、Khosla Ventures三基金$6.2B目标（SEC EDGAR官方原文+TC，高置信，目标不入账）、Planet A €200M Fund II（TC独家+Sifted，高置信）、Ora $75M跨轮（官方博客+Bessemer官方+TC，高置信）、Soket AI $27M seed（官方+Bajaj官方+TC/Moneycontrol，高置信，约78%为政府算力支持口径）、Pure $12.5M Series A（a16z官方+PRNewswire官方稿+TC，高置信）、FoodMarble $8.9M Series A（Businesswire官方稿+SOSV官方+TC，高置信）、Bolt收购Bird/Spin部分市场运营（联合官方新闻稿+TC，金额未披露，proposed，高置信）。排除留痕：Jio×Accenture $480M企业合资（非初创融资）、Flock裁员28%（负向事件）、Character.AI $10M数据资产出售（破产处置非融资）、其余20余条产品/政策/安全动态非融资。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条，lastBuild 12-02T23:59Z）。窗内新增4笔：Reonic €40M Series B（独家；官方新闻页+TNW/YPOG多方核验，高置信）、Sunrise Robotics $40M Series A（独家；Atomico官方+Balnord官方+官网核验，高置信）、Initiativ €4M seed（独家；公司新闻稿+tech.eu多方核验，高置信）、Planet A €200M Fund II（与TC交叉同日，Sifted口径'closed'关账，高置信）。正文4篇AWS WAF 403（Starforge/Riverlane先例同型）→官方/投资方/公司新闻稿+官方域名替代核验链。排除留痕：Devotion AI Labs团队披露（无融资）、'UK seed investors消失'分析文、VCs对英国国防融资观点文、11篇Belgian startups名录（目录）、Hoxton法律纠纷、ARIA承包商诉讼（法律）、Most in-demand startups（目录）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "network_failure",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "curl直连403 Cloudflare（连续第2轮）且抓取工具本轮亦403——首次双入口同时失败。按report-health口径记真实失败（连续第1轮），替代入口失败即无可用入口；窗内CBN不可采样（The Week's 10 Biggest Rounds等周榜依赖项缺口扩大留痕）。连续失败计数1/3（连续3次且替代入口失败才转观察）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；窗内新增1笔：Mint Security Series A公告（2026-12-01）——Accel官方公告+DTC领投方官方公告双核验，事件事实高置信；分项金额官方未披露（媒体称$27M留核不入账），Accel领投角色为媒体口径官方未证实→role记participant。上轮最新仍11-23 Marlowe。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；新增启明周报Vol.38（2026.12.2，窗内）全文200核验：智谱GLM-5.4、阶跃星辰Step 5、优必选Walker S3、生数Motubrain 2.0、北芯生命LotosPFA欧盟MDR、阶梯医疗Nature Communications、鼎科医疗CE MDR、康诺思腾智利首台装机、大晓机器人ACE-ViDiHand2、无问芯穹Uni3Sim开源——全部产品/认证/研发动态，零融资事实；另曜影医疗投资企业新闻条目与上轮一致。零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "curl直连200（上轮403后恢复，连续可达计数重置+1）；仍Q3 2026 Venture Monitor季度统计页，季度口径不生成离散事件。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态（29 unicorns/$318B market cap等静态口径）；连续第50个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-03T00:12:43+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "14事件核验链：Discovery Loop（官方博客discoveryloop.com）、Aries（官方newsroom全文200）、Eon（官方博客+Georgian官方）、Khosla（SEC EDGAR官方原文×2+官方域名）、Planet A（官方域名+新授权口径）、Ora（官方博客+Bessemer官方）、Sunrise Robotics（Atomico官方+Balnord官方+官网sunriserobotics.co）、Reonic（官方新闻页全文200）、Soket AI（官方新闻页+Bajaj官方稿）、Mint Security（Accel官方+DTC官方+mint.security域名）、Pure（a16z官方+PRNewswire官方稿+collectpure.com）、FoodMarble（Businesswire官方稿+SOSV官方+foodmarble.com）、Initiativ（公司新闻稿+initiativ.io官方域名）、Bolt收购（联合官方新闻稿+bolt.eu）。全链无付费墙绕过、无订阅采购。"
+  }
+ ]
+}

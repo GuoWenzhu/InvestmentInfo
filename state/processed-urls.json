@@ -12310,13 +12310,503 @@
    "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
    "disposition": "official_domain_verification",
    "note": "caelus-space-20261130-equity官方域名核验200（业务一致，无融资公告）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "feed_gap_backfill",
+   "note": "12-01条目已滚出feed，经日期归档页回补扫描200（覆盖缺口修复留痕）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "canonical_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "discovery-loop-20261202-equity发现源，全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "aries-global-20261201-debt发现源，全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "eon-20261201-equity发现源，全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "khosla-ventures-20261201-fund发现源（12-01归档回补），全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "canonical_url": "https://techcrunch.com/2026/12/02/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "planet-a-20261202-fund发现源（12-02 feed），全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "canonical_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "ora-20261202-equity发现源，全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "soket-ai-20261201-equity发现源（12-01归档回补），全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "pure-20261201-equity发现源（12-01归档回补），全文200；URL slug 13-million与官方稿$12.5M不一致留痕"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "foodmarble-20261201-equity发现源（12-01归档回补），全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+   "canonical_url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "bolt-birdspin-20261202-acquisition发现源，全文200"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "canonical_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "excluded_not_financing",
+   "note": "Jio×Accenture $480M企业合资（各出资$240M）——企业间JV设立，非初创企业融资，排除留痕"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+   "canonical_url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "excluded_negative_event",
+   "note": "Flock裁员28%——负向事件留痕，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "canonical_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "excluded_not_financing",
+   "note": "Character.AI $10M用户数据资产出售——破产资产处置，非融资，排除留痕"
+  },
+  {
+   "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital",
+   "canonical_url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "waf_403_alternate_verified",
+   "note": "正文AWS WAF 403（Starforge/Riverlane先例同型）→官方新闻页+TNW/YPOG多方核验替代"
+  },
+  {
+   "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics",
+   "canonical_url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "waf_403_alternate_verified",
+   "note": "正文WAF 403→Atomico官方+Balnord官方+官网核验替代"
+  },
+  {
+   "url": "https://sifted.eu/articles/initiativ-e4m-seed",
+   "canonical_url": "https://sifted.eu/articles/initiativ-e4m-seed",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "waf_403_alternate_verified",
+   "note": "正文WAF 403→公司新闻稿（Finexternal）+tech.eu/fintech.global多方+官方域名核验替代"
+  },
+  {
+   "url": "https://sifted.eu/articles/planet-a-second-fund-200m",
+   "canonical_url": "https://sifted.eu/articles/planet-a-second-fund-200m",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "waf_403_alternate_verified",
+   "note": "正文WAF 403→TC+TNW/EU-Startups多源+官方域名核验替代"
+  },
+  {
+   "url": "https://sifted.eu/articles/devotion-labs-founding-team",
+   "canonical_url": "https://sifted.eu/articles/devotion-labs-founding-team",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "excluded_not_financing",
+   "note": "Devotion AI Labs创始团队披露（ex-DeepMind/Meta科学家加入）——无融资披露，排除留痕"
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol38-2026122",
+   "canonical_url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol38-2026122",
+   "source_id": "qiming",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "article_full_text",
+   "note": "Vol.38全文200：智谱GLM-5.4/阶跃星辰Step 5/优必选Walker S3/生数Motubrain 2.0/北芯生命/阶梯医疗/鼎科医疗/康诺思腾/大晓机器人/无问芯穹——全部产品发布/认证/研发动态，零融资事实"
+  },
+  {
+   "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+   "canonical_url": "https://www.discoveryloop.com/blog/our-seed-round/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "discovery-loop官方博客（官方域名+搜索引擎快照核验）"
+  },
+  {
+   "url": "https://www.aries.global/newsroom/aries-global-general-catalyst",
+   "canonical_url": "https://www.aries.global/newsroom/aries-global-general-catalyst",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "官方newsroom全文核验200"
+  },
+  {
+   "url": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+   "canonical_url": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "官方博客全文核验200"
+  },
+  {
+   "url": "https://georgian.io/posts/why-georgian-invested-in-eon-again",
+   "canonical_url": "https://georgian.io/posts/why-georgian-invested-in-eon-again",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "Georgian领投方官方公告：明确Series E与$7B估值"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2166110/000216611026000001/0002166110-26-000001.txt",
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/2166110/000216611026000001/0002166110-26-000001.txt",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "regulatory_filing_verification",
+   "note": "SEC EDGAR Form D官方原文（KV X $4B，2026-11-30）"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/2166182/000216618226000001/0002166182-26-000001.txt",
+   "canonical_url": "https://www.sec.gov/Archives/edgar/data/2166182/000216618226000001/0002166182-26-000001.txt",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "regulatory_filing_verification",
+   "note": "SEC EDGAR Form D官方原文（KV Opportunity IV，2026-11-30）"
+  },
+  {
+   "url": "https://planet-a.com/",
+   "canonical_url": "https://planet-a.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200；首页dateModified 12-01与新授权口径一致"
+  },
+  {
+   "url": "https://ora.ai/blog/we-raised-75m",
+   "canonical_url": "https://ora.ai/blog/we-raised-75m",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "官方博客全文核验"
+  },
+  {
+   "url": "https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet",
+   "canonical_url": "https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "Bessemer领投方官方公告"
+  },
+  {
+   "url": "https://atomico.com/insights/our-investment-in-sunrise-robotics-building-intelligent-robots-for-the-factory-floor",
+   "canonical_url": "https://atomico.com/insights/our-investment-in-sunrise-robotics-building-intelligent-robots-for-the-factory-floor",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "Atomico领投方官方投资洞察"
+  },
+  {
+   "url": "https://www.balnord.vc/article/sunrise-robotics-raises-40-million-series-a-to-scale-intelligent-robotics-across-european-manufacturing",
+   "canonical_url": "https://www.balnord.vc/article/sunrise-robotics-raises-40-million-series-a-to-scale-intelligent-robotics-across-european-manufacturing",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "Balnord参投方官方公告"
+  },
+  {
+   "url": "https://sunriserobotics.co/",
+   "canonical_url": "https://sunriserobotics.co/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200（sunriserobotics.co）"
+  },
+  {
+   "url": "https://reonic.com/en-gb/news/reonic-raises-40-million-series-b/",
+   "canonical_url": "https://reonic.com/en-gb/news/reonic-raises-40-million-series-b/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "官方新闻页全文核验200"
+  },
+  {
+   "url": "https://soket.ai/news/eka-1-launch-and-seed-round",
+   "canonical_url": "https://soket.ai/news/eka-1-launch-and-seed-round",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "官方新闻页全文核验200"
+  },
+  {
+   "url": "https://www.aboutbajajfinserv.com/bfl/press-release/fy-2026-27/Bajaj_Finserv_Intelligence_invests_in_Soket_AI",
+   "canonical_url": "https://www.aboutbajajfinserv.com/bfl/press-release/fy-2026-27/Bajaj_Finserv_Intelligence_invests_in_Soket_AI",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "Bajaj Finserv投资方官方新闻稿"
+  },
+  {
+   "url": "https://www.accel.com/news/securing-software-that-makes-its-own-choices-mint-security-s-series-a",
+   "canonical_url": "https://www.accel.com/news/securing-software-that-makes-its-own-choices-mint-security-s-series-a",
+   "source_id": "accel",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "Accel官方公告全文核验200（分项金额未披露）"
+  },
+  {
+   "url": "https://www.delltechnologiescapital.com/resources/dtc-leads-mint-security-series-a",
+   "canonical_url": "https://www.delltechnologiescapital.com/resources/dtc-leads-mint-security-series-a",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "DTC领投方官方公告核验200：led Series A、累计$35M"
+  },
+  {
+   "url": "https://www.mint.security/",
+   "canonical_url": "https://www.mint.security/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200"
+  },
+  {
+   "url": "https://a16z.com/announcement/investing-in-pure/",
+   "canonical_url": "https://a16z.com/announcement/investing-in-pure/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "a16z领投方官方公告"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/pure-announces-12-5-million-series-a-led-by-andreessen-horowitz-as-marketplace-passes-1-billion-in-transactions-302953426.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/pure-announces-12-5-million-series-a-led-by-andreessen-horowitz-as-marketplace-passes-1-billion-in-transactions-302953426.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "公司官方新闻稿（PRNewswire分发）"
+  },
+  {
+   "url": "https://www.collectpure.com/",
+   "canonical_url": "https://www.collectpure.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261201806111/en/FoodMarble-Raises-%248.9-Million-to-Scale-Its-Gut-Sensing-Platform-Across-US-Gastroenterology",
+   "canonical_url": "https://www.businesswire.com/news/home/20261201806111/en/FoodMarble-Raises-%248.9-Million-to-Scale-Its-Gut-Sensing-Platform-Across-US-Gastroenterology",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "公司官方新闻稿（Businesswire分发）：co-led Kharis+Bramble"
+  },
+  {
+   "url": "https://sosv.com/foodmarble-raises-8-9m-to-use-breath-tests-ai-to-decode-the-gut-microbiome/",
+   "canonical_url": "https://sosv.com/foodmarble-raises-8-9m-to-use-breath-tests-ai-to-decode-the-gut-microbiome/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "investor_official_verification",
+   "note": "SOSV现有投资方官方博客：确认Kirin等投资方名单"
+  },
+  {
+   "url": "https://www.foodmarble.com/",
+   "canonical_url": "https://www.foodmarble.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200"
+  },
+  {
+   "url": "https://www.finextra.com/pressarticle/111830/initiativ-raises-4m-to-challenge-global-commodities-exchanges",
+   "canonical_url": "https://www.finextra.com/pressarticle/111830/initiativ-raises-4m-to-challenge-global-commodities-exchanges",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "公司新闻稿（Finextra External发布）：ISAI led oversubscribed、Vireo co-led"
+  },
+  {
+   "url": "https://initiativ.io",
+   "canonical_url": "https://initiativ.io",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200（'EU Carbon Trading Platform | Initiativ'；initiativ.com为无关页面留痕）"
+  },
+  {
+   "url": "https://www.newswire.com/newsroom/en/transportation/bolt-plans-to-expand-its-global-micromobility-footprint-by-acquiring-bird-and-spin-operati-1548222",
+   "canonical_url": "https://www.newswire.com/newsroom/en/transportation/bolt-plans-to-expand-its-global-micromobility-footprint-by-acquiring-bird-and-spin-operati-1548222",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_pr_verification",
+   "note": "Bolt/Bird/Spin联合官方新闻稿（Newswire 12-02 08:53EST）"
+  },
+  {
+   "url": "https://bolt.eu/en/",
+   "canonical_url": "https://bolt.eu/en/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "收购方官方域名200"
+  },
+  {
+   "url": "https://www.khoslaventures.com/",
+   "canonical_url": "https://www.khoslaventures.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-03T00:12:43+00:00",
+   "last_collected_at": "2026-12-03T00:12:43+00:00",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "disposition": "official_domain_verification",
+   "note": "官方域名200"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-01T00:07:16+00:00",
-  "issue_id": "01a22ee7-1f2b-749c-86a2-e06f43ae742c",
-  "total": 1091,
-  "last_issue": "TECH-180",
-  "last_updated_at": "2026-12-01T00:07:16+00:00"
+  "last_updated": "2026-12-03T00:12:43+00:00",
+  "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+  "total": 1140,
+  "last_issue": "TECH-186",
+  "last_updated_at": "2026-12-03T00:12:43+00:00"
  }
 }

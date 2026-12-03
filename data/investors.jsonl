@@ -649,3 +649,25 @@
 {"investor_id": "cambridge-innovation-capital", "name": "Cambridge Innovation Capital（CIC，Riverlane现有投资方，2019年起多轮支持）", "aliases": ["CIC"], "parent_id": null}
 {"investor_id": "etf-partners", "name": "ETF Partners（现有投资方，本轮继续参投）", "aliases": [], "parent_id": null}
 {"investor_id": "paeonia-group", "name": "Paeonia Group（现有投资方，本轮继续参投）", "aliases": [], "parent_id": null}
+{"investor_id": "radical-ventures", "name": "Radical Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "alphabet", "name": "Alphabet（Google母公司，战略参投）", "aliases": ["Google"], "parent_id": null}
+{"investor_id": "index-ventures", "name": "Index Ventures", "aliases": ["Index"], "parent_id": null}
+{"investor_id": "lightspeed", "name": "Lightspeed Venture Partners", "aliases": ["Lightspeed"], "parent_id": null}
+{"investor_id": "lazard-elaia-capital", "name": "Lazard Elaia Capital（LEC）", "aliases": ["Lazard Elaia"], "parent_id": null}
+{"investor_id": "acton-capital", "name": "Acton Capital", "aliases": [], "parent_id": null}
+{"investor_id": "rabo-investments", "name": "Rabo Investments", "aliases": [], "parent_id": null}
+{"investor_id": "balnord", "name": "Balnord", "aliases": [], "parent_id": null}
+{"investor_id": "vireo-ventures", "name": "Vireo Ventures（能源科技基金）", "aliases": [], "parent_id": null}
+{"investor_id": "kima-ventures", "name": "Kima Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "etablissements-peugeot-freres", "name": "Établissements Peugeot Frères（标致家族投资载体，1st Kind）", "aliases": ["1st Kind"], "parent_id": null}
+{"investor_id": "indiaai-mission", "name": "IndiaAI Mission（印度MeitY国家AI计划，本轮约$21M支持以算力/存储资源形式为主）", "aliases": ["MeitY IndiaAI"], "parent_id": null}
+{"investor_id": "bajaj-finserv", "name": "Bajaj Finserv（经Finserv Intelligence出资约$2M）", "aliases": ["Finserv Intelligence"], "parent_id": null}
+{"investor_id": "pennant-technologies", "name": "Pennant Technologies（Bajaj Finance参股公司，约$2M）", "aliases": [], "parent_id": null}
+{"investor_id": "finvolve", "name": "Finvolve", "aliases": [], "parent_id": null}
+{"investor_id": "india-accelerator", "name": "India Accelerator", "aliases": [], "parent_id": null}
+{"investor_id": "dell-technologies-capital", "name": "Dell Technologies Capital（DTC）", "aliases": ["DTC"], "parent_id": null}
+{"investor_id": "kharis-capital", "name": "Kharis Capital（经Kharis Fund出资）", "aliases": ["Kharis Fund"], "parent_id": null}
+{"investor_id": "bramble-investments", "name": "Bramble Investments（食品科技VC）", "aliases": ["Bramble"], "parent_id": null}
+{"investor_id": "pixel-perfect-ventures", "name": "Pixel Perfect Ventures（本轮新投资方）", "aliases": ["PPV"], "parent_id": null}
+{"investor_id": "kirin", "name": "Kirin（现有投资方）", "aliases": [], "parent_id": null}
+{"investor_id": "ludlow-ventures", "name": "Ludlow Ventures", "aliases": [], "parent_id": null}

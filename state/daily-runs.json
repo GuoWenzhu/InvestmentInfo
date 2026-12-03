@@ -931,6 +931,35 @@
    "report_path": "reports/2026-12-01-daily.md",
    "publication_comment_id": "01a22eef-59f2-7b2c-a036-241bf8838954",
    "publication_note": "已交付Issue评论并附日报/采集日志/追踪附件（2026-12-01T00:09:34+00:00）；同Issue不重复发布。窗口内新增3笔：Riverlane $140M Series D（Planet First领投，NVIDIA/AMD Ventures/Rigetti等参投，Sifted独家正文WAF拦截经CIC官方公告全文+官网新闻稿多渠道核验，高置信，英国新晋量子独角兽）；Nuvacore >$200M Series A（range下界口径，Coatue领投/Arm战略投资为TC口径，官网首页官方确认融资事实→双源高置信，Nuvia原班人马通用CPU）；Caelus Space $3M pre-seed（Verdict Capital独投，TC独家+官网业务核验，中置信留审）；d-Matrix $5B谈判传闻按先例排除；0更正0回补；8入口全部成功（CBN/NVCA直连403经替代入口可达计成功；CBN周榜连续第4轮缺位；Techstars连续49日零产出待授权）；主提交ba4b13d已推送，回执提交随后。"
+  },
+  {
+   "date": "2026-12-03",
+   "run_key": "2026-12-03",
+   "issue_id": "01a23933-bdd8-70aa-83e3-5ae03bbf969b",
+   "issue_identifier": "TECH-186",
+   "event_ids": [
+    "discovery-loop-20261202-equity",
+    "aries-global-20261201-debt",
+    "eon-20261201-equity",
+    "khosla-ventures-20261201-fund",
+    "planet-a-20261202-fund",
+    "ora-20261202-equity",
+    "sunrise-robotics-20261201-equity",
+    "reonic-20261201-equity",
+    "soket-ai-20261201-equity",
+    "mint-security-20261201-equity",
+    "pure-20261201-equity",
+    "foodmarble-20261201-equity",
+    "initiativ-20261202-equity",
+    "bolt-birdspin-20261202-acquisition"
+   ],
+   "revision": 1,
+   "status": "report_ready",
+   "window_start": "2026-12-01T00:07:00Z",
+   "window_end": "2026-12-03T00:12:43+00:00",
+   "report_path": "reports/2026-12-03-daily.md",
+   "publication_comment_id": "",
+   "publication_note": "窗口内新增14笔（equity 10+debt 1+fundraising 2+acquisition 1；其中mint-security金额官方未披露留空、khosla目标口径不入账、bolt并购金额未披露）：Discovery Loop $1.2B seed（Jeff Dean，Radical+Khosla联合领投）、Aries Global $500M非稀释增长融资（GC CVF）、Eon $250M Series E @$7B（Georgian领投）、Khosla Ventures $6.2B三基金Form D目标（不入账）、Planet A €200M Fund II关账、Ora $75M跨轮、Sunrise Robotics $40M Series A（Atomico领投）、Reonic €40M Series B（LEC领投）、Soket AI $27M seed（IndiaAI Mission领投，约78%为算力支持）、Mint Security Series A（DTC领投，金额留空）、Pure $12.5M Series A（a16z领投）、FoodMarble $8.9M Series A（Kharis+Bramble联合领投）、Initiativ €4M seed（ISAI+Vireo联合领投）、Bolt收购Bird/Spin部分市场运营（金额未披露，proposed）。简报正文取10笔（按金额与显著性），另4笔一行列出。0更正0回补；12-02无运行记录，本窗无缝衔接TECH-180。TC 12-01 feed滚动缺口经归档页回补；CBN双入口403首轮失败（1/3）。"
   }
  ]
 }
