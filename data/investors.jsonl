@@ -671,3 +671,20 @@
 {"investor_id": "pixel-perfect-ventures", "name": "Pixel Perfect Ventures（本轮新投资方）", "aliases": ["PPV"], "parent_id": null}
 {"investor_id": "kirin", "name": "Kirin（现有投资方）", "aliases": [], "parent_id": null}
 {"investor_id": "ludlow-ventures", "name": "Ludlow Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "01a", "name": "01A", "aliases": ["01 Advisors"], "parent_id": null}
+{"investor_id": "bond", "name": "BOND", "aliases": [], "parent_id": null}
+{"investor_id": "diffusion", "name": "Diffusion", "aliases": [], "parent_id": null}
+{"investor_id": "headline", "name": "Headline", "aliases": [], "parent_id": null}
+{"investor_id": "macquarie-capital-venture-capital", "name": "Macquarie Capital Venture Capital", "aliases": [], "parent_id": null}
+{"investor_id": "vsquared", "name": "Vsquared Ventures", "aliases": ["Vsquared"], "parent_id": null}
+{"investor_id": "balderton", "name": "Balderton Capital", "aliases": ["Balderton"], "parent_id": null}
+{"investor_id": "logos", "name": "Logos", "aliases": [], "parent_id": null}
+{"investor_id": "201", "name": "201", "aliases": ["201（原文机构名，主体细节留核）"], "parent_id": null}
+{"investor_id": "tech4planet", "name": "Tech4Planet", "aliases": [], "parent_id": null}
+{"investor_id": "cdp-venture-capital", "name": "CDP Venture Capital", "aliases": [], "parent_id": null}
+{"investor_id": "2100", "name": "2100", "aliases": ["2100（原文机构名，主体细节留核）"], "parent_id": null}
+{"investor_id": "vento", "name": "Vento", "aliases": [], "parent_id": null}
+{"investor_id": "entropy-industrial", "name": "Entropy Industrial", "aliases": [], "parent_id": null}
+{"investor_id": "project-a", "name": "Project A", "aliases": [], "parent_id": null}
+{"investor_id": "earthling-vc", "name": "Earthling VC", "aliases": [], "parent_id": null}
+{"investor_id": "felix-capital", "name": "Felix Capital", "aliases": [], "parent_id": null}

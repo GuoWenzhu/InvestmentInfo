@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a23e5a-3e9d-7cb1-96dc-ec1c40a0334f",
+ "issue_identifier": "TECH-189",
+ "collected_at": "2026-12-04T00:15:00+00:00",
+ "window_start": "2026-12-03T00:12:43Z",
+ "window_end": "2026-12-04T00:15:00+00:00",
+ "window_note": "标准48小时窗口，与上轮（TECH-186）window_end无缝衔接。8启用入口扫描：7入口可达（CBN连续第2轮双入口403，真实失败计数2/3）。TC feed 20条全为12-03（14:20Z起）→12-03日期归档页回补修复滚动缺口（00:12Z-14:20Z发布条目），回补捕获Flo-Elektra并购与Automattic-Miles并购（官方ma.tt post日期标记12-02太平洋口径）及Inertia/TerraWave/Dew/Ford排除项。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，全部12-03T14:20Z起）；12-03凌晨条目已滚出feed→日期归档页（https://techcrunch.com/2026/12/03/）200回补扫描（上轮12-01回补流程延续为本轮固定动作）。窗内合计5笔：Baseten $3B Series G @$30B（官方博客16:01Z+TC，高置信）、Cognition >$3B @$78B（官方博客12:00Z+TC，高置信，官方口径五家'led by'→co_lead）、Aikido $370M Series C @$4B（官方博客+TC，高置信）、Flo收购Elektra Health（PRNewswire/BusinessWire官方稿+TC归档回补，金额未披露，10月已交割，高置信）、Automattic收购Miles（ma.tt官方+TC归档回补，金额未披露，高置信）。排除留痕：Vinted €16bn谈判传闻（Bloomberg源，公司拒评——ElevenLabs先例）、Inertia $450M累计历史口径、TerraWave无融资事实、Dew产品发布、其余政治/产品/消费类约12条。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条，窗内新增12-03批次7条）。窗内新增2笔：Suprema €25M seed（Vsquared+Balderton共同领投；Sifted独家正文WAF 403→Tech.eu/FinSMEs/StartupItalia三源一致+Vsquared官网News页登载，高置信）、Gondor Industries £1.4M/$1.8M pre-seed（Project A领投；Sifted独家正文403仅dek可见+4家二级媒体一致、无官方一手——中置信留审）。排除留痕：Vinted €16bn（谈判传闻）、'70家VC电邮欺骗'安全研究、biotech/robotics行业分析、CFO赞助内容。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "network_failure",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "curl直连403 Cloudflare且抓取工具(news.crunchbase.com/首页)亦403——连续第2轮双入口同时失败。按report-health口径记真实失败（连续失败2/3；连续3次且替代入口失败才转观察——下轮若再失败将触发转性讨论）。窗内CBN不可采样（全球周榜/大额轮次面板缺口扩大留痕）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新仍为2026-12-01 Mint Security Series A（上轮已录）；窗内零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；最新仍为Vol.38周报（2026.12.2，上轮已全文核验零融资事实）+清科VENTURE50奖项条目（目录/奖项不生成融资事件）+启明观点（T4）；窗内零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "curl直连200（连续可达3）；仍Q3 2026 Venture Monitor季度统计（截至9月），不生成离散事件。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第51个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-04T00:15:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "5事件官方核验链全成功：Baseten官方博客（baseten.co，datePublished JSON-LD）、Cognition官方博客（cognition.com）、Aikido官方博客（aikido.dev）、Flo官方新闻稿（PRNewswire/BusinessWire双wire）、Automattic官方博客（ma.tt+官方feed）；投资方官方：Vsquared官网News页登载Suprema公告。辅助多源：Tech.eu/FinSMEs/StartupItalia（Suprema）、Startup.eu/Dealroom/Startupmag/Soapbox（Gondor）、Healthcare Dive（Flo交割口径）。全链无付费墙绕过；Sifted正文持续WAF 403按先例替代核验。Balderton newsroom curl 403（未作为失败入口计数——非清单入口，仅核验尝试）；gondor.industries DNS失败；projecta.com/news 404。"
+  }
+ ]
+}

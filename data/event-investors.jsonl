@@ -955,3 +955,49 @@
 {"event_id": "initiativ-20261202-equity", "investor_id": "vireo-ventures", "role": "co_lead", "investment_amount": null, "currency": "UNK", "evidence_ids": ["initiativ-sifted-1", "initiativ-pr-1"]}
 {"event_id": "initiativ-20261202-equity", "investor_id": "kima-ventures", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["initiativ-sifted-1", "initiativ-pr-1"]}
 {"event_id": "initiativ-20261202-equity", "investor_id": "etablissements-peugeot-freres", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["initiativ-sifted-1", "initiativ-pr-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "sands-capital", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "altimeter", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "battery-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "blackbird", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "bond", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "capitalg", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "conviction", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "d-e-shaw-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "diffusion", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "durable-capital-partners", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "general-atlantic", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "greylock-partners", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "ivp", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "nvidia", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "sapphire-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "sound-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "south-park-commons", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "spark-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "wcm-investment-management", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "wellington-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "baseten-20261203-equity", "investor_id": "01a", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["baseten-official-1", "baseten-tc-1"]}
+{"event_id": "cognition-20261203-equity", "investor_id": "founders-fund", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cognition-official-1", "cognition-tc-1"]}
+{"event_id": "cognition-20261203-equity", "investor_id": "general-catalyst", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cognition-official-1", "cognition-tc-1"]}
+{"event_id": "cognition-20261203-equity", "investor_id": "lightspeed", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cognition-official-1", "cognition-tc-1"]}
+{"event_id": "cognition-20261203-equity", "investor_id": "khosla-ventures", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cognition-official-1", "cognition-tc-1"]}
+{"event_id": "cognition-20261203-equity", "investor_id": "avenir-growth", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cognition-official-1", "cognition-tc-1"]}
+{"event_id": "aikido-20261203-equity", "investor_id": "psg-equity", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["aikido-official-1", "aikido-tc-1"]}
+{"event_id": "aikido-20261203-equity", "investor_id": "adia", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["aikido-official-1", "aikido-tc-1"]}
+{"event_id": "aikido-20261203-equity", "investor_id": "ontario-teachers-pension-plan", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["aikido-official-1", "aikido-tc-1"]}
+{"event_id": "aikido-20261203-equity", "investor_id": "headline", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["aikido-official-1", "aikido-tc-1"]}
+{"event_id": "aikido-20261203-equity", "investor_id": "macquarie-capital-venture-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["aikido-official-1", "aikido-tc-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "vsquared", "role": "co_lead", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "balderton", "role": "co_lead", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "logos", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "201", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "tech4planet", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "cdp-venture-capital", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "2100", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "united-ventures", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "connect-ventures", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "vento", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "suprema-20261203-equity", "investor_id": "entropy-industrial", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["suprema-sifted-1", "suprema-vsquared-1", "suprema-media-x-1"]}
+{"event_id": "gondor-20261203-equity", "investor_id": "project-a", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
+{"event_id": "gondor-20261203-equity", "investor_id": "earthling-vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
+{"event_id": "gondor-20261203-equity", "investor_id": "felix-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
+{"event_id": "gondor-20261203-equity", "investor_id": "prototype-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
