@@ -960,6 +960,28 @@
    "report_path": "reports/2026-12-03-daily.md",
    "publication_comment_id": "01a23942-80c9-7601-ae9c-7448b34c95c2",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-03T00:2xZ，comment 01a23942-80c9-7601-ae9c-7448b34c95c2）；同Issue不重复发布。窗口内新增14笔（equity 10+debt 1+fundraising 2+acquisition 1），正文10笔+另录4笔；公司融资披露金额合计≥$21.1亿+€4400万；0更正0回补；标准48小时窗口（2026-12-01T00:07:00Z-2026-12-03T00:12:43Z）无缝衔接TECH-180。CBN双入口403首轮失败（1/3）；TC 12-01归档页回补修复feed滚动缺口；main提交ce71fdc已推送。"
+  },
+  {
+   "date": "2026-12-04",
+   "run_key": "2026-12-04",
+   "issue_id": "01a23e5a-3e9d-7cb1-96dc-ec1c40a0334f",
+   "issue_identifier": "TECH-189",
+   "event_ids": [
+    "baseten-20261203-equity",
+    "cognition-20261203-equity",
+    "aikido-20261203-equity",
+    "suprema-20261203-equity",
+    "gondor-20261203-equity",
+    "flo-elektra-20261203-acquisition",
+    "automattic-miles-20261203-acquisition"
+   ],
+   "revision": 1,
+   "status": "delivered",
+   "window_start": "2026-12-03T00:12:43Z",
+   "window_end": "2026-12-04T00:15:00+00:00",
+   "report_path": "reports/2026-12-04-daily.md",
+   "publication_comment_id": "01a23e65-ac12-7d12-b2c1-151fa45e88f0",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-04T00:13:00Z，comment 01a23e65-ac12-7d12-b2c1-151fa45e88f0）；同Issue不重复发布。窗口内新增7笔（equity 5+acquisition 2，披露日2026-12-03）：Baseten $3B Series G @$30B（Sands+Altimeter co_lead，官方+TC高置信，距Series F仅6个月）、Cognition >$3B @$78B（官方口径五家led by→co_lead留核，run-rate $900M→$1.4B，高置信）、Aikido $370M Series C @$4B（PSG Equity领投+ADIA/TVG/Headline/Macquarie，官方+TC高置信；11-21同估值Sifted报道此前excluded_not_event由官方公告取代留痕）、Suprema €25M seed（Vsquared+Balderton co_lead，Sifted独家403→Tech.eu/FinSMEs/StartupItalia+Vsquared官网替代链高置信）、Gondor £1.4M/$1.8M pre-seed（Project A领投，无官方一手→中置信留审）、Flo收购Elektra Health（未披露，10月交割，PRNewswire/BusinessWire+TC高置信）、Automattic收购Miles（未披露，ma.tt+TC高置信）；公司融资披露金额合计≥$63.7亿+€2500万，0更正0回补；标准48小时窗口无缝衔接TECH-186。TC 12-03归档页回补捕获两笔并购（feed滚动缺口修复固定化）；CBN连续第2轮双入口403（失败2/3，下轮再失败触发转性讨论）；8入口7可达（Accel/启明/NVCA/Techstars零新增，Techstars连续51日零产出待授权）；main提交ddc2587已推送（ssh.github.com:443），回执提交随后。"
   }
  ]
 }
