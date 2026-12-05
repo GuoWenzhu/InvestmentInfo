@@ -688,3 +688,15 @@
 {"investor_id": "project-a", "name": "Project A", "aliases": [], "parent_id": null}
 {"investor_id": "earthling-vc", "name": "Earthling VC", "aliases": [], "parent_id": null}
 {"investor_id": "felix-capital", "name": "Felix Capital", "aliases": [], "parent_id": null}
+{"investor_id": "livemode", "name": "LiveMode", "aliases": ["LiveMode（CazéTV母公司）"], "parent_id": null}
+{"investor_id": "daphni", "name": "Daphni", "aliases": ["Daphni（法国VC）"], "parent_id": null}
+{"investor_id": "alex-zubillaga", "name": "Alex Zubillaga（个人）", "aliases": [], "parent_id": null}
+{"investor_id": "big-bets", "name": "Big Bets", "aliases": [], "parent_id": null}
+{"investor_id": "norte-ventures", "name": "Norte Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "maya-capital", "name": "MAYA Capital", "aliases": [], "parent_id": null}
+{"investor_id": "alter-vc", "name": "Alter VC", "aliases": [], "parent_id": null}
+{"investor_id": "valutia", "name": "Valutia", "aliases": [], "parent_id": null}
+{"investor_id": "onevc", "name": "OneVC", "aliases": [], "parent_id": null}
+{"investor_id": "paros-ventures", "name": "Paros Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "a16z-scout-fund", "name": "a16z Scout Fund", "aliases": [], "parent_id": "a16z"}
+{"investor_id": "hypersphere-ventures", "name": "Hypersphere Ventures", "aliases": [], "parent_id": null}

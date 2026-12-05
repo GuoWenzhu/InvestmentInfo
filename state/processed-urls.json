@@ -13442,13 +13442,217 @@
    "event_id": null,
    "status": "scanned_no_event",
    "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/feed/",
+   "canonical_url": "https://techcrunch.com/feed/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/",
+   "canonical_url": "https://techcrunch.com/2026/12/04/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "canonical_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": "t-rowe-price-20261203-fund",
+   "status": "accepted_event",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+   "canonical_url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "reason": "Tech Zity维尔纽斯园区开幕（房地产/园区项目，无融资事件）；文中再次提及Vinted $17.3B估值谈判传闻——传闻继续排除（与11-21 Vinted €16bn留痕同源性质）",
+   "revision": 1
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": "t-rowe-price-20261203-fund",
+   "status": "accepted_event",
+   "revision": 1
+  },
+  {
+   "url": "https://www.troweprice.com/en/us/press/2026/press-release--t--rowe-price-closes-late-stage-venture-and-growt",
+   "canonical_url": "https://www.troweprice.com/en/us/press/2026/press-release--t--rowe-price-closes-late-stage-venture-and-growt",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": "t-rowe-price-20261203-fund",
+   "status": "official_domain_verification",
+   "revision": 1
+  },
+  {
+   "url": "https://sifted.eu/feed",
+   "canonical_url": "https://sifted.eu/feed",
+   "source_id": "sifted",
+   "first_collected_at": "2026-10-15T00:30:00+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 2
+  },
+  {
+   "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise",
+   "canonical_url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": "aries-global-20261201-debt",
+   "status": "supplementary_evidence",
+   "reason": "后续报道（'its $500m raise this week'=12-01同一笔GC CVF融资），无新融资事实；正文WAF 403，标题/导语经RSS+搜索索引核验；补证据不重复计入新增",
+   "revision": 1
+  },
+  {
+   "url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
+   "canonical_url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "reason": "Dawn Capital取消下支基金募集计划+部分投资人离职——机构动态（非募集完成、非公司融资、非退出）；正文Pro会员墙+站点WAF 403，标题/导语经RSS+搜索索引核验；作为欧洲B2B软件一级市场供给端负向信号在日报覆盖说明留痕",
+   "revision": 1
+  },
+  {
+   "url": "https://news.crunchbase.com/feed/",
+   "canonical_url": "https://news.crunchbase.com/feed/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 1
+  },
+  {
+   "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+   "canonical_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": "fly-media-20261203-equity",
+   "status": "accepted_event",
+   "revision": 1
+  },
+  {
+   "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+   "canonical_url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "reason": "'Biotech Startup Funding Hits Highest Level In Four Years'——行业统计/趋势文，非离散融资事件",
+   "revision": 1
+  },
+  {
+   "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+   "canonical_url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "reason": "周榜口径覆盖Cognition/Baseten——两事件上轮（TECH-189）已录，无新事实",
+   "revision": 1
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": "fly-media-20261203-equity",
+   "status": "accepted_event",
+   "revision": 1
+  },
+  {
+   "url": "https://www.accel.com/news",
+   "canonical_url": "https://www.accel.com/news",
+   "source_id": "accel",
+   "first_collected_at": "2026-10-24T01:34:19+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 2
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/newsroom",
+   "canonical_url": "https://www.qimingvc.com/cn/newsroom",
+   "source_id": "qiming",
+   "first_collected_at": "2026-10-24T01:34:19+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 2
+  },
+  {
+   "url": "https://www.techstars.com/portfolio",
+   "canonical_url": "https://www.techstars.com/portfolio",
+   "source_id": "techstars",
+   "first_collected_at": "2026-10-24T01:34:19+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "source_entry_reachable",
+   "revision": 2
+  },
+  {
+   "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "source_id": "nvca",
+   "first_collected_at": "2026-12-05T00:04:36+00:00",
+   "last_collected_at": "2026-12-05T00:04:36+00:00",
+   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "event_id": null,
+   "status": "network_failure",
+   "reason": "curl直连403（上轮200连续可达3中断，失败计数重新开始1/3）",
+   "revision": 1
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-04T00:15:00+00:00",
-  "issue_id": "01a23e5a-3e9d-7cb1-96dc-ec1c40a0334f",
-  "total": 1198,
-  "last_issue": "TECH-189",
-  "last_updated_at": "2026-12-04T00:15:00+00:00"
+  "last_updated": "2026-12-05T00:04:36+00:00",
+  "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+  "total": 1216,
+  "last_issue": "TECH-192",
+  "last_updated_at": "2026-12-05T00:04:36+00:00"
  }
 }

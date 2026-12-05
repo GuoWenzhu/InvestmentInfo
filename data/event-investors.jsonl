@@ -1001,3 +1001,16 @@
 {"event_id": "gondor-20261203-equity", "investor_id": "earthling-vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
 {"event_id": "gondor-20261203-equity", "investor_id": "felix-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
 {"event_id": "gondor-20261203-equity", "investor_id": "prototype-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gondor-sifted-1", "gondor-media-x-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "livemode", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "fj-labs", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "daphni", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "alex-zubillaga", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "big-bets", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "norte-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "maya-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "alter-vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "valutia", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "onevc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "paros-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "a16z-scout-fund", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "fly-media-20261203-equity", "investor_id": "hypersphere-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}

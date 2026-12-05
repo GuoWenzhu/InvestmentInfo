@@ -1,0 +1,86 @@
+{
+ "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+ "issue_identifier": "TECH-192",
+ "collected_at": "2026-12-05T00:04:36+00:00",
+ "window_start": "2026-12-04T00:15:00Z",
+ "window_end": "2026-12-05T00:04:36+00:00",
+ "window_note": "标准48小时窗口（2026-12-04T00:15:00Z-2026-12-05T00:04:36Z），与上轮（TECH-189）window_end无缝衔接。8启用入口扫描：7入口可达（NVCA本轮403，失败计数1/3；CBN双入口恢复200，连续失败2/3清零）。窗内新增2笔：t-rowe-price-20261203-fund（TC 12-04T00:38:56Z报道首发触发——官方稿12-03T16:15Z早于TC但在上轮采集时点无启用入口可见，按发现口径窗口内录入）+fly-media-20261203-equity（12-03T14:30Z在上轮窗口内、上轮CBN双入口403漏采→本轮回补historical_backfill=true）；另将Sifted 12-04 Aries后续报道留痕为12-01事件补充证据（无新融资事实）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条）+12-04归档页200回补扫描（与feed一致）。窗内1笔：T. Rowe Price Private Opportunities Fund ~$880M final close（官方PRNewswire稿+troweprice.com press页+TC三链，高置信；基金募集与公司融资分开）。排除留痕：TSMC $100B Arizona（上市公司资本开支）、Yo产品怀旧、OpenAI-Apollo/India税务/permitting bill（政策）、NVIDIA参议院×3（政治）、Goodreads裁员、compute成本与AI indicator（观点）、Lithuania Tech Zity园区开幕（无融资事实；Vinted $17.3B谈判传闻再提及→继续排除）、vibe coding广告化/银行SSN共享/Tesla-SpaceX（非融资）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条，窗内12-04批次5条）。零新事件：Aries Global后续报道（'its $500m raise this week'=12-01已录同一笔GC CVF融资→补证据excluded重复计入）留痕为aries-global-20261201-debt补充证据；Dawn Capital取消下支基金募集+人员离职（机构动态，非募集完成非公司融资→排除留痕，日报覆盖说明留痕供给端负向信号）；排除：neolabs市场观点（T4）、UK growth-stage统计（统计）、13家网络安全初创列表（目录）、CFO赞助内容。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "双入口同轮恢复200（feed 10条+首页200）——连续失败2/3清零，转观察讨论不触发。窗内回补1笔：Fly Media $10M seed（LiveMode领投，12-03T14:30Z独家专访；披露于上轮窗口内但上轮CBN双入口403漏采→historical_backfill=true，官方PRNewswire稿12-03T09:35 ET双源高置信）。排除留痕：biotech融资四年新高统计文、Cognition/Baseten周榜（上轮已录）、11月全球融资统计、Anthropic IPO分析、2027 IPO预测、创始人休假建议。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新仍2026-12-01 Mint Security Series A（已录）；窗内零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；最新仍Vol.38周报（2026.12.2）+启明观点（T4）+清科奖项；窗内零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "network_failure",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "curl直连403（上轮200连续可达3中断，失败1/3）；季度统计源，窗内无离散事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第52个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-05T00:04:36+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "troweprice.com官方press页200核验（与PRNewswire分发稿同文同源）；PRNewswire官方稿×2全文核验（T. Rowe Price基金final close / Fly Media $10M融资轮完整投资方名单）；fly-media公司官网域名未核验（官方稿以PRNewswire分发为口径，留痕）。"
+  }
+ ],
+ "new_events": [
+  "t-rowe-price-20261203-fund",
+  "fly-media-20261203-equity"
+ ],
+ "corrections": [],
+ "backfills": [
+  "fly-media-20261203-equity"
+ ],
+ "supplementary_evidence": [
+  "aries-sifted-followup-1 → aries-global-20261201-debt"
+ ],
+ "exclusions": [
+  "Dawn Capital取消下支基金+人员离职（Sifted独家，机构动态非事件；供给端负向信号留痕）",
+  "Aries Global Sifted后续报道（12-01同一笔$500M，无新融资事实→补充证据）",
+  "Vinted $17.3B估值谈判传闻（TC Lithuania文再提及；传闻排除延续11-21先例）",
+  "TSMC Arizona +$100B（上市公司资本开支）",
+  "Tech Zity维尔纽斯园区开幕（园区项目无融资事实）",
+  "CBN biotech统计文/Cognition-Baseten周榜/11月全球统计/IPO预测（统计与口径文）",
+  "TC政策/政治/观点/裁员/产品类约14条"
+ ]
+}
