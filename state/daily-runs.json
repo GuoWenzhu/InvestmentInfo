@@ -993,12 +993,12 @@
     "fly-media-20261203-equity"
    ],
    "revision": 1,
-   "status": "in_progress",
+   "status": "delivered",
    "window_start": "2026-12-04T00:15:00Z",
    "window_end": "2026-12-05T00:04:36+00:00",
    "report_path": "reports/2026-12-05-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "采集与校验完成，报告发布中"
+   "publication_comment_id": "01a24387-8463-7091-82b1-b7e99c7b2e43",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-05T00:08:04Z，comment 01a24387-8463-7091-82b1-b7e99c7b2e43）；同Issue不重复发布。窗口内新增2笔：t-rowe-price-20261203-fund（T. Rowe Price Private Opportunities Fund LP final close约$880M，首支晚期专门基金超募，官方PRNewswire+troweprice.com press页+TC三链，高置信；TC报道12-04T00:38:56Z本窗首发触发，官方稿12-03T16:15Z在窗内）；fly-media-20261203-equity（Fly Media $10M seed，LiveMode领投+12家参投含a16z Scout Fund，官方PRNewswire+CBN独家双源高置信；披露12-03T14:30Z在上轮窗口内、上轮CBN双入口403漏采→本轮feed恢复回补historical_backfill=true）。Aries Sifted 12-04后续报道留痕为12-01事件补充证据（无新融资事实）；0更正0重复计数。标准48小时窗口（2026-12-04T00:15:00Z-2026-12-05T00:04:36Z）无缝衔接TECH-189。CBN双入口同轮恢复200（失败计数2/3清零）；NVCA 403（失败1/3）；Dawn Capital取消下支基金排除留痕（供给端负向信号）；main提交6cd23fa已推送（ssh.github.com:443），回执提交随后。"
   }
  ]
 }
