@@ -2884,11 +2884,11 @@
    "canonical_url": "https://news.crunchbase.com/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-10-24T01:34:19+00:00",
-   "issue_id": "01a16b35-6e44-7cf7-b5c1-cde3fb1af9fa",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2
   },
   {
    "url": "https://www.techstars.com/portfolio",
@@ -13448,11 +13448,11 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2
   },
   {
    "url": "https://techcrunch.com/2026/12/04/",
@@ -13515,11 +13515,11 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-15T00:30:00+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 2
+   "revision": 3
   },
   {
    "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise",
@@ -13550,11 +13550,11 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2
   },
   {
    "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
@@ -13607,52 +13607,159 @@
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 2
+   "revision": 3
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 2
+   "revision": 3
   },
   {
    "url": "https://www.techstars.com/portfolio",
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 2
+   "revision": 3
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-05T00:04:36+00:00",
-   "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
    "event_id": null,
-   "status": "network_failure",
-   "reason": "curl直连403（上轮200连续可达3中断，失败计数重新开始1/3）",
+   "status": "source_entry_reachable",
+   "reason": "恢复200（Q3 2026 Venture Monitor页面；失败计数1/3清零，连续可达1）",
+   "revision": 2
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "source_entry_reachable",
    "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "canonical_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "OpenAI年化收入~$50B（WSJ sourced）经营数据非融资；再提及未关闭募资缩规模传闻（$30B→~$20B区间，Reuters/FT 12-01）→传闻先例排除"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "Pebble Index 01指环评测，正文全文核验无融资事实"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "安全研究回应，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "平台政策，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "产品评测（上市公司），非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "上市公司治理/政治，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "canonical_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "上市公司SEC文件，非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "canonical_url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-06T00:01:17+00:00",
+   "last_collected_at": "2026-12-06T00:01:17+00:00",
+   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "event_id": null,
+   "status": "scanned_no_event",
+   "revision": 1,
+   "reason": "应用盘点，非融资"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-05T00:04:36+00:00",
-  "issue_id": "01a24380-86f7-71c4-b895-f061176fb7d0",
-  "total": 1216,
-  "last_issue": "TECH-192",
-  "last_updated_at": "2026-12-05T00:04:36+00:00"
+  "last_updated": "2026-12-06T00:01:17+00:00",
+  "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+  "total": 1225,
+  "last_issue": "TECH-196",
+  "last_updated_at": "2026-12-06T00:01:17+00:00"
  }
 }

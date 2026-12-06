@@ -1,0 +1,111 @@
+{
+ "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+ "issue_identifier": "TECH-196",
+ "collected_at": "2026-12-06T00:01:17+00:00",
+ "window_start": "2026-12-05T00:04:36Z",
+ "window_end": "2026-12-06T00:01:17Z",
+ "window_note": "标准48小时窗口（2026-12-05T00:04:36Z-2026-12-06T00:01:17Z），与上轮（TECH-192）window_end无缝衔接。窗内为周六至周日凌晨（12-05周六全天+12-06周日00:00-00:01UTC）。9入口扫描（8源）：全部可达200（NVCA恢复200，失败计数1/3清零，连续可达1；CBN双入口连续第2轮200）。窗内新增0笔、更正0笔：TechCrunch窗内8条（周六日批次）均为产品评测/应用盘点/上市公司治理/平台政策/安全研究/经营数据，逐一留痕排除；Sifted RSS最新12-04T16:00Z、CBN feed最新12-04T18:40Z，窗内零发布；Accel/启明/Techstars/NVCA零新增。零事件窗如实报告，不凑数。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，窗内12-05批次8条）+12-05归档页200（与feed一致，无遗漏）。窗内零融资事件，逐条留痕：OpenAI/Anthropic密码学漏洞（安全研究）、YouTube切断全AI曲目分成（平台政策）、XGIMI投影仪评测（产品）、Jensen Huang 'does not recall'+Nvidia SEC文件（上市公司治理/政治）、Pebble Index 01指环评测（产品，正文已核验无融资事实）、iPhone Duo应用盘点×1、OpenAI年化收入$50B（WSJ sourced经营数据，正文再提及OpenAI募资缩规模传闻：10-22报道$30B@1.25T→12-01 Reuters/FT报道缩至~$20B区间，轮未关闭未官宣→按传闻先例排除留痕）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；最新条目2026-12-04T16:00:53Z（Dawn Capital，上轮已留痕），周六周日窗内零发布。零新事件。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "双入口同轮200（feed 10条+首页200），连续第2轮恢复。feed最新12-04T18:40:01Z周榜（Cognition/Baseten已录事件口径，上轮已留痕），窗内零发布。零新事件。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新仍2026-12-01 Mint Security Series A（已录）；窗内零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；最新仍Vol.38周报（2026.12.2，已核验零融资事实）+启明观点（T4）；窗内零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "curl直连恢复200（Q3 2026 Venture Monitor页面，175KB）；失败计数1/3清零，连续可达1；季度统计源，窗内无离散事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第53个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-06T00:01:17+00:00",
+   "status": "not_executed",
+   "evidence_url": "per_event",
+   "notes": "窗内零事件，无事件核验需求，未执行（不计失败不产出入事件表）。"
+  }
+ ],
+ "new_events": [],
+ "corrections": [],
+ "exclusions": [
+  {
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "reason": "OpenAI年化收入约$50B（WSJ sourced）——经营数据非融资事件；正文再提及OpenAI新募资缩规模（$30B→~$20B区间，Reuters/FT 12-01报道）——轮未关闭未官宣，按传闻先例排除留痕",
+   "status": "excluded_not_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "reason": "Pebble Index 01指环上手评测——产品评测无融资事实（正文全文核验）",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "reason": "OpenAI/Anthropic回应密码学漏洞研究——安全研究非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "reason": "YouTube平台政策——非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+   "reason": "XGIMI投影仪评测——产品评测（上市公司）非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "reason": "NvidiaCEO参议院听证相关——上市公司治理/政治非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "reason": "Nvidia SEC文件——上市公司治理非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "reason": "iPhone Duo应用盘点——应用清单非融资",
+   "status": "scanned_no_event"
+  }
+ ],
+ "coverage_notes": "窗内为周六日（12-05周六+12-06周日凌晨00:00-00:01UTC），披露节奏的周内效应对零事件窗有直接解释力；8源全可达，覆盖面板完整无缺口；中国窗内零覆盖持续（启明零新增，36氪未启用）；上一零事件窗需回溯至更早台账（近几轮均为1-7笔窗）。"
+}
