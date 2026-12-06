@@ -1007,12 +1007,12 @@
    "issue_identifier": "TECH-196",
    "event_ids": [],
    "revision": 1,
-   "status": "report_ready",
+   "status": "delivered",
    "window_start": "2026-12-05T00:04:36Z",
    "window_end": "2026-12-06T00:01:17Z",
    "report_path": "reports/2026-12-06-daily.md",
-   "publication_comment_id": null,
-   "publication_note": null
+   "publication_comment_id": "01a248ab-60dc-77ce-ba97-9130aec55dc2",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-06T00:05:20Z，comment 01a248ab-60dc-77ce-ba97-9130aec55dc2）；同Issue不重复发布。窗口（2026-12-05T00:04:36Z-2026-12-06T00:01:17Z，周六日）零新增零更正：7源全可达（NVCA恢复200计数清零；CBN双入口连续第2轮200），company_official无事件未执行；TC周六日批次8条逐一核验非融资并留痕（含OpenAI年化收入$50B经营数据+未关闭募资缩规模传闻按先例排除）；Sifted/CBN周六日窗内零发布；零事件为成功采集零产出，周内效应为主要解释，不做趋势解读。Techstars连续53日零产出待授权；中国零覆盖持续。data/零变更（累计222笔）；validate通过0疑似重复+7单测OK；processed-urls 1216->1225。main提交f960afc已推送（ssh.github.com:443，随同送达上轮遗留回执9ec6101），回执提交随后。"
   }
  ]
 }
