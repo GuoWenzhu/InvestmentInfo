@@ -700,3 +700,7 @@
 {"investor_id": "paros-ventures", "name": "Paros Ventures", "aliases": [], "parent_id": null}
 {"investor_id": "a16z-scout-fund", "name": "a16z Scout Fund", "aliases": [], "parent_id": "a16z"}
 {"investor_id": "hypersphere-ventures", "name": "Hypersphere Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "scop-venture-capital", "name": "ScOp Venture Capital", "aliases": ["ScOp VC"], "parent_id": null}
+{"investor_id": "haystack", "name": "Haystack", "aliases": ["Haystack VC"], "parent_id": null}
+{"investor_id": "autotech-ventures", "name": "Autotech Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "socium-ventures", "name": "Socium Ventures", "aliases": ["Socium Ventures（Cox Enterprises旗下）"], "parent_id": null}

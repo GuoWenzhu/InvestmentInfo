@@ -1014,3 +1014,15 @@
 {"event_id": "fly-media-20261203-equity", "investor_id": "paros-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
 {"event_id": "fly-media-20261203-equity", "investor_id": "a16z-scout-fund", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
 {"event_id": "fly-media-20261203-equity", "investor_id": "hypersphere-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fly-pr-1", "fly-cbn-1"]}
+{"event_id": "pangram-20261203-equity", "investor_id": "a16z", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["pangram-site-1", "pangram-a16z-1", "pangram-tc-1"]}
+{"event_id": "pangram-20261203-equity", "investor_id": "firstmark", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["pangram-site-1", "pangram-a16z-1", "pangram-tc-1"]}
+{"event_id": "pangram-20261203-equity", "investor_id": "menlo-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["pangram-site-1", "pangram-a16z-1", "pangram-tc-1"]}
+{"event_id": "pangram-20261203-equity", "investor_id": "scop-venture-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["pangram-site-1", "pangram-a16z-1", "pangram-tc-1"]}
+{"event_id": "pangram-20261203-equity", "investor_id": "haystack", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["pangram-site-1", "pangram-a16z-1", "pangram-tc-1"]}
+{"event_id": "augment-20261201-equity", "investor_id": "generation-investment-management", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["augment-site-1", "augment-gen-1", "augment-tc-1"]}
+{"event_id": "augment-20261201-equity", "investor_id": "redpoint-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["augment-site-1", "augment-gen-1", "augment-tc-1"]}
+{"event_id": "augment-20261201-equity", "investor_id": "8vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["augment-site-1", "augment-gen-1", "augment-tc-1"]}
+{"event_id": "augment-20261201-equity", "investor_id": "shopify-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["augment-site-1", "augment-gen-1", "augment-tc-1"]}
+{"event_id": "augment-20261201-equity", "investor_id": "autotech-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["augment-site-1", "augment-gen-1", "augment-tc-1"]}
+{"event_id": "augment-20261201-equity", "investor_id": "socium-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["augment-site-1", "augment-gen-1", "augment-tc-1"]}
+{"event_id": "terrafirma-20261201-equity", "investor_id": "felicis", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["terrafirma-felicis-1", "terrafirma-secondary-1", "terrafirma-tc-1", "terrafirma-site-1"]}

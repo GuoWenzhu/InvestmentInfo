@@ -1,0 +1,135 @@
+{
+ "issue_id": "01a24dcd-2ff8-75d8-921e-70d5e8e0b461",
+ "issue_identifier": "TECH-199",
+ "collected_at": "2026-12-07T00:07:15+00:00",
+ "window_start": "2026-12-06T00:01:17Z",
+ "window_end": "2026-12-07T00:07:15Z",
+ "window_note": "标准48小时窗口（2026-12-06T00:01:17Z-2026-12-07T00:07:15Z），与上轮（TECH-196）window_end无缝衔接。窗内为周日至周一凌晨（12-06周日全天+12-07周一00:00-00:07UTC）。9入口扫描（8源）全部可达200。窗内新增0笔、更正0笔、回补4笔：TC周日内6条逐一全文核验，其中Mobility周报'This week'栏与Pangram CEO专访括注触发4笔此前窗口漏采事件（披露日12-01/12-02/12-03，均回查官方原文核验，historical_backfill=true）；Waymo员工股售谈判传闻排除；Anything关停负向事件排除；Sifted/CBN周六日窗内零发布；Accel/启明/Techstars/NVCA零新增。回补原因：4笔披露当时面板源均无独立报道（货运/建筑/防务垂直由行业媒体与SEC备案首发），TC周报为不定期兜底发现路径——结构性覆盖缺口如实记录。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（14条，窗内12-06批次6条）逐条全文核验：Mobility周报+Pangram访谈2条触发4笔回补（回查官方原文），Anything关停排除，SNL/司法部长谈Nvidia/Spotify Wrapped盘点3条非融资留痕。周报'Other deals'栏另核：Waymo员工股售~$140B谈判（Bloomberg转引未具名人士）按传闻先例排除；PlusAI-T2商业授权协议非融资；Bolt/Bird/Spin为12-02已录事件同文重复叙述，不重复计数。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；最新仍2026-12-04T16:00:53Z（Dawn Capital，已留痕），周六日窗内零发布。零新事件。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "双入口同轮200（feed 10条+首页200），连续第3轮恢复。feed最新12-04T18:40周榜（Cognition/Baseten已录口径），窗内零发布。零新事件。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新仍2026-12-01 Mint Security Series A（aria-label核验，已录）；窗内零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；最新仍Vol.38周报（2026.12.2，已核验）+启明观点（T4）；另见'启明星|30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖'——评选获奖名录非融资，留痕；窗内零新增。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200（Q3 2026 Venture Monitor，175KB）；连续可达2；季度统计源，窗内无离散事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第54个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-07T00:07:15+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "本轮事件核验执行7次官方域名/官方稿核验（pangram.com、a16z.com、goaugment.com、generationim.com、felicis.com、elroyair.com+SEC 8-K、terrafirma.inc），全部200；BusinessWire两条官方稿正文反爬403（标题/导语快照+多源一致替代核验，按sifted替代链先例留痕）。"
+  }
+ ],
+ "new_events": [],
+ "backfills": [
+  {
+   "event_id": "pangram-20261203-equity",
+   "disclosed_date": "2026-12-03",
+   "amount": "$50M Series A led by a16z",
+   "discovery": "TC 12-06专访括注→官方博客+a16z公告核验",
+   "reason": "披露窗（TECH-189）内面板源无独立报道，本轮发现回补"
+  },
+  {
+   "event_id": "augment-20261201-equity",
+   "disclosed_date": "2026-12-01",
+   "amount": "$100M Series B led by Generation",
+   "discovery": "TC Mobility 12-06周报→公司博客+领投方官网核验",
+   "reason": "披露窗（TECH-186）内面板源无独立报道，本轮发现回补"
+  },
+  {
+   "event_id": "terrafirma-20261201-equity",
+   "disclosed_date": "2026-12-01",
+   "amount": "$290M Series B led by Felicis @$2.9B",
+   "discovery": "TC Mobility 12-06周报→领投方博客+BW稿快照+官网域名核验",
+   "reason": "披露窗（TECH-186）内面板源无独立报道，本轮发现回补"
+  },
+  {
+   "event_id": "elroy-air-20261202-acquisition",
+   "disclosed_date": "2026-12-02",
+   "amount": "de-SPAC完成，$800M pre-money（估值不入amount）",
+   "discovery": "TC Mobility 12-06周报→官方新闻稿+SEC 8-K核验",
+   "reason": "披露窗（TECH-186）内面板源无独立报道，本轮发现回补"
+  }
+ ],
+ "corrections": [],
+ "exclusions": [
+  {
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "reason": "Waymo员工股售谈判（'in talks to raise money for an employee share sale that would value the Alphabet-owned company at about $140 billion, Bloomberg reported, citing unnamed sources'）——未确认谈判传闻，按Vinted/d-Matrix先例排除留痕，官方关闭或官宣后再录",
+   "status": "excluded_not_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "reason": "Anything关停AI app builder（12-11停编辑器/2027-01-04停托管/2027-03-04删除资产）——关停负向事件非融资；去年$11M@$100M融资为历史口径；文内提及Rocket关停（拟融资轮流产）为上轮已留痕事件重复叙述",
+   "status": "excluded_not_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "reason": "SNL娱乐小品（Nvidia听证），非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "reason": "司法部长周日访谈（Nvidia刑事调查表态），上市公司治理/政治非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+   "reason": "Spotify Wrapped仿品应用盘点（Amazon/Apple/YouTube/Waymo年度回顾功能），非融资",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/newsroom",
+   "reason": "'启明星|30余家启明创投投资企业荣获清科2026年VENTURE50评选45项大奖'——评选获奖名录非融资（目录收录不生成事件）",
+   "status": "scanned_no_event"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "reason": "PlusAI与三井参投的日本自动驾驶公司T2达成商业授权协议（'Financial terms were not disclosed'）——商业合同非融资事件",
+   "status": "excluded_not_event"
+  }
+ ]
+}
