@@ -1053,8 +1053,8 @@
    "window_start": "2026-12-07T00:07:15Z",
    "window_end": "2026-12-08T00:06:33Z",
    "report_path": "reports/2026-12-08-daily.md",
-   "publication_comment_id": null,
-   "publication_note": null
+   "publication_comment_id": "01a252fd-b8a2-7902-b808-6fdb4836219b",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-08T00:11:29Z，comment 01a252fd-b8a2-7902-b808-6fdb4836219b）；同Issue不重复发布。窗口（2026-12-07T00:07:15Z-2026-12-08T00:06:33Z）新增4笔（Blue Origin >$10B首次外部轮/QIZ $19M/Viktor $100M/Arondite $30M，全部官方一手+多源高置信）+回补4笔（Covenant $500M/Panthalassa $250M中置信/Antidote Health $200M混合/VDyne $167M，披露12-01/03/04，根因=CBN 12-04周榜整体统计口径排除+当轮403，12-08复核提取离散轮次回补，周榜URL修订revision 2）；NYT-Letterboxd $330M官宣按公开买方并购先例排除并登记与Decart/Zscaler先例口径张力待授权统一；Tesla-SpaceX合并终止留痕；8入口全可达，Techstars连续55日零产出待授权；data/累计234笔；validate通过0疑似重复+7单测OK；processed-urls 1242->1287；main提交98d3b94已推送（ssh.github.com:443，随同送达上轮遗留6提交），回执提交随后。"
   }
  ]
 }
