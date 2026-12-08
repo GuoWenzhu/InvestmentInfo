@@ -704,3 +704,23 @@
 {"investor_id": "haystack", "name": "Haystack", "aliases": ["Haystack VC"], "parent_id": null}
 {"investor_id": "autotech-ventures", "name": "Autotech Ventures", "aliases": [], "parent_id": null}
 {"investor_id": "socium-ventures", "name": "Socium Ventures", "aliases": ["Socium Ventures（Cox Enterprises旗下）"], "parent_id": null}
+{"investor_id": "dst-global", "name": "DST Global", "aliases": ["DST"], "parent_id": null}
+{"investor_id": "merlin-ventures", "name": "Merlin Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "evolution-equity-partners", "name": "Evolution Equity Partners", "aliases": [], "parent_id": null}
+{"investor_id": "qbeat-ventures", "name": "Qbeat Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "singtel-innov8", "name": "Singtel Innov8", "aliases": [], "parent_id": null}
+{"investor_id": "hv-capital", "name": "HV Capital", "aliases": ["HV"], "parent_id": null}
+{"investor_id": "schroders-capital", "name": "Schroders Capital", "aliases": [], "parent_id": null}
+{"investor_id": "paladin-capital-group", "name": "Paladin Capital Group", "aliases": ["Paladin Capital"], "parent_id": null}
+{"investor_id": "creator-fund", "name": "Creator Fund", "aliases": [], "parent_id": null}
+{"investor_id": "bek-ventures", "name": "Bek Ventures", "aliases": ["Earlybird Digital East（前身口径，待核）"], "parent_id": null}
+{"investor_id": "european-tech-collective", "name": "European Tech Collective", "aliases": [], "parent_id": null}
+{"investor_id": "efficient-vc", "name": "Efficient VC", "aliases": [], "parent_id": null}
+{"investor_id": "tjc-lp", "name": "TJC, L.P.", "aliases": ["TJC"], "parent_id": null}
+{"investor_id": "vensana-capital", "name": "Vensana Capital", "aliases": [], "parent_id": null}
+{"investor_id": "elevage-medical-technologies", "name": "Elevage Medical Technologies", "aliases": [], "parent_id": null}
+{"investor_id": "sprig-equity", "name": "Sprig Equity", "aliases": [], "parent_id": null}
+{"investor_id": "jean-boulle-medtech", "name": "Jean Boulle MedTech", "aliases": [], "parent_id": null}
+{"investor_id": "hanwha-asset-management", "name": "Hanwha Asset Management（USA）Ltd.", "aliases": ["Hanwha Asset Management"], "parent_id": null}
+{"investor_id": "arena-private-wealth", "name": "ARENA Private Wealth", "aliases": [], "parent_id": null}
+{"investor_id": "resilience-reserve", "name": "Resilience Reserve", "aliases": [], "parent_id": null}

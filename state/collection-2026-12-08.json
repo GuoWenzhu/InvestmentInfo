@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a252f3-8242-775a-aa93-203df6ad8cac",
+ "issue_identifier": "TECH-202",
+ "collected_at": "2026-12-08T00:10:00+00:00",
+ "window_start": "2026-12-07T00:07:15Z",
+ "window_end": "2026-12-08T00:06:33Z",
+ "window_note": "标准48小时窗口（2026-12-07T00:07:15Z-2026-12-08T00:06:33Z），与上轮（TECH-199）window_end无缝衔接。窗内为周一全天至周二凌晨。9入口扫描（8源）全部可达（Blue Origin官网与BusinessWire/Vensana正文限流为事件核验路径的替代核验留痕，非面板源失败）。窗内新增4笔（Blue Origin $10B+首次外部轮/QIZ $19M/Viktor $100M/Arondite $30M，全部官方一手+多源核验，高置信）；回补4笔（Covenant $500M/Panthalassa $250M/Antidote Health $200M混合/VDyne $167M，披露日12-01/12-03/12-04落在既往窗口）——根因：CBN 12-04周榜URL在TECH-192轮被整体按统计口径登记excluded_not_event且当轮CBN双入口403，周榜实为离散轮次清单，12-08复核提取4笔逐笔核验官方稿回补（historical_backfill=true）；周榜URL登记修订留痕。更正0笔。排除：NYT收购Letterboxd $330M（官宣确认，按Dropbox-Tigris/Meta-Conductor公开买方并购先例排除留痕——与Zscaler/Decart纳入先例存在口径张力，已在台账注明待授权统一）；Tesla-SpaceX合并终止（负向交易事件留痕）；Suno厂牌/Cohere模型/Instinct-DoorDash合作/Wing-DoorDash/Revolut否认/量子显微镜等非融资留痕；Sifted深度科技估值报告+网安统计为统计口径排除。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，窗内12-07批次17条）逐条全文核验：2笔入账（Blue Origin/QIZ）；NYT-Letterboxd官宣$330M按公开买方并购先例排除留痕（并登记与Decart/Zscaler纳入先例的口径张力待授权统一）；Tesla-SpaceX合并终止留痕；Suno厂牌/Cohere nano模型/Instinct-DoorDash/Wing-DoorDash/Reddit青少年政策/Kindle Author Notes/OpenAI诉讼/DoorDash泄露/LG复产/Allstate/Nvidia-北京/特朗普媒体/量子显微镜13条非融资留痕。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条；最新12-07T16:55Z）；窗内7条：2笔入账（Viktor独家/Arondite，正文WAF 403经官方博客/投资方官方+多源替代核验留痕）；Spinouts产品发布/EU Inc观点/网安资金统计/深度科技估值报告（统计口径）/Revolut否认5条排除留痕。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（10条）+周榜全文200；窗内（12-07T00:07Z后）零新发布；12-04T18:40Z周榜12-08复核：清单第3/5/6/8/10位5笔已录口径确认，提取第4/6并列/8并列/10位4笔漏采（Covenant/Panthalassa/Antidote/VDyne）逐笔官方核验回补；周榜URL登记excluded_not_event→修订注记（离散轮次清单误排除，结构性缺口根因）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；新增12-07《Our Investment in Blue Origin》（Jonathan Turner/Sameer Gandhi署名）全文核验→blue-origin-20261207-equity一手证据；连续4次零产出终止。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；最新仍Vol.38周报+启明观点；窗内零新增；中国窗口持续依赖启明单一入口（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200（Q3 2026 Venture Monitor，175KB）；连续可达3；季度统计源。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第55个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-08T00:10:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "本轮事件核验执行：qizsecurity.com官方博客全文200、viktor.com官方博客全文200、arondite.com newsroom 200（正文iframe cookie墙，标题+快照+Paladin镜像+四媒体替代）、antidotehealth.com官方稿全文200、accel.com Blue Origin文全文200、blueorigin.com官方稿429限流（标题快照+Accel/TC/Reuters三源替代留痕）、BusinessWire Covenant/VDyne两条curl直连失败（标题/导语快照+四/五源一致替代核验留痕，同先例）、Vensana官网504（标题快照）、Paladin官网200快照、Panthalassa CEO LinkedIn官宣快照+官网域名落定（panthalassa.com首页确认业务）。7家官方域名当日落定：blueorigin.com/qizsecurity.com/viktor.com/arondite.com/covenant.com/panthalassa.com/vdyne.com（antidotehealth.com亦本轮落定）。"
+  }
+ ]
+}

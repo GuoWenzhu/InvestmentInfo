@@ -1032,6 +1032,29 @@
    "report_path": "reports/2026-12-07-daily.md",
    "publication_comment_id": "01a24dd5-5ebc-7bdb-8402-cd39e73fca58",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-07T00:1xZ，comment 01a24dd5-5ebc-7bdb-8402-cd39e73fca58）；同Issue不重复发布。窗口（2026-12-06T00:01:17Z-2026-12-07T00:07:15Z，周日至周一凌晨）零新增零更正，回补4笔（披露日12-01/12-02/12-03，TC周报与访谈触发发现，官方原文核验，historical_backfill=true）：terrafirma-20261201-equity $290M Series B led by Felicis @$2.9B（参投名单单源未登记留核）、augment-20261201-equity $100M Series B led by Generation、pangram-20261203-equity $50M Series A led by a16z、elroy-air-20261202-acquisition de-SPAC完成 pre-money $800M（amount null）；Waymo传闻/Anything关停/PlusAI协议/清科获奖名录排除留痕；结构性覆盖缺口（垂直行业媒体首发、面板延迟）如实记录，面板扩充建议待授权；8入口全可达，Techstars连续54日零产出待授权；data/累计226笔；validate通过0疑似重复+7单测OK；processed-urls 1225->1242；main提交72a67a6已推送（ssh.github.com:443，随同送达上轮遗留6cd23fa/9ec6101/125b5ee等4个提交），回执提交随后。"
+  },
+  {
+   "date": "2026-12-08",
+   "run_key": "2026-12-08",
+   "issue_id": "01a252f3-8242-775a-aa93-203df6ad8cac",
+   "issue_identifier": "TECH-202",
+   "event_ids": [
+    "blue-origin-20261207-equity",
+    "qiz-20261207-equity",
+    "viktor-20261207-equity",
+    "arondite-20261207-equity",
+    "covenant-20261204-equity",
+    "panthalassa-20261203-equity",
+    "antidote-health-20261203-mixed",
+    "vdyne-20261201-equity"
+   ],
+   "revision": 1,
+   "status": "delivered",
+   "window_start": "2026-12-07T00:07:15Z",
+   "window_end": "2026-12-08T00:06:33Z",
+   "report_path": "reports/2026-12-08-daily.md",
+   "publication_comment_id": null,
+   "publication_note": null
   }
  ]
 }
