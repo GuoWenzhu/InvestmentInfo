@@ -1071,12 +1071,12 @@
     "mecka-20261007-equity"
    ],
    "revision": 1,
-   "status": "reported",
+   "status": "delivered",
    "window_start": "2026-12-08T00:06:33Z",
    "window_end": "2026-12-09T00:00:27Z",
    "report_path": "reports/2026-12-09-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "窗口（2026-12-08T00:06:33Z-2026-12-09T00:00:27Z，周一全天）新增6笔（披露日2026-12-08，全部股权：Mecka $126M C/Lightspeed领投·Concept $18M种子/a16z·Mottu $125M/Uber领投·Formal $35M A/a16z·White Circle $60M A/DST Global Partners·ContextPath $6.5M首轮/DIG Ventures，高置信5+中置信1）+回补1笔（mecka-20261007-equity $60M B/Sequoia，披露2026-10-07，根因=10-07/10-08采集日志未留存+TC条目跨窗口边界，本轮经C轮核验回溯发现）；Mottu majoritarian-secondary单一来源口径与White Circle回投名单留核；8入口全可达，Techstars连续56日零产出待授权；validate通过0疑似重复+7单测OK；processed-urls 1287->1347。报告已写入待交付。"
+   "publication_comment_id": "01a25823-01f1-704c-a709-e130f1f80dce",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-09T00:10:18Z，comment 01a25823-01f1-704c-a709-e130f1f80dce）；同Issue不重复发布。窗口（2026-12-08T00:06:33Z-2026-12-09T00:00:27Z，周一全天）新增6笔（披露日2026-12-08，全部股权：Mecka $126M C/Lightspeed领投·Concept $18M种子/a16z·Mottu $125M/Uber领投·Formal $35M A/a16z·White Circle $60M A/DST Global Partners·ContextPath $6.5M首轮/DIG Ventures，高置信5+中置信1）+回补1笔（mecka-20261007-equity $60M B/Sequoia，披露2026-10-07，根因=10-07/10-08采集日志未留存+TC条目跨窗口边界，本轮经C轮核验回溯发现）；Mottu majority-secondary单一来源口径与White Circle回投名单留核待授权核验；排除：Tesla-SpaceX合并评论（已录终止跟进）/Vevo停运负向留痕/TC其余14条非融资/Sifted 3条统计榜单/CBN并购展望预测/启明Vol.39十条无离散融资；8入口全可达，Techstars连续56日零产出待授权；data/累计241笔；validate通过0疑似重复+7单测OK；processed-urls 1287->1347；main提交1b1988e已推送（ssh.github.com:443），回执提交随后。"
   }
  ]
 }
