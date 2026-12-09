@@ -1055,6 +1055,28 @@
    "report_path": "reports/2026-12-08-daily.md",
    "publication_comment_id": "01a252fd-b8a2-7902-b808-6fdb4836219b",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-08T00:11:29Z，comment 01a252fd-b8a2-7902-b808-6fdb4836219b）；同Issue不重复发布。窗口（2026-12-07T00:07:15Z-2026-12-08T00:06:33Z）新增4笔（Blue Origin >$10B首次外部轮/QIZ $19M/Viktor $100M/Arondite $30M，全部官方一手+多源高置信）+回补4笔（Covenant $500M/Panthalassa $250M中置信/Antidote Health $200M混合/VDyne $167M，披露12-01/03/04，根因=CBN 12-04周榜整体统计口径排除+当轮403，12-08复核提取离散轮次回补，周榜URL修订revision 2）；NYT-Letterboxd $330M官宣按公开买方并购先例排除并登记与Decart/Zscaler先例口径张力待授权统一；Tesla-SpaceX合并终止留痕；8入口全可达，Techstars连续55日零产出待授权；data/累计234笔；validate通过0疑似重复+7单测OK；processed-urls 1242->1287；main提交98d3b94已推送（ssh.github.com:443，随同送达上轮遗留6提交），回执提交随后。"
+  },
+  {
+   "date": "2026-12-09",
+   "run_key": "2026-12-09",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113",
+   "issue_identifier": "TECH-205",
+   "event_ids": [
+    "mecka-20261208-equity",
+    "concept-20261208-equity",
+    "mottu-20261208-equity",
+    "formal-20261208-equity",
+    "white-circle-20261208-equity",
+    "contextpath-20261208-equity",
+    "mecka-20261007-equity"
+   ],
+   "revision": 1,
+   "status": "reported",
+   "window_start": "2026-12-08T00:06:33Z",
+   "window_end": "2026-12-09T00:00:27Z",
+   "report_path": "reports/2026-12-09-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "窗口（2026-12-08T00:06:33Z-2026-12-09T00:00:27Z，周一全天）新增6笔（披露日2026-12-08，全部股权：Mecka $126M C/Lightspeed领投·Concept $18M种子/a16z·Mottu $125M/Uber领投·Formal $35M A/a16z·White Circle $60M A/DST Global Partners·ContextPath $6.5M首轮/DIG Ventures，高置信5+中置信1）+回补1笔（mecka-20261007-equity $60M B/Sequoia，披露2026-10-07，根因=10-07/10-08采集日志未留存+TC条目跨窗口边界，本轮经C轮核验回溯发现）；Mottu majoritarian-secondary单一来源口径与White Circle回投名单留核；8入口全可达，Techstars连续56日零产出待授权；validate通过0疑似重复+7单测OK；processed-urls 1287->1347。报告已写入待交付。"
   }
  ]
 }

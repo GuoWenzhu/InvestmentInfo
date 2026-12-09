@@ -14481,11 +14481,491 @@
    "status": "excluded_not_event",
    "reason": "早期深科技估值报告（涨幅50%+）：第三方统计报告非离散事件（统计口径先例）",
    "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+   "canonical_url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+   "canonical_url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://sifted.eu/articles/fintechs-new-fundraising-fear/",
+   "canonical_url": "https://sifted.eu/articles/fintechs-new-fundraising-fear/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/",
+   "canonical_url": "https://sifted.eu/articles/eit-awards-2026-winners-brnd/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
+   "canonical_url": "https://sifted.eu/articles/the-sifted-future-50-2026/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+   "canonical_url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
+   "canonical_url": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol39-2026128",
+   "canonical_url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol39-2026128",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.mecka.ai/",
+   "canonical_url": "https://www.mecka.ai/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.mecka.ai/news/series-b",
+   "canonical_url": "https://www.mecka.ai/news/series-b",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://nitter.gq/lightspeedVP",
+   "canonical_url": "https://nitter.gq/lightspeedVP",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://app.dealroom.co/news/feed/mecka-hits-1-4b-valuation-with-126m-series-c-to-fix-robotics-data-gap",
+   "canonical_url": "https://app.dealroom.co/news/feed/mecka-hits-1-4b-valuation-with-126m-series-c-to-fix-robotics-data-gap",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://cryptobriefing.com/mecka-raises-126m-series-c-lightspeed/",
+   "canonical_url": "https://cryptobriefing.com/mecka-raises-126m-series-c-lightspeed/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://concept.dev/blog/introducing-operator",
+   "canonical_url": "https://concept.dev/blog/introducing-operator",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents",
+   "canonical_url": "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://pulse2.com/concept-raises-18-million-in-seed-funding-led-by-andreessen-horowitz-and-launches-operator/",
+   "canonical_url": "https://pulse2.com/concept-raises-18-million-in-seed-funding-led-by-andreessen-horowitz-and-launches-operator/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/founded-with-50-motorcycles-in-a-garage-mottu-becomes-a-unicorn-with-us-125-million-round-at-us-1-2-billion-valuation-302960915.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/founded-with-50-motorcycles-in-a-garage-mottu-becomes-a-unicorn-with-us-125-million-round-at-us-1-2-billion-valuation-302960915.html",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://pipelinevalor.globo.com/negocios/noticia/uber-investe-na-mottu-o-mais-novo-unicornio-brasileiro.ghtml",
+   "canonical_url": "https://pipelinevalor.globo.com/negocios/noticia/uber-investe-na-mottu-o-mais-novo-unicornio-brasileiro.ghtml",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.morningstar.com/news/dow-jones/202612086601/motorcycle-rental-co-mottu-gets-uber-backing-in-latest-finance-round",
+   "canonical_url": "https://www.morningstar.com/news/dow-jones/202612086601/motorcycle-rental-co-mottu-gets-uber-backing-in-latest-finance-round",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/brazil-gains-new-unicorn-as-uberbacked-funding-values-mottu-at-12-billion-5074430",
+   "canonical_url": "https://www.investing.com/news/stock-market-news/brazil-gains-new-unicorn-as-uberbacked-funding-values-mottu-at-12-billion-5074430",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.formal.ai/blog/least-privilege-for-a-world-of-agents",
+   "canonical_url": "https://www.formal.ai/blog/least-privilege-for-a-world-of-agents",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://a16z.com/announcement/investing-in-formal/",
+   "canonical_url": "https://a16z.com/announcement/investing-in-formal/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://thenextweb.com/news/formal-35m-series-a-a16z-ai-agent-access-controls",
+   "canonical_url": "https://thenextweb.com/news/formal-35m-series-a-a16z-ai-agent-access-controls",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261208520276/en/White-Circle-Raises-%2460-Million-to-Build-Real-Time-Supervision-for-AI-Agents",
+   "canonical_url": "https://www.businesswire.com/news/home/20261208520276/en/White-Circle-Raises-%2460-Million-to-Build-Real-Time-Supervision-for-AI-Agents",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+   "canonical_url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+   "canonical_url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techfundingnews.com/white-circle-60m-series-a-dst-global-agent-supervision/",
+   "canonical_url": "https://techfundingnews.com/white-circle-60m-series-a-dst-global-agent-supervision/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://whitecircle.com/",
+   "canonical_url": "https://whitecircle.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://whitecircle.ai",
+   "canonical_url": "https://whitecircle.ai",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://dealroom.co/news/179990-ex-meta-engineers-raise-6-5m-to-keep-enterprise-ai-current/",
+   "canonical_url": "https://dealroom.co/news/179990-ex-meta-engineers-raise-6-5m-to-keep-enterprise-ai-current/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.finsmes.com/2026/12/contextpath-raises-6-5m-in-funding.html",
+   "canonical_url": "https://www.finsmes.com/2026/12/contextpath-raises-6-5m-in-funding.html",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://tech.az/en/posts/ex-meta-engineers-raise-6-5-million-for-ai-startup-contextpath-7380",
+   "canonical_url": "https://tech.az/en/posts/ex-meta-engineers-raise-6-5-million-for-ai-startup-contextpath-7380",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.contextpath.com/",
+   "canonical_url": "https://www.contextpath.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://techcrunch.com/2026/10/07/robot-data-startup-mecka-ai-nabs-60m-from-sequoia/",
+   "canonical_url": "https://techcrunch.com/2026/10/07/robot-data-startup-mecka-ai-nabs-60m-from-sequoia/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
+   "canonical_url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://thelogic.co/briefing/mecka-raises-us60m-to-gather-data-for-robot-training/",
+   "canonical_url": "https://thelogic.co/briefing/mecka-raises-us60m-to-gather-data-for-robot-training/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7513652857431134209",
+   "canonical_url": "https://www.linkedin.com/feed/update/urn:li:activity:7513652857431134209",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.linkedin.com/posts/joshgao_excited-to-announce-our-8m-seed-round-led-activity-7361078344001429504-9ceV",
+   "canonical_url": "https://www.linkedin.com/posts/joshgao_excited-to-announce-our-8m-seed-round-led-activity-7361078344001429504-9ceV",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
+   "canonical_url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://www.upstartsmedia.com/p/mecka-ai-robotics-data-startup",
+   "canonical_url": "https://www.upstartsmedia.com/p/mecka-ai-robotics-data-startup",
+   "source_id": null,
+   "first_collected_at": "2026-12-09T00:25:00+00:00",
+   "last_collected_at": "2026-12-09T00:25:00+00:00",
+   "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-08T00:10:00+00:00",
-  "issue_id": "01a252f3-8242-775a-aa93-203df6ad8cac",
-  "count": 1287
+  "last_updated": "2026-12-09T00:25:00+00:00",
+  "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113",
+  "count": 1347
  }
 }

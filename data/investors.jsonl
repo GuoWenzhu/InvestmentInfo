@@ -724,3 +724,13 @@
 {"investor_id": "hanwha-asset-management", "name": "Hanwha Asset Management（USA）Ltd.", "aliases": ["Hanwha Asset Management"], "parent_id": null}
 {"investor_id": "arena-private-wealth", "name": "ARENA Private Wealth", "aliases": [], "parent_id": null}
 {"investor_id": "resilience-reserve", "name": "Resilience Reserve", "aliases": [], "parent_id": null}
+{"investor_id": "m12", "name": "M12（Microsoft旗下创投基金）", "aliases": ["M12", "Microsoft M12"], "parent_id": "microsoft"}
+{"investor_id": "samsung", "name": "Samsung（具体投资主体官方未明确）", "aliases": ["Samsung (Mecka Series B)"], "parent_id": null}
+{"investor_id": "framework-ventures", "name": "Framework Ventures", "aliases": ["Framework"], "parent_id": null}
+{"investor_id": "y-combinator", "name": "Y Combinator", "aliases": ["YC"], "parent_id": null}
+{"investor_id": "dig-ventures", "name": "DIG Ventures", "aliases": ["DIG"], "parent_id": null}
+{"investor_id": "blissgrowth", "name": "Blissgrowth", "aliases": [], "parent_id": null}
+{"investor_id": "caucasus-ventures", "name": "Caucasus Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "repeat-vc", "name": "Repeat VC", "aliases": ["Repeat"], "parent_id": null}
+{"investor_id": "thunder-future", "name": "Thunder Future", "aliases": [], "parent_id": null}
+{"investor_id": "valor-capital-group", "name": "Valor Capital Group", "aliases": ["Valor Capital"], "parent_id": null}

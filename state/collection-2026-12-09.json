@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113",
+ "issue_identifier": "TECH-205",
+ "collected_at": "2026-12-09T00:25:00+00:00",
+ "window_start": "2026-12-08T00:06:33Z",
+ "window_end": "2026-12-09T00:00:27Z",
+ "window_note": "标准48小时窗口（2026-12-08T00:06:33Z-2026-12-09T00:00:27Z），与上轮（TECH-202）window_end无缝衔接。窗内为周一（12-08）全天。9入口扫描（8源）全部可达；受限为事件核验路径反爬（BusinessWire×2、Sifted正文WAF、Mecka CEO LinkedIn登录墙、nitter镜像间接快照）与官网无公告留痕（contextpath.com/whitecircle.com首页无公告文案）——均按快照+多源一致替代核验留痕。窗内新增6笔（披露日2026-12-08：Mecka $126M C轮/Concept $18M种子/Mottu $125M轮次未命名/Formal $35M A轮/White Circle $60M A轮/ContextPath $6.5M首轮，其中5笔高置信官方一手+多源、ContextPath中置信CBN独家无正式PR）+历史回补1笔（mecka-20261007-equity $60M B轮，披露2026-10-07，官方公告页全文核验，historical_backfill=true；根因：10-07/10-08当轮采集日志未留存于state/（最早留存10-11），TC对应条目发布于2026-10-08T00:36Z恰跨窗口边界，本轮经C轮核验回溯发现）。更正0笔。排除：TC其余16条（Tesla-SpaceX合并评论为已录终止事件的观点跟进/Vevo停运2027公司退出负向留痕/Microsoft agent研究/加密恐慌分析/Nvidia-S&P/Anthropic政策/Quiver与Canva与Nothing与Nori产品发布/司法×3/Roblox发布/TeamViewer安全/Nvidia评论）+Sifted 3条（金融科技融资恐惧分析/EIT奖项/Future 50榜单）+CBN 1条（2027并购展望预测）+启明Vol.39十条（合作/产品/科研/临床进展无离散融资）。Mottu单一来源口径留痕：Pipeline/Valor称本轮majority secondary（一级/二级分项官方未披露）；White Circle回投名单（Abstract/Saga/SV Angel/BoxGroup）为tech.eu单一口径留核。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（20条，全部为12-08批次）逐条全文核验：4笔入账（Mecka C $126M/Concept $18M/Mottu $125M/Formal $35M A轮）+Mecka B轮回补触发（TC 10-07 B轮报道回溯发现）；Tesla-SpaceX合并评论为已录终止事件的观点跟进留痕；Vevo停运2027公司退出负向留痕；其余14条非融资留痕。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条，最新12-08T15:36Z）；窗内4条：White Circle $60M入账（正文WAF 403，BusinessWire官方稿快照+Sifted/tech.eu/SiliconANGLE/TFN四媒体一致替代核验留痕）；融资恐惧分析/EIT奖项/Future 50榜单3条排除留痕。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（10条）；窗内新发布2条：ContextPath $6.5M独家入账（正文200全文核验，中置信——无公司正式PR）；2027并购展望预测为分析口径排除留痕；本轮无周榜发布。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新《Mint Security Series A》2026-12-01已在台账（1笔事件已录），12-07 Blue Origin上轮已录；窗内零新增。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200+Vol.39周报（2026.12.8）全文200核验：10条均为合作（银河通用ITTF）/产品（爱芯元智/深势科技）/科研计划（阶跃星辰）/临床（和誉医药）等进展，无离散融资事件；中国窗口持续依赖启明单一入口（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200（Q3 2026 Venture Monitor口径未变）；季度统计源。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第56个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-09T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "本轮事件核验执行：mecka.ai首页官宣+news/series-b全文200（官方域名当日落定，C轮官宣在首页hero区无独立新闻页）；formal.ai官方博客全文200+PRNewswire官方稿快照+a16z官方公告快照；Mottu PRNewswire官方稿全文200；concept.dev官方博客（快照+TC/BusinessWire交叉）；BusinessWire White Circle直连403（标题/导语快照+四媒体一致替代，同反爬先例）；whitecircle.ai→whitecircle.com重定向确认官方域名；contextpath.com官网200但首页无公告文案（中置信留痕）；Pipeline/Valor快照（majority secondary单一来源口径留痕）；Lightspeed官方X经nitter镜像快照；Mecka CEO LinkedIn官宣快照（登录墙）。4家官方域名当日落定：mecka.ai/concept.dev/formal.ai/whitecircle.com。"
+  }
+ ]
+}

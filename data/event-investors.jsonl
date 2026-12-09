@@ -1071,3 +1071,37 @@
 {"event_id": "vdyne-20261201-equity", "investor_id": "sprig-equity", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["vd-bw-1", "vd-mddi-1"]}
 {"event_id": "vdyne-20261201-equity", "investor_id": "nea", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["vd-bw-1", "vd-mddi-1"]}
 {"event_id": "vdyne-20261201-equity", "investor_id": "jean-boulle-medtech", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["vd-bw-1", "vd-mddi-1"]}
+{"event_id": "mecka-20261208-equity", "investor_id": "lightspeed-venture-partners", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["mk-site-1", "mk-ls-1", "mk-tc-1"]}
+{"event_id": "mecka-20261208-equity", "investor_id": "capitalg", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mk-site-1", "mk-tc-1"]}
+{"event_id": "mecka-20261208-equity", "investor_id": "sequoia", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mk-site-1", "mk-tc-1"]}
+{"event_id": "concept-20261208-equity", "investor_id": "a16z", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cc-blog-1", "cc-bw-1", "cc-tc-1"]}
+{"event_id": "concept-20261208-equity", "investor_id": "abstract", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cc-blog-1", "cc-tc-1"]}
+{"event_id": "concept-20261208-equity", "investor_id": "definition-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cc-blog-1", "cc-tc-1"]}
+{"event_id": "concept-20261208-equity", "investor_id": "conviction", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cc-blog-1", "cc-tc-1"]}
+{"event_id": "mottu-20261208-equity", "investor_id": "uber", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["mt-tc-1", "mt-pv-1", "mt-pr-1"]}
+{"event_id": "mottu-20261208-equity", "investor_id": "baillie-gifford", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mt-pr-1", "mt-tc-1"]}
+{"event_id": "mottu-20261208-equity", "investor_id": "valor-capital-group", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mt-pr-1", "mt-tc-1"]}
+{"event_id": "formal-20261208-equity", "investor_id": "a16z", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["fm-blog-1", "fm-pr-1", "fm-a16z-1", "fm-tc-1"]}
+{"event_id": "formal-20261208-equity", "investor_id": "thrive-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fm-blog-1", "fm-pr-1", "fm-tc-1"]}
+{"event_id": "formal-20261208-equity", "investor_id": "y-combinator", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fm-blog-1", "fm-pr-1", "fm-tc-1"]}
+{"event_id": "formal-20261208-equity", "investor_id": "definition-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["fm-blog-1", "fm-pr-1", "fm-tc-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "dst-global", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-bw-1", "wc-sf-1", "wc-te-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "bond", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-te-1", "wc-sa-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "quantumlight", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-te-1", "wc-sa-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "abstract", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-te-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "saga-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-te-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "svangel", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-te-1"]}
+{"event_id": "white-circle-20261208-equity", "investor_id": "boxgroup", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wc-te-1"]}
+{"event_id": "contextpath-20261208-equity", "investor_id": "dig-ventures", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["cp-cbn-1", "cp-dr-1", "cp-fs-1"]}
+{"event_id": "contextpath-20261208-equity", "investor_id": "blissgrowth", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cp-cbn-1", "cp-fs-1"]}
+{"event_id": "contextpath-20261208-equity", "investor_id": "caucasus-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cp-cbn-1", "cp-fs-1"]}
+{"event_id": "contextpath-20261208-equity", "investor_id": "repeat-vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cp-cbn-1", "cp-fs-1"]}
+{"event_id": "contextpath-20261208-equity", "investor_id": "thunder-future", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["cp-cbn-1", "cp-fs-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "sequoia", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1", "mkb-tc-1", "mkb-li-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "nvidia", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1", "mkb-tc-1", "mkb-bk-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "m12", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1", "mkb-tc-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "qualcomm-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1", "mkb-bk-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "samsung", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1", "mkb-bk-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "kindred-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "framework-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1"]}
+{"event_id": "mecka-20261007-equity", "investor_id": "neo", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1"]}
