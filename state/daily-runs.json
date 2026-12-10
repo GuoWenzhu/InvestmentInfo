@@ -1077,6 +1077,30 @@
    "report_path": "reports/2026-12-09-daily.md",
    "publication_comment_id": "01a25823-01f1-704c-a709-e130f1f80dce",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-09T00:10:18Z，comment 01a25823-01f1-704c-a709-e130f1f80dce）；同Issue不重复发布。窗口（2026-12-08T00:06:33Z-2026-12-09T00:00:27Z，周一全天）新增6笔（披露日2026-12-08，全部股权：Mecka $126M C/Lightspeed领投·Concept $18M种子/a16z·Mottu $125M/Uber领投·Formal $35M A/a16z·White Circle $60M A/DST Global Partners·ContextPath $6.5M首轮/DIG Ventures，高置信5+中置信1）+回补1笔（mecka-20261007-equity $60M B/Sequoia，披露2026-10-07，根因=10-07/10-08采集日志未留存+TC条目跨窗口边界，本轮经C轮核验回溯发现）；Mottu majority-secondary单一来源口径与White Circle回投名单留核待授权核验；排除：Tesla-SpaceX合并评论（已录终止跟进）/Vevo停运负向留痕/TC其余14条非融资/Sifted 3条统计榜单/CBN并购展望预测/启明Vol.39十条无离散融资；8入口全可达，Techstars连续56日零产出待授权；data/累计241笔；validate通过0疑似重复+7单测OK；processed-urls 1287->1347；main提交1b1988e已推送（ssh.github.com:443），回执提交随后。"
+  },
+  {
+   "date": "2026-12-10",
+   "run_key": "2026-12-10",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "issue_identifier": "TECH-208",
+   "event_ids": [
+    "exa-20261209-equity",
+    "valkai-20261209-equity",
+    "world-mechanics-20261209-equity",
+    "hercules-20261209-equity",
+    "karta-20261209-equity",
+    "astrocade-20261209-equity",
+    "agentphone-20261209-equity",
+    "atom-computing-20261208-equity",
+    "quobly-20261208-equity"
+   ],
+   "revision": 1,
+   "status": "delivered",
+   "window_start": "2026-12-09T00:00:27Z",
+   "window_end": "2026-12-10T00:04:55Z",
+   "report_path": "reports/2026-12-10-daily.md",
+   "publication_comment_id": "01a25d48-efb3-79eb-84b8-8357936c40a3",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-10T00:09:50Z，comment 01a25d48-efb3-79eb-84b8-8357936c40a3）；同Issue不重复发布。窗口（2026-12-09T00:00:27Z-2026-12-10T00:04:55Z）新增7笔（披露日2026-12-09，全部股权：Exa $500M D/Menlo领投·Valkai B金额undisclosed/Index领投官方确认·World Mechanics $30M pre-seed/a16z领投·Hercules $41M A/GC领投·Karta $50M B/Norwest领投·Astrocade $60M B-1/Sequoia+Peak XV联合领投中置信·AgentPhone $4.5M种子/未具名领投中置信，高置信5+中置信2）+回补2笔（披露12-08：Atom Computing $355M D/USIT领投@$5.9B投后·Quobly €25M A轮扩展，均官方PR全文核验高置信，根因=CBN量子统计文12-09T19:33Z发布晚于上轮扫描时点12-09T00:25Z，时序型缺口无扫描遗漏）；Valkai BW标题$250M vs TC轮次undisclosed金额口径冲突留痕；Rivian-Uber $250M公开公司里程碑解锁与Foil无融资发布按先例排除；8入口全可达，Techstars连续57日零产出待授权；data/累计250笔；validate通过0疑似重复+7单测OK；processed-urls 1347->1402；main提交62cc266已推送（ssh.github.com:443），回执提交随后。"
   }
  ]
 }
