@@ -953,8 +953,8 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-15T00:30:00+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "excluded_not_event",
    "reason": "RSS入口：其余10-14条目为观点/职业分享/榜单（14家葡萄牙金融科技、68家影响力初创）/分析（pre-seed投资者展望）/量子专题，非融资公告",
@@ -1759,8 +1759,8 @@
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-10-19T00:09:36+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "source_entry_reachable",
    "reason": "NVCA指定入口恢复可达（HTTP 200，10-19）；Q3 2026 Venture Monitor报告页",
@@ -2862,8 +2862,8 @@
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "source_entry_reachable",
    "revision": 1
@@ -2873,8 +2873,8 @@
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "source_entry_reachable",
    "revision": 1
@@ -2895,8 +2895,8 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "source_entry_reachable",
    "revision": 1
@@ -4376,8 +4376,8 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "source_entry_reachable",
    "reason": "入口可达性记录（TECH-79采集）",
@@ -5122,8 +5122,8 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-10-31T00:19:20+00:00",
-   "last_collected_at": "2026-11-23T00:07:30+00:00",
-   "issue_id": "01a205b4-2126-7355-a697-c3f02c1e41e4",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
    "event_id": null,
    "status": "source_entry_reachable",
    "reason": "入口可达性记录（TECH-82采集）",
@@ -14961,11 +14961,451 @@
    "first_collected_at": "2026-12-09T00:25:00+00:00",
    "last_collected_at": "2026-12-09T00:25:00+00:00",
    "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113"
+  },
+  {
+   "url": "https://exa.ai/blog/announcing-series-d",
+   "canonical_url": "https://exa.ai/blog/announcing-series-d",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+   "canonical_url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.indexventures.com/perspectives/investing-in-valkai-agent-systems-for-life-sciences/",
+   "canonical_url": "https://www.indexventures.com/perspectives/investing-in-valkai-agent-systems-for-life-sciences/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems",
+   "canonical_url": "https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.valkai.com/",
+   "canonical_url": "https://www.valkai.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://a16z.com/announcement/investing-in-world-mechanics/",
+   "canonical_url": "https://a16z.com/announcement/investing-in-world-mechanics/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://pear.vc/world-mechanics-pre-seed/",
+   "canonical_url": "https://pear.vc/world-mechanics-pre-seed/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://worldmechanics.ai/",
+   "canonical_url": "https://worldmechanics.ai/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://worldmechanics.ai/blog/letter-from-our-ceo/",
+   "canonical_url": "https://worldmechanics.ai/blog/letter-from-our-ceo/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://hercules.app/blog/series-a",
+   "canonical_url": "https://hercules.app/blog/series-a",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://hercules.app/",
+   "canonical_url": "https://hercules.app/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/",
+   "canonical_url": "https://www.unite.ai/ai-app-builder-hercules-raises-41m-series-a-led-by-general-catalyst/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.conkarta.com/series-b/",
+   "canonical_url": "https://www.conkarta.com/series-b/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.conkarta.com/",
+   "canonical_url": "https://www.conkarta.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.astrocade.com/",
+   "canonical_url": "https://www.astrocade.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://agentphone.ai/",
+   "canonical_url": "https://agentphone.ai/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://atom-computing.com/",
+   "canonical_url": "https://atom-computing.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://atom-computing.com/atom-computing-raises-355-million-series-d-at-a-6-billion-post-money-valuation-following-record-year-of-commercial-and-technical-milestones/",
+   "canonical_url": "https://atom-computing.com/atom-computing-raises-355-million-series-d-at-a-6-billion-post-money-valuation-following-record-year-of-commercial-and-technical-milestones/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.quobly.io/press-releases/quobly-expands-series-a-to-e140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computer/",
+   "canonical_url": "https://www.quobly.io/press-releases/quobly-expands-series-a-to-e140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computer/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://tech.eu/2026/12/08/quobly-brings-series-a-to-eur140m-to-scale-its-silicon-based-quantum-computers/",
+   "canonical_url": "https://tech.eu/2026/12/08/quobly-brings-series-a-to-eur140m-to-scale-its-silicon-based-quantum-computers/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+   "canonical_url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techfundingnews.com/atom-computing-raises-355m-at-5-9b-valuation-as-usit-bets-on-neutral-atom-quantum-computers/",
+   "canonical_url": "https://techfundingnews.com/atom-computing-raises-355m-at-5-9b-valuation-as-usit-bets-on-neutral-atom-quantum-computers/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+   "canonical_url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://www.techinasia.com/news/french-quantum-startup-quobly-extends-series-152m",
+   "canonical_url": "https://www.techinasia.com/news/french-quantum-startup-quobly-extends-series-152m",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://usefoil.com/",
+   "canonical_url": "https://usefoil.com/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "canonical_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+   "canonical_url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
+   "canonical_url": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/",
+   "canonical_url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/optimised-cash-management-perception-of-cfos-brnd/",
+   "canonical_url": "https://sifted.eu/articles/optimised-cash-management-perception-of-cfos-brnd/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/the-sifties-awards-2026/",
+   "canonical_url": "https://sifted.eu/articles/the-sifties-awards-2026/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/cofounder-conflict-spirals-cost/",
+   "canonical_url": "https://sifted.eu/articles/cofounder-conflict-spirals-cost/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/ai-is-about-power-brnd/",
+   "canonical_url": "https://sifted.eu/articles/ai-is-about-power-brnd/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
+   "canonical_url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://sifted.eu/articles/new-materials-startups-to-watch/",
+   "canonical_url": "https://sifted.eu/articles/new-materials-startups-to-watch/",
+   "source_id": null,
+   "first_collected_at": "2026-12-10T00:05:00+00:00",
+   "last_collected_at": "2026-12-10T00:05:00+00:00",
+   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-09T00:25:00+00:00",
-  "issue_id": "01a25819-fbbd-773f-9411-43ebcd817113",
-  "count": 1347
+  "last_updated": "2026-12-10T00:05:00+00:00",
+  "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+  "count": 1402
  }
 }

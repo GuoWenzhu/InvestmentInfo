@@ -734,3 +734,25 @@
 {"investor_id": "repeat-vc", "name": "Repeat VC", "aliases": ["Repeat"], "parent_id": null}
 {"investor_id": "thunder-future", "name": "Thunder Future", "aliases": [], "parent_id": null}
 {"investor_id": "valor-capital-group", "name": "Valor Capital Group", "aliases": ["Valor Capital"], "parent_id": null}
+{"investor_id": "norwest", "name": "Norwest Venture Partners", "aliases": ["Norwest"], "parent_id": null}
+{"investor_id": "galaxy-ventures", "name": "Galaxy Ventures", "aliases": ["Galaxy"], "parent_id": null}
+{"investor_id": "illuminate", "name": "Illuminate Financial", "aliases": ["Illuminate"], "parent_id": null}
+{"investor_id": "canary", "name": "Canary", "aliases": ["Canary (fintech VC)"], "parent_id": null}
+{"investor_id": "f-prime", "name": "F-Prime", "aliases": ["F-Prime Capital"], "parent_id": null}
+{"investor_id": "vaneck", "name": "VanEck", "aliases": [], "parent_id": null}
+{"investor_id": "thayer-ventures", "name": "Thayer Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "laude-ventures", "name": "Laude Ventures", "aliases": ["Laude"], "parent_id": null}
+{"investor_id": "robinhood-ventures", "name": "Robinhood Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "swift-ventures", "name": "Swift Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "pioneer-fund", "name": "Pioneer Fund", "aliases": [], "parent_id": null}
+{"investor_id": "rebel-fund", "name": "Rebel Fund", "aliases": [], "parent_id": null}
+{"investor_id": "third-point-ventures", "name": "Third Point Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "general-innovation", "name": "General Innovation", "aliases": [], "parent_id": null}
+{"investor_id": "isalt", "name": "ISALT", "aliases": ["ISALT (Horizon Dual)"], "parent_id": null}
+{"investor_id": "alc-capital", "name": "ALC Capital", "aliases": [], "parent_id": null}
+{"investor_id": "fid-bpifrance", "name": "French Defense Innovation Fund (Fonds Innovation Défense, FID)", "aliases": ["FID", "Defense Innovation Fund"], "parent_id": "bpifrance"}
+{"investor_id": "sealsq", "name": "SEALSQ", "aliases": [], "parent_id": null}
+{"investor_id": "stmicroelectronics", "name": "STMicroelectronics", "aliases": ["ST"], "parent_id": null}
+{"investor_id": "square-peg", "name": "Square Peg", "aliases": ["Square Peg Capital"], "parent_id": null}
+{"investor_id": "skip-capital", "name": "Skip Capital", "aliases": [], "parent_id": null}
+{"investor_id": "athletic-ventures", "name": "Athletic Ventures", "aliases": [], "parent_id": null}

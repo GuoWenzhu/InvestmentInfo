@@ -1105,3 +1105,40 @@
 {"event_id": "mecka-20261007-equity", "investor_id": "kindred-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1"]}
 {"event_id": "mecka-20261007-equity", "investor_id": "framework-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1"]}
 {"event_id": "mecka-20261007-equity", "investor_id": "neo", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["mkb-site-1"]}
+{"event_id": "exa-20261209-equity", "investor_id": "menlo-ventures", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["ex-blog-1", "ex-menlo-1"]}
+{"event_id": "valkai-20261209-equity", "investor_id": "index-ventures", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["vk-idx-1", "vk-tc-1"]}
+{"event_id": "valkai-20261209-equity", "investor_id": "sequoia", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["vk-idx-1", "vk-tc-1"]}
+{"event_id": "valkai-20261209-equity", "investor_id": "a16z", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["vk-idx-1", "vk-tc-1"]}
+{"event_id": "world-mechanics-20261209-equity", "investor_id": "a16z", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["wm-pr-1", "wm-a16z-1", "wm-pear-1"]}
+{"event_id": "world-mechanics-20261209-equity", "investor_id": "radical-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wm-pr-1", "wm-a16z-1", "wm-pear-1"]}
+{"event_id": "world-mechanics-20261209-equity", "investor_id": "laude-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wm-pr-1", "wm-a16z-1", "wm-pear-1"]}
+{"event_id": "world-mechanics-20261209-equity", "investor_id": "pear-vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["wm-pr-1", "wm-a16z-1", "wm-pear-1"]}
+{"event_id": "hercules-20261209-equity", "investor_id": "general-catalyst", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["hc-blog-1", "hc-tc-1"]}
+{"event_id": "hercules-20261209-equity", "investor_id": "a16z", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["hc-blog-1", "hc-tc-1"]}
+{"event_id": "hercules-20261209-equity", "investor_id": "square-peg", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["hc-blog-1", "hc-tc-1"]}
+{"event_id": "hercules-20261209-equity", "investor_id": "skip-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["hc-blog-1", "hc-tc-1"]}
+{"event_id": "hercules-20261209-equity", "investor_id": "athletic-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["hc-blog-1", "hc-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "norwest", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "galaxy-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "canary", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "illuminate", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "f-prime", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "vaneck", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "karta-20261209-equity", "investor_id": "thayer-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kt-site-1", "kt-tc-1"]}
+{"event_id": "astrocade-20261209-equity", "investor_id": "sequoia", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["as-tc-1"]}
+{"event_id": "astrocade-20261209-equity", "investor_id": "peak-xv-partners", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["as-tc-1"]}
+{"event_id": "agentphone-20261209-equity", "investor_id": "robinhood-ventures", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["ap-tc-1"]}
+{"event_id": "agentphone-20261209-equity", "investor_id": "swift-ventures", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["ap-tc-1"]}
+{"event_id": "agentphone-20261209-equity", "investor_id": "y-combinator", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["ap-tc-1"]}
+{"event_id": "agentphone-20261209-equity", "investor_id": "pioneer-fund", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["ap-tc-1"]}
+{"event_id": "agentphone-20261209-equity", "investor_id": "rebel-fund", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["ap-tc-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "usit", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "third-point-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "liquid-2", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "dcvc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "fidelity-international", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "jpmorgan", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "atom-computing-20261208-equity", "investor_id": "general-innovation", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ac-site-1", "ac-cbn-1"]}
+{"event_id": "quobly-20261208-equity", "investor_id": "isalt", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["qb-site-1", "qb-te-1"]}
+{"event_id": "quobly-20261208-equity", "investor_id": "alc-capital", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["qb-site-1", "qb-te-1"]}
+{"event_id": "quobly-20261208-equity", "investor_id": "fid-bpifrance", "role": "participant", "investment_amount": null, "currency": "EUR", "evidence_ids": ["qb-site-1", "qb-te-1"]}
