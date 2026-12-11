@@ -15401,11 +15401,283 @@
    "first_collected_at": "2026-12-10T00:05:00+00:00",
    "last_collected_at": "2026-12-10T00:05:00+00:00",
    "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "canonical_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "canonical_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "canonical_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "canonical_url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "canonical_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.runlayer.com/blog/series-b",
+   "canonical_url": "https://www.runlayer.com/blog/series-b",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.runlayer.com/",
+   "canonical_url": "https://www.runlayer.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.iconiq.com/growth/insights/partnering-with-runlayer-building-the-control-layer-for-enterprise-ai",
+   "canonical_url": "https://www.iconiq.com/growth/insights/partnering-with-runlayer-building-the-control-layer-for-enterprise-ai",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+   "canonical_url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/",
+   "canonical_url": "https://auterion.com/auterion-raises-150-million-series-c-led-by-valor-equity-partners/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://auterion.com/",
+   "canonical_url": "https://auterion.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.lenorahealth.com/",
+   "canonical_url": "https://www.lenorahealth.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://conduct.ai/",
+   "canonical_url": "https://conduct.ai/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://conduct.ai/press",
+   "canonical_url": "https://conduct.ai/press",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "canonical_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sunflower-launches-in-the-app-store-a-calm-inbox-that-works-for-you-302962899.html",
+   "canonical_url": "https://www.prnewswire.com/news-releases/sunflower-launches-in-the-app-store-a-calm-inbox-that-works-for-you-302962899.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419238/0/en/ex-tesla-team-raises-20m-seed-to-build-europe-s-powered-land-platform.html",
+   "canonical_url": "https://www.globenewswire.com/news-release/2026/12/10/3419238/0/en/ex-tesla-team-raises-20m-seed-to-build-europe-s-powered-land-platform.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html",
+   "canonical_url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+   "canonical_url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+   "canonical_url": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.axios.com/2026/12/10/auterion-drone-software",
+   "canonical_url": "https://www.axios.com/2026/12/10/auterion-drone-software",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/",
+   "canonical_url": "https://tech.eu/2026/12/10/auterion-raises-150m-series-c-to-tackle-vendor-lock-in-in-autonomous-defence-systems/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://techfundingnews.com/auterion-raises-150m-at-a-reported-1-75b-valuation-to-unify-military-drones-on-one-open-platform/",
+   "canonical_url": "https://techfundingnews.com/auterion-raises-150m-at-a-reported-1-75b-valuation-to-unify-military-drones-on-one-open-platform/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
+   "canonical_url": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+   "canonical_url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://bullhoundcapital.com",
+   "canonical_url": "https://bullhoundcapital.com",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+   "canonical_url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "canonical_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+   "canonical_url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.finsmes.com/2026/12/hubber-raises-20m-in-seed-funding.html",
+   "canonical_url": "https://www.finsmes.com/2026/12/hubber-raises-20m-in-seed-funding.html",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://transportandenergy.com/2026/12/10/hubber-raises-15-4m-to-build-powered-land-platform/",
+   "canonical_url": "https://transportandenergy.com/2026/12/10/hubber-raises-15-4m-to-build-powered-land-platform/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://www.tmcnet.com/insight/hubber-raises-20m-to-build-urban-powerhubs-for-fleets-and-ai-d92045",
+   "canonical_url": "https://www.tmcnet.com/insight/hubber-raises-20m-to-build-urban-powerhubs-for-fleets-and-ai-d92045",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://hubber.co",
+   "canonical_url": "https://hubber.co",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
+  },
+  {
+   "url": "https://refreshmiami.com/news/sunflower-raises-4-2m-to-make-email-less-miserable/",
+   "canonical_url": "https://refreshmiami.com/news/sunflower-raises-4-2m-to-make-email-less-miserable/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-11T00:20:00+00:00",
+   "last_collected_at": "2026-12-11T00:20:00+00:00",
+   "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-10T00:05:00+00:00",
-  "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
-  "count": 1402
+  "last_updated": "2026-12-11T00:20:00+00:00",
+  "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46",
+  "count": 1436
  }
 }

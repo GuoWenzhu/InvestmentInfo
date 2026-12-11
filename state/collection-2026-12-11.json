@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a26266-c5c4-7ba4-838e-4cb1d7e48b46",
+ "issue_identifier": "TECH-211",
+ "collected_at": "2026-12-11T00:20:00+00:00",
+ "window_start": "2026-12-10T00:04:55Z",
+ "window_end": "2026-12-11T00:00:00Z",
+ "window_note": "标准48小时窗口（2026-12-10T00:04:55Z-2026-12-11T00:00:00Z），与上轮（TECH-208）window_end无缝衔接。窗内为周四（12-10）全天。8入口全部可达（7面板源+按事件核验官方路径）；受限为事件核验路径反爬（GlobeNewswire Hubber直连403、Sifted BFL-Mimic与Bullhound正文Pro墙403——标题/快照+多源全文一致替代核验，同先例）与官网无公告留痕（lenorahealth.com无公告页→Lenora中置信；hubber.co JS渲染未能内容级核验）。窗内新增9笔（披露日2026-12-10：股权7笔Runlayer $90M B/ICONIQ领投·Rogo $400M E/Bessemer+GC联合领投·Conduct $100M B/ICONIQ领投·Hubber $20M种子/EIP+Extantia+ZeroInfinity三家co-led·Auterion $150M C/Valor领投·Lenora Health $7.5M growth/Edison领投·Sunflower $4.2M种子累计/无领投角色undisclosed；基金募集1笔Bullhound Capital Fund VII €320M首关；并购1笔BFL收购mimic robotics九位数对价未披露——高置信8+中置信1）+历史回补1笔（hubber-202508-debt £60M资产级融资便利，披露2025-08月精度，TC种子报道历史段落+tmcnet双渠道，中置信；根因=本窗种子轮核验同文触发发现，非扫描遗漏）。更正0笔。排除：TC其余14条（抹黑运动分析/StrictlyVC活动/Rocket Money $27.5M FTC和解罚款/Nvidia国会证词/Google工程师辞职/FBI泄露/Allstate宕机/Gemini Chrome功能/Google购物协议/Instinct产品/Meta Edits付费/Muse集成/Nscale暂停建设+放弃$1.65bn收购（企业事件非新融资）/Uber EV功能）+CBN其余2条（防务统计文Auterion离散事件已提取后统计口径排除/上市公司并购统计文SpaceX-Cursor与Nvidia-HF为年内已录或窗口外汇总）+CBN 2027预测观点文（T4）+Sifted其余3条（Inherent-Callosum合作/State of US investing分析/Brazil观点文；12-09的7条上轮已核验）+QuantumLight $1bn基金目标（Sifted标题'targets...reports say'——基金目标未关闭非已关闭基金，非事件留痕）+启明0新增+Accel/NVCA/Techstars零产出。金额口径冲突留痕：Auterion官方PR无估值vs Axios/FT第三方$1.75B（按官方登记）；Rogo官方JPM子机构命名差异；Sunflower TC-vs官方PR天使名单差异；BFL-Mimic nine-figure无精确金额amount=null；Bullhound €320M首关vs €400M目标终关口径。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（12-10批次20条）逐条全文核验：5笔股权入账（Runlayer $90M B ICONIQ/Rogo $400M E Bessemer+GC/Conduct $100M B ICONIQ/Hubber $20M种子三家co-led/Sunflower $4.2M种子累计）+回补发现1笔（Hubber £60M 2025-08债务便利经种子报道历史段落）；Rocket Money FTC和解（罚款非融资）、Nscale暂停建设+放弃收购（企业事件）定性排除；其余12条非融资留痕。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（12-10发布7条）：3笔入账（Bullhound Capital €320M Fund VII首关/BFL收购mimic robotics/QuantumLight $1bn基金目标——第三项为'targets...reports say'基金目标未关闭，按非事件留痕排除不入账，实际新增2笔）+Inherent-Callosum合作/State of US investing分析/Brazil观点文3条排除；正文Pro墙403两篇（Bullhound/BFL-Mimic）经tech.eu全文+bfl.ai官方博客+GlobeNewswire官方PR多源核验；打破连续零产出（上一轮零产出1次）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（12-10发布4条）；防务统计文提取Auterion $150M C离散事件入账（官方PR全文核验，同Atom/Quobly先例）+Lenora Health $7.5M Exclusive入账；防务统计口径（2026 $38.6B三倍）与上市公司并购统计文（SpaceX-Cursor/Nvidia-HF年内汇总口径）排除留痕；2027预测观点文归T4排除。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新Blue Origin（12-07）/Mint Security（12-01）均已在台账；窗内零新增（连续第3次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026最新条目（上证智鹰奖项/Vol.39/大晓机器人访谈/清科VENTURE50榜单）均为上轮已核验排除项；窗内零新增（连续第14次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200（Q3 2026 Venture Monitor口径未变：US VC deal value $515.8B through Q3/AI占82.7%等）；季度统计源。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第58个成功采集日零产出，降级处置仍待授权。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-11T00:20:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "15次核验：rogo.com官方博客全文200（全名单+ARR口径）；runlayer.com官方博客banner+站点schema全文200；iconiq.com官方投资观点全文200（领投确认+名单）；conduct.ai官网+press kit全文200（$100M Series B@$1.35B官方字段）；auterion.com官方PR全文200（Valor领投+137 Ventures+无估值）；lenorahealth.com官网200（无公告页→中置信因素）；bfl.ai官方博客全文200（收购mimic全文）；PRNewswire Sunflower官方稿全文200；GlobeNewswire Hubber直连403（标题+正文经搜索快照，TC/FinSMEs/Transport&Energy三媒体一致）；GlobeNewswire BFL-Mimic经搜索快照（WIRED/tech.eu/TNW一致）；bullhoundcapital.com经tech.eu文内链接登记（未逐页核验）；hubber.co可达但JS渲染未能内容级核验（域名归属待确认）。官方域名本轮确认8家：rogo.com/runlayer.com/iconiq.com/conduct.ai/auterion.com/lenorahealth.com/bfl.ai/sunflower.me。"
+  }
+ ]
+}

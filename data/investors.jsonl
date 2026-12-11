@@ -756,3 +756,17 @@
 {"investor_id": "square-peg", "name": "Square Peg", "aliases": ["Square Peg Capital"], "parent_id": null}
 {"investor_id": "skip-capital", "name": "Skip Capital", "aliases": [], "parent_id": null}
 {"investor_id": "athletic-ventures", "name": "Athletic Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "pershing-square", "name": "Pershing Square", "aliases": ["Pershing Square Capital Management"], "parent_id": null}
+{"investor_id": "geodesic-capital", "name": "Geodesic Capital", "aliases": ["Geodesic Capital"], "parent_id": null}
+{"investor_id": "mantis", "name": "Mantis", "aliases": ["Mantis"], "parent_id": null}
+{"investor_id": "jpmorgan-growth-equity-partners", "name": "J.P. Morgan Equity Growth Partners", "aliases": ["J.P. Morgan Growth Equity Partners（TC口径）"], "parent_id": "jpmorgan"}
+{"investor_id": "sap", "name": "SAP", "aliases": ["SAP SE"], "parent_id": null}
+{"investor_id": "thomson-reuters-ventures", "name": "Thomson Reuters Ventures", "aliases": ["Thomson Reuters Ventures"], "parent_id": null}
+{"investor_id": "offline-ventures", "name": "Offline Ventures", "aliases": ["Offline Ventures"], "parent_id": null}
+{"investor_id": "theory-forge-ventures", "name": "Theory Forge Ventures", "aliases": ["Theory Forge Ventures"], "parent_id": null}
+{"investor_id": "accelerator-ventures", "name": "Accelerator Ventures", "aliases": ["Accelerator Ventures"], "parent_id": null}
+{"investor_id": "extantia", "name": "Extantia", "aliases": ["Extantia Capital"], "parent_id": null}
+{"investor_id": "british-business-bank", "name": "British Business Bank", "aliases": ["British Business Bank（英国政府背景）"], "parent_id": null}
+{"investor_id": "satya-nadella", "name": "Satya Nadella", "aliases": ["Satya Nadella（Microsoft CEO，个人天使）"], "parent_id": null}
+{"investor_id": "mustafa-suleyman", "name": "Mustafa Suleyman", "aliases": ["Mustafa Suleyman（Microsoft AI负责人，个人天使）"], "parent_id": null}
+{"investor_id": "jeff-weiner", "name": "Jeff Weiner", "aliases": ["Jeff Weiner（前LinkedIn CEO，个人天使）"], "parent_id": null}
