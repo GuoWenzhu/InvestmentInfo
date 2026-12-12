@@ -1126,6 +1126,28 @@
    "report_path": "reports/2026-12-11-daily.md",
    "publication_comment_id": "01a26271-f5de-77ad-9c23-475f983bff00",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-11T00:12:45Z，comment 01a26271-f5de-77ad-9c23-475f983bff00）；同Issue不重复发布。窗口（2026-12-10T00:04:55Z-2026-12-11T00:00:00Z，周四全天）新增9笔（披露日2026-12-10：股权7笔Runlayer $90M B/ICONIQ·Rogo $400M E/Bessemer+GC·Conduct $100M B/ICONIQ·Hubber $20M种子/EIP+Extantia+ZeroInfinity三家co-led·Auterion $150M C/Valor领投·Lenora Health $7.5M growth/Edison领投中置信·Sunflower $4.2M种子累计无领投；基金募集1笔Bullhound Capital Fund VII €320M首关/BBB €60M LP；并购1笔BFL收购mimic robotics九位数未披露，高置信8+中置信1）+回补1笔（hubber-202508-debt £60M 2025-08资产级融资便利，TC种子报道历史段落触发发现，非扫描遗漏）；QuantumLight $1bn基金目标未关闭按非事件排除留痕，Nscale暂停建设/放弃收购与Rocket Money罚款非融资留痕；待回补候选2项登记（Rogo 2026-04 C轮/Conduct 2026-06 A轮）；Auterion官方无估值vs第三方$1.75B等4项冲突留痕；8入口全可达（GlobeNewswire 403快照+Sifted Pro墙403两处受限）；Techstars连续58日零产出待授权；data/累计260笔；validate通过0疑似重复+7单测OK；processed-urls 1402->1436；main提交5cff632已推送（ssh.github.com:443），回执提交随后。"
+  },
+  {
+   "date": "2026-12-12",
+   "run_key": "2026-12-12",
+   "issue_id": "01a2678d-073f-711f-a749-26d403740435",
+   "issue_identifier": "TECH-214",
+   "event_ids": [
+    "karman-20261211-equity",
+    "prime-minute-20261211-equity",
+    "amca-20261209-mixed",
+    "overland-ai-20261208-mixed",
+    "kaon-20261209-equity",
+    "zainar-20261210-equity",
+    "giga-energy-20261209-mixed"
+   ],
+   "revision": 1,
+   "status": "delivered",
+   "window_start": "2026-12-11T00:00:00Z",
+   "window_end": "2026-12-12T00:00:25Z",
+   "report_path": "reports/2026-12-12-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "publication_comment_id由回执提交补录（主提交先行、评论交付随后，同既有流程）。"
   }
  ]
 }

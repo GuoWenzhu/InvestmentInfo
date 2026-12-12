@@ -770,3 +770,25 @@
 {"investor_id": "satya-nadella", "name": "Satya Nadella", "aliases": ["Satya Nadella（Microsoft CEO，个人天使）"], "parent_id": null}
 {"investor_id": "mustafa-suleyman", "name": "Mustafa Suleyman", "aliases": ["Mustafa Suleyman（Microsoft AI负责人，个人天使）"], "parent_id": null}
 {"investor_id": "jeff-weiner", "name": "Jeff Weiner", "aliases": ["Jeff Weiner（前LinkedIn CEO，个人天使）"], "parent_id": null}
+{"investor_id": "interlagos-capital", "name": "Interlagos Capital", "aliases": ["Interlagos"], "parent_id": null}
+{"investor_id": "riot-ventures", "name": "Riot Ventures", "aliases": ["Riot Ventures（太空/防务风投）"], "parent_id": null}
+{"investor_id": "jane-street", "name": "Jane Street", "aliases": ["Jane Street（量化交易公司战略参投）"], "parent_id": null}
+{"investor_id": "microsoft", "name": "Microsoft", "aliases": ["Microsoft（公司战略参投）"], "parent_id": null}
+{"investor_id": "caffeinated-capital", "name": "Caffeinated Capital", "aliases": [], "parent_id": null}
+{"investor_id": "western-alliance-bank", "name": "Western Alliance Bank", "aliases": ["Western Alliance"], "parent_id": null}
+{"investor_id": "first-citizens-innovation-banking", "name": "First Citizens Innovation Banking", "aliases": ["First Citizens"], "parent_id": null}
+{"investor_id": "triplepoint-capital", "name": "TriplePoint Capital", "aliases": [], "parent_id": null}
+{"investor_id": "manhattan-venture-partners", "name": "Manhattan Venture Partners", "aliases": ["MVP"], "parent_id": null}
+{"investor_id": "point72-ventures", "name": "Point72 Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "ascend", "name": "Ascend", "aliases": ["Ascend（Overland AI官方名单回投方，具体主体全称待核验）"], "parent_id": null}
+{"investor_id": "steve-jurvetson", "name": "Steve Jurvetson", "aliases": ["Steve Jurvetson（ZaiNar与SpaceX董事会成员，个人投资人）"], "parent_id": null}
+{"investor_id": "ifmagic-ventures", "name": "IfMagic Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "open-doors", "name": "Open Doors", "aliases": ["Open Doors（ZaiNar官方名单参投方）"], "parent_id": null}
+{"investor_id": "alpana", "name": "Alpana", "aliases": ["Alpana（ZaiNar官方名单参投方）"], "parent_id": null}
+{"investor_id": "wisdom-ventures", "name": "Wisdom Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "civ", "name": "CIV", "aliases": ["CIV（风投机构，Giga Energy股权领投方）"], "parent_id": null}
+{"investor_id": "westly-group", "name": "Westly Group", "aliases": [], "parent_id": null}
+{"investor_id": "prologis-ventures", "name": "Prologis Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "upper90", "name": "Upper90", "aliases": [], "parent_id": null}
+{"investor_id": "battery-global-advisors", "name": "Battery Global Advisors (BGA)", "aliases": ["BGA"], "parent_id": null}
+{"investor_id": "cerberus", "name": "Cerberus", "aliases": ["Cerberus（Kaon参投方，citeline口径，BW正文403未逐字核验）"], "parent_id": null}

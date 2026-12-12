@@ -1177,3 +1177,49 @@
 {"event_id": "sunflower-20261210-equity", "investor_id": "theory-forge-ventures", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["sf-wire-1", "sf-tc-1"]}
 {"event_id": "sunflower-20261210-equity", "investor_id": "slow-ventures", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["sf-wire-1", "sf-tc-1"]}
 {"event_id": "bullhound-capital-20261210-fundraising", "investor_id": "british-business-bank", "role": "participant", "investment_amount": 60000000, "currency": "EUR", "evidence_ids": ["bc-te-1"]}
+{"event_id": "karman-20261211-equity", "investor_id": "interlagos-capital", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["karman-tc-1", "karman-cbn-1", "karman-site-1"]}
+{"event_id": "karman-20261211-equity", "investor_id": "riot-ventures", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["karman-tc-1", "karman-cbn-1", "karman-site-1"]}
+{"event_id": "karman-20261211-equity", "investor_id": "google", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["karman-tc-1", "karman-cbn-1", "karman-site-1"]}
+{"event_id": "karman-20261211-equity", "investor_id": "microsoft", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["karman-tc-1", "karman-cbn-1", "karman-site-1"]}
+{"event_id": "karman-20261211-equity", "investor_id": "jane-street", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["karman-tc-1", "karman-cbn-1", "karman-site-1"]}
+{"event_id": "prime-minute-20261211-equity", "investor_id": "eclipse-ventures", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["pm-tc-1", "pm-site-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "a16z", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "lightspeed-venture-partners", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "caffeinated-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "altimeter", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "lux-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "construct-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "jpmorgan", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "amca-20261209-mixed", "investor_id": "erebor-bank", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["amca-off-1", "amca-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "benchmark", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "paradigm", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "nea", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "sands-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "manhattan-venture-partners", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "8vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "point72-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "valor-equity-partners", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "atreides", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "stepstone", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "ascend", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "triplepoint-capital", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "overland-ai-20261208-mixed", "investor_id": "erebor-bank", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["ov-off-1", "ov-cbn-1"]}
+{"event_id": "kaon-20261209-equity", "investor_id": "a16z", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["kaon-bw-1", "kaon-a16z-1", "kaon-site-1", "kaon-cbn-1"]}
+{"event_id": "kaon-20261209-equity", "investor_id": "uc-investments", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["kaon-bw-1", "kaon-a16z-1", "kaon-site-1", "kaon-cbn-1"]}
+{"event_id": "kaon-20261209-equity", "investor_id": "cerberus", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kaon-bw-1", "kaon-a16z-1", "kaon-site-1", "kaon-cbn-1"]}
+{"event_id": "kaon-20261209-equity", "investor_id": "radical-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kaon-bw-1", "kaon-a16z-1", "kaon-site-1", "kaon-cbn-1"]}
+{"event_id": "zainar-20261210-equity", "investor_id": "steve-jurvetson", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["zn-off-1", "zn-cbn-1"]}
+{"event_id": "zainar-20261210-equity", "investor_id": "ifmagic-ventures", "role": "co_lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["zn-off-1", "zn-cbn-1"]}
+{"event_id": "zainar-20261210-equity", "investor_id": "open-doors", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["zn-off-1", "zn-cbn-1"]}
+{"event_id": "zainar-20261210-equity", "investor_id": "general-innovation", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["zn-off-1", "zn-cbn-1"]}
+{"event_id": "zainar-20261210-equity", "investor_id": "alpana", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["zn-off-1", "zn-cbn-1"]}
+{"event_id": "zainar-20261210-equity", "investor_id": "wisdom-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["zn-off-1", "zn-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "civ", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "spark-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "lowercarbon-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "westly-group", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "magnetar-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "prologis-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "upper90", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "uncorrelated-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
+{"event_id": "giga-energy-20261209-mixed", "investor_id": "battery-global-advisors", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["gg-off-1", "gg-cbn-1"]}
