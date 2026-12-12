@@ -1146,8 +1146,8 @@
    "window_start": "2026-12-11T00:00:00Z",
    "window_end": "2026-12-12T00:00:25Z",
    "report_path": "reports/2026-12-12-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "publication_comment_id由回执提交补录（主提交先行、评论交付随后，同既有流程）。"
+   "publication_comment_id": "01a26796-f023-714f-8592-5d64a83795c2",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-12T00:11:14Z，comment 01a26796-f023-714f-8592-5d64a83795c2）；同Issue不重复发布。窗口（2026-12-11T00:00:00Z-2026-12-12T00:00:25Z，周五全天）窗内新增2笔（披露12-11股权2笔：Karman $320M B/Interlagos+Riot联合领投·Prime Minute $24.5M累计/Eclipse领投pre-seed+$9.5M SAFE，均中置信）+回补5笔（披露12-08/09/10，全部高置信官方核验：Amca $960M C=a16z $660M股权+JPM/Erebor $300M债务·Overland AI $360M B=Benchmark $300M@$1.5B+TriplePoint $60M债务·Kaon $265M出坑累计/a16z+UC Investments·ZaiNar $190M A2@$3.5B/Jurvetson+IfMagic·Giga Energy $465M=CIV $155M股权+$310M债务[Bloomberg引CEO口径]）；回补根因=CBN周榜12-11T18:58Z发布触发集中提取，垂直行业媒体首发缺口（TECH-199登记）时序型缺口非扫描过错；周榜4笔已录项复核零更正；Graphcore seeks-funds非事件（QuantumLight先例）与Tom Brown慈善赠予等排除留痕；8入口全可达（BusinessWire Kaon 403快照+Sifted Pro墙403受限留痕）；Techstars连续59日零产出待授权；data/累计267笔；validate通过0疑似重复+7单测OK；processed-urls 1436->1460；main主提交e225054已推送（ssh.github.com:443，用户密钥GIT_SSH_COMMAND单次调用无配置改动），回执提交随后。"
   }
  ]
 }

@@ -1,18 +1,68 @@
 {
-  "issue_id": "01a2678d-073f-711f-a749-26d403740435",
-  "issue_identifier": "TECH-214",
-  "collected_at": "2026-12-12T00:06:27+00:00",
-  "window_start": "2026-12-11T00:00:00Z",
-  "window_end": "2026-12-12T00:00:25Z",
-  "window_note": "标准48小时窗口（2026-12-11T00:00:00Z-2026-12-12T00:00:25Z），与上轮（TECH-211）window_end无缝衔接。窗内为周五（12-11）全天。8入口全部可达（7面板源+按事件核验官方路径）；受限为事件核验路径反爬与官网无公告留痕（BusinessWire Kaon直连403——标题+搜索快照+多媒体一致替代核验，同GlobeNewswire先例；karmanindustries.com无公告页→Karman中置信；prime-minute.com无融资数字页→Prime Minute中置信；sifted Graphcore正文Pro墙403仅标题定性非事件）。窗内新增2笔（披露日2026-12-11，股权2笔：Karman $320M B/Interlagos+Riot联合领投·Prime Minute $24.5M累计/Eclipse领投pre-seed+$9.5M SAFE）+历史回补5笔（披露12-08/09/10，全部高置信：Amca $960M C=a16z领投$660M股权+JPM/Erebor安排$300M债务·Overland AI $360M B=Benchmark领投$300M股权@$1.5B+TriplePoint领投$60M债务·Kaon $265M出坑累计/a16z+UC Investments联合领投·ZaiNar $190M A2@$3.5B/Jurvetson+IfMagic联合领投·Giga Energy $465M=CIV领投$155M股权Series B+$310M债务[Bloomberg引CEO口径]）——回补根因=CBN周榜12-11T18:58Z（12-05~12-11 Top10）发布触发集中提取，5笔在各自披露窗口内面板（TC/Sifted/CBN日常feed）均未条目化：首发渠道为防务（Manufacturing Dive/Defense Daily/GeekWire/SiliconANGLE）、健康（BW+MassDevice+Axios Pro）、能源（Bloomberg/qz）垂直媒体与公司官网PR+付费墙Axios Pro——与TECH-199登记的'垂直行业媒体首发结构性缺口'一致，时序型缺口非扫描过错。更正0笔；周榜中Blue Origin/Exa/Rogo/Atom Computing 4笔与台账一致复核无更正。排除：TC其余7条（Tom Brown个人Anthropic股票赠特朗普账户约$2.4B慈善赠予/SpaceX数据中心围墙企业事务/Threads Close Friends产品/nationalizing AI观点文/Huang国会证词/Instinct App产品（上轮已留痕）/Nvidia股价行情）+Sifted 4条（Graphcore cofounder seeks funds—'—reports'募资意向报道非已关闭轮次按QuantumLight先例排除留痕、正文Pro墙403；deploying AI agents brnd内容；venture debt healthcare brnd内容；AI-native back office 134家名录—目录收录非融资事件）+CBN fintech 2027预测观点文（T4）+Accel TravelPlus IPO评论（IPO按先例不生成离散事件）+启明0新增+NVCA/Techstars零产出。金额口径冲突留痕：Karman投后$1.6B为TC口径（官方无PR）；Giga $155M/$310M拆分与$1.93B估值及'Series B'轮次名为Bloomberg引CEO口径（官方PR未细分）；ZaiNar $3.5B为Axios Pro引CEO投后口径；Kaon $265M为出坑累计口径（轮次未拆分）且参投名单Cerberus/Radical为citeline口径（BW正文403）；Prime Minute $24.5M为累计跨轮口径（pre-seed $15M+SAFE $9.5M）。",
-  "source_attempts": [
-    {"source_id": "techcrunch", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_with_output", "evidence_url": "https://techcrunch.com/feed/", "notes": "feed 200（12-11批次20条，含12-10深夜至12-11全天）逐条核验：2笔股权入账（Karman $320M Series B 16:10Z直连全文200/Prime Minute $24.5M累计特稿06:13Z fetch全文）；Tom Brown Anthropic股票赠予（慈善非融资）、SpaceX围墙（企业事务）、Threads产品、AI国有化观点、Huang证词、Instinct App产品、Nvidia行情定性排除；12-10T23:08Z及更早条目上轮（TECH-211）已逐条核验。"},
-    {"source_id": "sifted", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_zero_output", "evidence_url": "https://sifted.eu/feed", "notes": "RSS 200（12-11发布4条）：Graphcore cofounder seeks funds for new AI chip startup—'—reports'募资意向报道（非已关闭轮次，QuantumLight $1bn先例同型）非事件排除留痕、正文Pro墙403（fetch_content 403）；deploying AI agents与venture debt healthcare两篇brnd品牌内容排除；AI-native back office 134家名录（目录收录非融资事件，未逐家提取留痕）。窗内零离散融资。"},
-    {"source_id": "crunchbase_news", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_with_output", "evidence_url": "https://news.crunchbase.com/feed/", "notes": "feed 200（12-11发布2条）：周榜（Dec 5-11 Top10，18:58Z发布）离散事件提取——5笔回补入账（Amca/Overland AI/Kaon/ZaiNar/Giga Energy）+Karman佐证列名（已由TC先行入账，无重复计数）；Blue Origin $10B/Exa $500M/Rogo $400M/Atom Computing $355M 4笔与台账一致复核无更正；fintech 2027预测观点文（Crunchbase Predicts，T4）排除留痕。"},
-    {"source_id": "accel", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_zero_output", "evidence_url": "https://www.accel.com/news", "notes": "列表200（curl直连JS未渲染条目，fetch_content渲染核验完整列表）：最新TravelPlus's IPO评论（12-11，IPO按先例不生成离散事件留痕）；Blue Origin（12-07）/Mint Security（12-01）均已在台账；窗内零新增（连续第4次零产出）。"},
-    {"source_id": "qiming", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_zero_output", "evidence_url": "https://www.qimingvc.com/cn/newsroom", "notes": "页面200；12/2026最新条目（上证智鹰荣誉/Vol.39周报12.8/启明星访谈榜单）均为上轮已核验排除项；窗内零新增（连续第15次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"},
-    {"source_id": "nvca", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_zero_output", "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/", "notes": "页面200（Q3 2026 Venture Monitor口径未变：$515.8B through Q3/AI占82.7%）；季度统计源，窗内零新增。"},
-    {"source_id": "techstars", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_zero_output", "evidence_url": "https://www.techstars.com/portfolio", "notes": "目录200静态；连续第59个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"},
-    {"source_id": "company_official", "attempted_at": "2026-12-12T00:06:27+00:00", "status": "success_with_output", "evidence_url": "per_event", "notes": "10次核验：amca.com/news/series-c官方PR全文200/overland.ai newsroom官方PR全文200/zainartech.com官方PR全文200/gigaenergy.com官方PR全文200/kaon.bio官网200域名核验/a16z.com investing-in-kaon快照核验/BusinessWire Kaon直连403（标题+搜索快照+fiercebiotech/massdevice/Axios/citeline多媒体一致，同GlobeNewswire先例）/karmanindustries.com 200无公告页（news/press 404→Karman中置信因素）/prime-minute.com 200有Eclipse与8VC引言但无融资数字页（PM中置信因素）。官方域名本轮确认7家：amca.com/overland.ai/zainartech.com/gigaenergy.com/kaon.bio/karmanindustries.com/prime-minute.com。"}
-  ]
+ "issue_id": "01a2678d-073f-711f-a749-26d403740435",
+ "issue_identifier": "TECH-214",
+ "collected_at": "2026-12-12T00:06:27+00:00",
+ "window_start": "2026-12-11T00:00:00Z",
+ "window_end": "2026-12-12T00:00:25Z",
+ "window_note": "标准48小时窗口（2026-12-11T00:00:00Z-2026-12-12T00:00:25Z），与上轮（TECH-211）window_end无缝衔接。窗内为周五（12-11）全天。8入口全部可达（7面板源+按事件核验官方路径）；受限为事件核验路径反爬与官网无公告留痕（BusinessWire Kaon直连403——标题+搜索快照+多媒体一致替代核验，同GlobeNewswire先例；karmanindustries.com无公告页→Karman中置信；prime-minute.com无融资数字页→Prime Minute中置信；sifted Graphcore正文Pro墙403仅标题定性非事件）。窗内新增2笔（披露日2026-12-11，股权2笔：Karman $320M B/Interlagos+Riot联合领投·Prime Minute $24.5M累计/Eclipse领投pre-seed+$9.5M SAFE）+历史回补5笔（披露12-08/09/10，全部高置信：Amca $960M C=a16z领投$660M股权+JPM/Erebor安排$300M债务·Overland AI $360M B=Benchmark领投$300M股权@$1.5B+TriplePoint领投$60M债务·Kaon $265M出坑累计/a16z+UC Investments联合领投·ZaiNar $190M A2@$3.5B/Jurvetson+IfMagic联合领投·Giga Energy $465M=CIV领投$155M股权Series B+$310M债务[Bloomberg引CEO口径]）——回补根因=CBN周榜12-11T18:58Z（12-05~12-11 Top10）发布触发集中提取，5笔在各自披露窗口内面板（TC/Sifted/CBN日常feed）均未条目化：首发渠道为防务（Manufacturing Dive/Defense Daily/GeekWire/SiliconANGLE）、健康（BW+MassDevice+Axios Pro）、能源（Bloomberg/qz）垂直媒体与公司官网PR+付费墙Axios Pro——与TECH-199登记的'垂直行业媒体首发结构性缺口'一致，时序型缺口非扫描过错。更正0笔；周榜中Blue Origin/Exa/Rogo/Atom Computing 4笔与台账一致复核无更正。排除：TC其余7条（Tom Brown个人Anthropic股票赠特朗普账户约$2.4B慈善赠予/SpaceX数据中心围墙企业事务/Threads Close Friends产品/nationalizing AI观点文/Huang国会证词/Instinct App产品（上轮已留痕）/Nvidia股价行情）+Sifted 4条（Graphcore cofounder seeks funds—'—reports'募资意向报道非已关闭轮次按QuantumLight先例排除留痕、正文Pro墙403；deploying AI agents brnd内容；venture debt healthcare brnd内容；AI-native back office 134家名录—目录收录非融资事件）+CBN fintech 2027预测观点文（T4）+Accel TravelPlus IPO评论（IPO按先例不生成离散事件）+启明0新增+NVCA/Techstars零产出。金额口径冲突留痕：Karman投后$1.6B为TC口径（官方无PR）；Giga $155M/$310M拆分与$1.93B估值及'Series B'轮次名为Bloomberg引CEO口径（官方PR未细分）；ZaiNar $3.5B为Axios Pro引CEO投后口径；Kaon $265M为出坑累计口径（轮次未拆分）且参投名单Cerberus/Radical为citeline口径（BW正文403）；Prime Minute $24.5M为累计跨轮口径（pre-seed $15M+SAFE $9.5M）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（12-11批次20条，含12-10深夜至12-11全天）逐条核验：2笔股权入账（Karman $320M Series B 16:10Z直连全文200/Prime Minute $24.5M累计特稿06:13Z fetch全文）；Tom Brown Anthropic股票赠予（慈善非融资）、SpaceX围墙（企业事务）、Threads产品、AI国有化观点、Huang证词、Instinct App产品、Nvidia行情定性排除；12-10T23:08Z及更早条目上轮（TECH-211）已逐条核验。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（12-11发布4条）：Graphcore cofounder seeks funds for new AI chip startup—'—reports'募资意向报道（非已关闭轮次，QuantumLight $1bn先例同型）非事件排除留痕、正文Pro墙403（fetch_content 403）；deploying AI agents与venture debt healthcare两篇brnd品牌内容排除；AI-native back office 134家名录（目录收录非融资事件，未逐家提取留痕）。窗内零离散融资。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（12-11发布2条）：周榜（Dec 5-11 Top10，18:58Z发布）离散事件提取——5笔回补入账（Amca/Overland AI/Kaon/ZaiNar/Giga Energy）+Karman佐证列名（已由TC先行入账，无重复计数）；Blue Origin $10B/Exa $500M/Rogo $400M/Atom Computing $355M 4笔与台账一致复核无更正；fintech 2027预测观点文（Crunchbase Predicts，T4）排除留痕。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200（curl直连JS未渲染条目，fetch_content渲染核验完整列表）：最新TravelPlus's IPO评论（12-11，IPO按先例不生成离散事件留痕）；Blue Origin（12-07）/Mint Security（12-01）均已在台账；窗内零新增（连续第4次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026最新条目（上证智鹰荣誉/Vol.39周报12.8/启明星访谈榜单）均为上轮已核验排除项；窗内零新增（连续第15次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200（Q3 2026 Venture Monitor口径未变：$515.8B through Q3/AI占82.7%）；季度统计源，窗内零新增。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "目录200静态；连续第59个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-12T00:06:27+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "10次核验：amca.com/news/series-c官方PR全文200/overland.ai newsroom官方PR全文200/zainartech.com官方PR全文200/gigaenergy.com官方PR全文200/kaon.bio官网200域名核验/a16z.com investing-in-kaon快照核验/BusinessWire Kaon直连403（标题+搜索快照+fiercebiotech/massdevice/Axios/citeline多媒体一致，同GlobeNewswire先例）/karmanindustries.com 200无公告页（news/press 404→Karman中置信因素）/prime-minute.com 200有Eclipse与8VC引言但无融资数字页（PM中置信因素）。官方域名本轮确认7家：amca.com/overland.ai/zainartech.com/gigaenergy.com/kaon.bio/karmanindustries.com/prime-minute.com。"
+  }
+ ],
+ "publication_comment_id": "01a26796-f023-714f-8592-5d64a83795c2",
+ "published_at": "2026-12-12T00:11:14+00:00"
 }
