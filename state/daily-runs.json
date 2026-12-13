@@ -1156,12 +1156,12 @@
    "issue_identifier": "TECH-218",
    "event_ids": [],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-12T00:00:25Z",
    "window_end": "2026-12-13T00:00:25Z",
    "report_path": "reports/2026-12-13-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a26cb7-5d3b-7ec1-9be8-337cf05c510a",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-13T00:04:46Z，comment 01a26cb7-5d3b-7ec1-9be8-337cf05c510a）；同Issue不重复发布。窗口（2026-12-12T00:00:25Z-2026-12-13T00:00:25Z，周六全天）零事件真实零产出：7入口成功零产出（TC 9条逐条核验非融资：Hyprlabs产品发布/Mercor客户关系等；Sifted/CBN无新条目；Accel第5次/启明第16次/Techstars第60次零产出），NVCA 403×2首次网络失败（consecutive_failures=1，季度源无事件影响，未达观察门槛）；company_official复核4次：Karman官网新发现/newsroom媒体归档无融资公告中置信维持、Prime Minute官网无融资数字页（Eclipse Capital/Ventures命名差异留痕）中置信维持，均无更正；窗内新增0笔披露$0；台账累计267笔不变；validate通过0疑似重复+7单测OK；processed-urls 1460->1471；main提交194cf99已推送（ssh.github.com:443），回执提交随后。"
   }
  ]
 }
