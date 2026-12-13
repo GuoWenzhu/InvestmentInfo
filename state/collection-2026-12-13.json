@@ -1,0 +1,68 @@
+{
+ "issue_id": "01a26cb3-63b3-74b0-b993-54f36d8342e2",
+ "issue_identifier": "TECH-218",
+ "collected_at": "2026-12-13T00:11:00+00:00",
+ "window_start": "2026-12-12T00:00:25Z",
+ "window_end": "2026-12-13T00:00:25Z",
+ "window_note": "标准48小时窗口（2026-12-12T00:00:25Z-2026-12-13T00:00:25Z），与上轮（TECH-214）window_end无缝衔接。窗内为周六（12-12）全天。7入口成功读取零产出（TC 9条逐条核验均非融资；Sifted/CBN 12-12无新条目；Accel/启明/Techstars零新增）；NVCA直连403×2记网络失败（首次真实失败，季度统计源不影响事件样本）；company_official对上轮两笔中置信事件机会性复核4次：Karman官网新发现/newsroom媒体归档页（无融资公告，中置信因素不变）、Prime Minute官网无融资数字页（官网署名Eclipse Capital vs TC口径Eclipse Ventures同一主体命名差异留痕）——均无更正。窗内新增0笔、更正0笔、回补0笔；周六（美东周五晚间-周六）无条目化融资，单窗不下周末效应结论。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（12-12批次9条）逐条核验：Hyprlabs Roobot产品发布（正文无融资要素，12-12T00:11Z更新条目fetch正文+og:description核验）与Google/Mercor暂停合作（Forbes转引，企业事务）2条正文核验排除；Palantir派对致歉/Spotify仿品盘点/Rivian观点/安全人士作证/OpenAI营收放缓/阅读App盘点/Skylight Buddy产品7条定性排除；12-11T20:57Z及更早条目上轮已核验。窗内零融资。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；12-12无新条目，最新12-11T16:06Z已上轮处理；窗内零离散融资（连续零产出2次）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（10条）；12-12无新条目，最新12-11T18:58Z周榜已上轮处理；窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200（fetch渲染）；最新TravelPlus IPO评论12-11已排除；窗内零新增（连续第5次）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200（fetch渲染）；12/2026条目与上轮一致（荣誉/Vol.39 12.8/大晓机器人/清科VENTURE50 45项）；窗内零新增（连续第16次）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "network_failure",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "直连403两次（正常UA/Accept头）；首次真实失败，consecutive_failures=1；季度统计源无事件影响；下轮监测，按门槛连续3次失败+替代入口失败才转观察。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；连续第60个成功采集日零产出（降级处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-13T00:11:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "notes": "4次复核：karmanindustries.com/newsroom 200（媒体归档：Manufacturo/Facilities Dive/LA Times/DCD，无融资公告；news/press仍404）；karmanindustries.com首页200无融资信息；prime-minute.com/news 200无融资数字（Eclipse引言在，官网'Eclipse Capital'vs TC'Eclipse Ventures'命名差异留痕）。Karman/Prime Minute两笔中置信维持，无更正；无新官方域名登记。"
+  }
+ ],
+ "publication_comment_id": null,
+ "published_at": null
+}
