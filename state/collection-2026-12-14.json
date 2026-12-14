@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33",
+ "issue_identifier": "TECH-221",
+ "collected_at": "2026-12-14T00:02:00+00:00",
+ "window_start": "2026-12-13T00:00:25Z",
+ "window_end": "2026-12-14T00:00:24Z",
+ "window_note": "标准48小时窗口（2026-12-13T00:00:25Z-2026-12-14T00:00:24Z），与上轮（TECH-218）window_end无缝衔接。窗内为周日（12-13）全天。8入口全部成功读取零产出：TC 7条逐条核验均非融资（Apple 2027产品预测/交友App盘点/Claude用户调研/Megaspeed芯片走私调查/Rivian Mobility周报/AI viking slop社媒分析/Tetris防AI攻击研究）；Sifted/CBN窗内无新条目（最新仍12-11）；Accel列表无变化（TravelPlus IPO评论12-11+Blue Origin投资评论12-7均上轮已处理，TravelPlus评论URL本轮首次登记证据）；启明12/2026条目与上轮一致；Techstars静态目录无变化；NVCA本轮恢复可达200（上轮403×2网络失败未达3次门槛即恢复，Q3 2026快照不变：$515.8B through Q3/AI占82.7%）；company_official对Karman中置信事件机会性复核1次（/newsroom仍为媒体归档，无Series B融资PR无$1.6B估值公告，中置信维持），Prime Minute本轮未重复复核（12-13已核验无新触发）。窗内新增0笔、更正0笔、回补0笔；周日（美东）连续第二日周末窗口零产出，单窗不下周末效应结论。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-13T23:15:51Z）窗内7条（12-13发布）逐条核验均非融资：Apple 2027智能眼镜+iPhone产品预测/交友App盘点（Bumble BFF/Timeleft）/Claude用户AI安全调研（Anthropic 49万用户调查）/DC机构Megaspeed芯片走私调查（政府政策）/TC Mobility Rivian自动驾驶周报（newsletter观点）/AI viking slop社媒内容分析（Tetris游戏防AI网络攻击研究并入本批共7条定性排除）；12-12批次8条及更早上轮已核验。窗内零融资（连续零产出2次）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；12-13全天无新条目，最新仍12-11T16:06Z（Graphcore等5条，TECH-214已逐条核验排除）；窗内零离散融资（连续零产出3次）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-11T19:00:38Z）；12-13无新条目，最新仍12-11T18:58Z周榜+12-11T12:00Z fintech预测（均上轮处理）；窗内零新增（连续零产出2次）；周榜供给正常第3轮。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200（fetch渲染核验完整列表）；最新仍TravelPlus IPO评论（12-11，已按IPO先例排除，本轮首次登记该URL证据）+Our Investment in Blue Origin（12-7，上轮已处理，系已录事件blue-origin-20261207-equity的机构评论非新事件）；窗内零新增（连续第6次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200（fetch渲染核验）；12/2026最新条目与上轮一致（上证智鹰荣誉/Vol.39周报2026.12.8/大晓机器人访谈/清科VENTURE50榜单45项大奖/Vol.38 12.2），均为已核验排除项；窗内零新增（连续第17次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200恢复可达（上轮403×2网络失败，仅1次失败未达连续3次观察门槛即恢复；consecutive_failures归0，consecutive_reachable=1）；Q3 2026 PitchBook-NVCA Venture Monitor快照与上轮口径一致（美国VC deal value $515.8B through Q3/AI占82.7%/基金募集$108.5B且$500M+基金占78.1%/Q3仅18家IPO/992独角兽$5.7T），无新季度报告发布；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；独角兽名录与统计数字（29独角兽/$315B市值/$58B总融资/11173创始人）无变化；连续第61个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-14T00:02:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "notes": "机会性复核1次：karmanindustries.com/newsroom 200（仍是媒体提及归档：Manufacturo合作/DataCenterDynamics类媒体报道/HPU产品发布/TBPN CEO访谈），无Series B融资公告、无$320M或$1.6B估值表述——Karman（karman-20261211-equity）中置信因素维持不变，无更正；Prime Minute本轮未重复复核（12-13已核验：/news无融资数字，Eclipse命名差异留痕，无新触发）；无新官方域名登记。"
+  }
+ ]
+}

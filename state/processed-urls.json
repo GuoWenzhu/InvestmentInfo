@@ -15953,11 +15953,139 @@
    "first_collected_at": "2026-12-13T00:11:00+00:00",
    "last_collected_at": "2026-12-13T00:11:00+00:00",
    "issue_id": "01a26cb3-63b3-74b0-b993-54f36d8342e2"
+  },
+  {
+   "url": "https://techcrunch.com/feed/",
+   "canonical_url": "https://techcrunch.com/feed/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://sifted.eu/feed",
+   "canonical_url": "https://sifted.eu/feed",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://news.crunchbase.com/feed/",
+   "canonical_url": "https://news.crunchbase.com/feed/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://www.accel.com/news",
+   "canonical_url": "https://www.accel.com/news",
+   "source_id": "accel",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/newsroom",
+   "canonical_url": "https://www.qimingvc.com/cn/newsroom",
+   "source_id": "qiming",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://www.techstars.com/portfolio",
+   "canonical_url": "https://www.techstars.com/portfolio",
+   "source_id": "techstars",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "source_id": "nvca",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "canonical_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://www.accel.com/news/travelplus-s-ipo-refusing-to-quit",
+   "canonical_url": "https://www.accel.com/news/travelplus-s-ipo-refusing-to-quit",
+   "source_id": "accel",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+  },
+  {
+   "url": "https://karmanindustries.com/newsroom",
+   "canonical_url": "https://karmanindustries.com/newsroom",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-14T00:02:00+00:00",
+   "last_collected_at": "2026-12-14T00:02:00+00:00",
+   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-12T00:06:27+00:00",
-  "issue_id": "01a2678d-073f-711f-a749-26d403740435",
-  "count": 1460
+  "last_updated": "2026-12-14T00:02:00+00:00",
+  "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33",
+  "count": 1487
  }
 }
