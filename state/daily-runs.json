@@ -1190,12 +1190,12 @@
     "kara-20261214-equity"
    ],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-14T00:00:25Z",
    "window_end": "2026-12-15T00:00:32Z",
    "report_path": "reports/2026-12-15-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a2770a-5d46-71a4-b6fd-4e9aa7918ac2",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-15T00:11:37+00:00，comment 01a2770a-5d46-71a4-b6fd-4e9aa7918ac2）；同Issue不重复发布。窗口（2026-12-14T00:00:25Z-2026-12-15T00:00:32Z，美东周一全天）新增5笔：ClickHouse $500M E @$25B（Goldman Sachs Alternatives Growth Equity领投，高置信）/Antares $465M D @$4B混合（Paradigm领投股权侧，高置信）/Monzo约$500M @$9.4B（DE Shaw Ventures领投，高置信）/Perplexity @$35B金额未披露（Nvidia参投，中置信）/Kara $8.2M种子（Initialized领投，中置信）；台账267→272；validate通过+7单测OK；processed-urls 1487→1517；main提交f81ed8d已推送。"
   }
  ]
 }
