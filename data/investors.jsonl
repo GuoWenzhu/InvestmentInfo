@@ -792,3 +792,14 @@
 {"investor_id": "upper90", "name": "Upper90", "aliases": [], "parent_id": null}
 {"investor_id": "battery-global-advisors", "name": "Battery Global Advisors (BGA)", "aliases": ["BGA"], "parent_id": null}
 {"investor_id": "cerberus", "name": "Cerberus", "aliases": ["Cerberus（Kaon参投方，citeline口径，BW正文403未逐字核验）"], "parent_id": null}
+{"investor_id": "qrt", "name": "Qube Research & Technologies", "aliases": ["QRT", "Qube RT", "Qube Research and Technologies"], "parent_id": null}
+{"investor_id": "archerman-capital", "name": "Archerman Capital", "aliases": ["Archerman Capital"], "parent_id": null}
+{"investor_id": "bdt-msd-partners", "name": "BDT & MSD Partners", "aliases": ["BDT & MSD Partners", "BDT MSD"], "parent_id": null}
+{"investor_id": "hanabi-capital", "name": "Hanabi Capital", "aliases": ["Hanabi Capital"], "parent_id": null}
+{"investor_id": "20vc", "name": "20VC", "aliases": ["20VC Fund", "20vc"], "parent_id": null}
+{"investor_id": "de-shaw-ventures", "name": "DE Shaw Ventures", "aliases": ["DE Shaw Ventures", "D.E. Shaw Ventures"], "parent_id": "de-shaw"}
+{"investor_id": "amex-ventures", "name": "Amex Ventures", "aliases": ["Amex Ventures", "American Express Ventures"], "parent_id": null}
+{"investor_id": "initialized-capital", "name": "Initialized Capital", "aliases": ["Initialized Capital", "Initialized"], "parent_id": null}
+{"investor_id": "paul-graham", "name": "Paul Graham", "aliases": ["Paul Graham"], "parent_id": null}
+{"investor_id": "matt-bellamy", "name": "Matt Bellamy", "aliases": ["Matt Bellamy"], "parent_id": null}
+{"investor_id": "jason-miller", "name": "Jason Miller", "aliases": ["Jason Miller"], "parent_id": null}

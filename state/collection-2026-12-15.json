@@ -1,0 +1,77 @@
+{
+ "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+ "issue_identifier": "TECH-224",
+ "collected_at": "2026-12-15T00:07:00+00:00",
+ "window_start": "2026-12-14T00:00:25Z",
+ "window_end": "2026-12-15T00:00:32Z",
+ "window_note": "标准48小时窗口（2026-12-14T00:00:25Z-2026-12-15T00:00:32Z），与上轮（TECH-221）window_end无缝衔接。窗内为美东周一（12-14）全天。8入口全部成功读取零失败：TC 12-14批次13条逐条核验出4笔新融资（ClickHouse $500M Series E/Perplexity @$35B金额未披露/Antares $465M Series D股权+债务混合/Kara $8.2M种子）；Sifted 12-14批次5条出1笔（Monzo约$500M@$9.4B，tech.eu全文+Reuters/Bloomberg标题级佐证；另1条Ledger前员工$8M独家线索正文WAF-403且零佐证，登记待核验不录入）；CBN新增1条预测观点排除；Accel/启明/Techstars零新增；NVCA连续第2日可达快照不变；company_official按事件路径5次核验（ClickHouse/Antares官方PR全文、Kara/Monzo/Perplexity官网或CEO渠道核验）。窗内新增5笔、更正0笔、回补0笔；新登记待回补候选3项（Antares 2026-07 $470M Series C、ClickHouse 2026-01 $400M Series D、Perplexity 2025-09 $200M@$20B）；新登记待核验线索1项（Sifted Ledger前员工新公司$8M）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-15T00:00:53Z）窗内12-14批次13条逐条核验：4笔入账——ClickHouse $500M Series E @$25B（Goldman Sachs Alternatives Growth Equity领投，官方博客+TC双源）、Perplexity新一轮@$35B估值（CEO LinkedIn披露，金额未披露，Nvidia参投，Bloomberg/Quartz标题级佐证，中置信）、Antares $465M Series D @$4B post-money（Paradigm领投股权侧，股权+债务混合拆分未披露，官方PR+TC双源）、Kara $8.2M种子（Initialized Capital领投+PG等天使，TC独家，官网无PR，中置信）；9条排除（Kodiak无人卡车为Ikea商用承运/Vay扩张Austin经标题+feed摘要核验为业务里程碑，OpenAI Skydive/Apple Siri Recap/Disney+-TikTok/Google Gemini代理/iPod复刻App为产品，Microsoft 365故障为运维，AI黑客攻政府网站为安全报道）；12-13批次7条上轮已核验。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；12-14批次5条：Monzo raises $500m at $9.4bn valuation（11:27Z）入账——Sifted正文WAF-403（suprema/Starforge/Riverlane先例同型），经tech.eu全文200（CEO/investor双引言）+Reuters/Bloomberg/Axios/Finextra/FinTech Futures/The Paypers/Finovate标题级一致佐证核验；Exclusive: Ledger veterans raise $8m round for new cybersecurity startup（16:07Z）正文403、Google News/Bing News无任何其他媒体索引、公司名不可知——按'标题/摘要不冒充全文'规则登记待核验线索不录入事件；European investors' generosity/Humanoid startups to watch/Dawn Capital SaaSpocalypse 3条观点/盘点排除；12-11及更早已处理。文章页WAF-403持续，正文核验依赖佐证路径。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200；12-14新增1条Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars（12:00Z）——2027展望预测观点，T4类目排除（同系列先例）；周榜（12-11T18:58Z）与fintech预测（12-11）上轮已处理；窗内零离散融资（连续零产出3次）；周榜供给正常第4轮。注：feed lastBuildDate（12-11T19:39Z）与条目pubDate（12-14T12:00Z）并存，记录为feed元数据滞后现象。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200（fetch渲染核验）；最新仍TravelPlus IPO评论（12-11）+Our Investment in Blue Origin（12-7），均上轮已处理；窗内零新增（连续第7次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200（fetch渲染核验）；12/2026最新条目与上轮一致（上证智鹰荣誉/Vol.39周报2026.12.8/大晓机器人访谈/清科VENTURE50榜单45项大奖/Vol.38 12.2），均为已核验排除项；窗内零新增（连续第18次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第2次可达（consecutive_reachable=2）；Q3 2026 PitchBook-NVCA Venture Monitor快照与上轮口径一致（美国VC deal value $515.8B through Q3/AI占82.7%为数据集最高年度占比/基金募集$108.5B且$500M+基金占78.1%仅占关闭数量6.0%/Q3仅18家IPO/992独角兽合计$5.7T），无新季度报告发布；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；独角兽名录与统计数字（29独角兽/$315B市值/$58B总融资/11173创始人）无变化；连续第62个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-15T00:07:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "按事件路径5次核验：clickhouse.com/blog官方博客全文200（$500M Series E @$25B、Goldman Sachs Alternatives Growth Equity领投、QRT/Archerman新入+10家既有名单、Nikesh Arora入董事会——高置信基础）；antaresindustries.com/updates/series-d官方PR全文200（新官方域名antaresindustries.com确认；$465M D @$4B、Paradigm领投股权侧、混合拆分未披露、既有信贷额度扩展；BusinessWire同文发布本轮未单独抓取BW直连）；karalabs.ai 200（产品场景与TC一致，无融资公告页——Kara中置信因素）；monzo.com/press 200（JS渲染正文有限未见公告帖——官方表态经tech.eu全文CEO Diana Layfield引言核验）；Perplexity CEO LinkedIn帖auth wall未直接触达（TC逐字引文+Bloomberg标题'CEO Says'佐证登记——中置信因素之一）。官方域名本轮新增确认：antaresindustries.com、clickhouse.com（博客子域）、karalabs.ai。"
+  }
+ ],
+ "pending_backfill_candidates": [
+  "antares-2026xx-series-c：2026-07 $470M Series C（TC 2026-07-27报道回溯+官方PR回溯引用；tectonicdefense口径Paradigm+Caffeinated Capital联合领投待一手核验）",
+  "clickhouse-2026xx-series-d：2026-01 $400M Series D @$15B（TC回溯口径Dragoneer领投，官方PR回溯引用）",
+  "perplexity-2025xx-equity：2025-09 $200M@$20B（TC回溯；项目启动前历史轮，低优先级）",
+  "既有候选不变：rogo-2026-04 Series C、conduct-2026-06 Series A"
+ ],
+ "pending_verification_leads": [
+  "sifted-20261214-ledger-veterans-8m：Sifted独家'Ledger veterans raise $8m round for new cybersecurity startup'（12-14T16:07Z）——正文WAF-403、零外部佐证、公司名未知，标题/摘要不冒充全文，待正文可达或多源佐证后核验录入"
+ ],
+ "publication_comment_id": null,
+ "published_at": null
+}

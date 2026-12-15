@@ -1176,6 +1176,26 @@
    "report_path": "reports/2026-12-14-daily.md",
    "publication_comment_id": "01a271dd-45f1-7e5c-a674-9c3850ca3999",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-14T00:04:16+00:00，comment 01a271dd-45f1-7e5c-a674-9c3850ca3999）；同Issue不重复发布。窗口（2026-12-13T00:00:25Z-2026-12-14T00:00:24Z，周日全天）零事件真实零产出：8入口全部成功读取零失败（TC 7条逐条核验均非融资；Sifted/CBN无新条目；Accel/启明/Techstars零新增；NVCA恢复可达200 failure-streak关闭）；company_official复核Karman官网/newsroom无Series B PR无$1.6B表述中置信维持（Prime Minute未重复复核，12-13已核验无新触发）；窗内新增0笔披露$0；台账累计267笔不变；validate通过0疑似重复+7单测OK；processed-urls 1471->1487；main提交e03b713已推送（ssh.github.com:443），回执提交随后。"
+  },
+  {
+   "date": "2026-12-15",
+   "run_key": "2026-12-15",
+   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "issue_identifier": "TECH-224",
+   "event_ids": [
+    "clickhouse-20261214-equity",
+    "antares-20261214-mixed",
+    "monzo-20261214-equity",
+    "perplexity-20261214-equity",
+    "kara-20261214-equity"
+   ],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-14T00:00:25Z",
+   "window_end": "2026-12-15T00:00:32Z",
+   "report_path": "reports/2026-12-15-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
   }
  ]
 }
