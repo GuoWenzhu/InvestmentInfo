@@ -16251,12 +16251,13 @@
    "canonical_url": "https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/",
    "source_id": "sifted",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "registered",
-   "revision": 1,
-   "note": "独家线索（标题：Ledger前员工网络安全新公司$8M轮）——正文WAF-403无法核验、Google News/Bing News无任何其他媒体佐证、公司名未知：标题/摘要不冒充全文，不录入事件；登记待核验线索待正文可达或多源佐证"
+   "revision": 2,
+   "note": "独家线索（标题：Ledger前员工网络安全新公司$8M轮）——正文WAF-403无法核验、Google News/Bing News无任何其他媒体佐证、公司名未知：标题/摘要不冒充全文，不录入事件；登记待核验线索待正文可达或多源佐证",
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://sifted.eu/articles/europe-investing-startups-pension-funds/",
@@ -16359,82 +16360,254 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://sifted.eu/feed",
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://news.crunchbase.com/feed/",
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://www.accel.com/news",
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
-   "revision": 1
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
   },
   {
    "url": "https://www.techstars.com/portfolio",
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-15T00:07:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
    "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
    "event_id": null,
    "status": "source_entry_reachable",
+   "revision": 2,
+   "last_issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336"
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol40-20261215",
+   "canonical_url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol40-20261215",
+   "source_id": "qiming",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": null,
+   "status": "excluded_non_event",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "canonical_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "goodfire-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "canonical_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "freebuff-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+   "canonical_url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "shine-20261215-mixed",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "canonical_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "neuralwatt-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "canonical_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": null,
+   "status": "excluded_non_event",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "canonical_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": null,
+   "status": "excluded_non_event",
+   "revision": 1
+  },
+  {
+   "url": "https://www.goodfire.com/blog/our-series-c",
+   "canonical_url": "https://www.goodfire.com/blog/our-series-c",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "goodfire-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+   "canonical_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "freebuff-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://www.shinefusion.com/press-releases/shine-raises-more-than-300-million-from-leading-institutional-investors-to-accelerate-commercial-fusion-technology/",
+   "canonical_url": "https://www.shinefusion.com/press-releases/shine-raises-more-than-300-million-from-leading-institutional-investors-to-accelerate-commercial-fusion-technology/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "shine-20261215-mixed",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://neuralwatt.com/news/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers",
+   "canonical_url": "https://neuralwatt.com/news/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "neuralwatt-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://www.halterhq.com/news/halter-raises-series-f",
+   "canonical_url": "https://www.halterhq.com/news/halter-raises-series-f",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "halter-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "canonical_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "halter-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+   "canonical_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "freebuff-20261215-equity",
+   "status": "event_evidence",
+   "revision": 1
+  },
+  {
+   "url": "https://www.shinefusion.com/newsroom",
+   "canonical_url": "https://www.shinefusion.com/newsroom",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-16T00:25:00+00:00",
+   "last_collected_at": "2026-12-16T00:25:00+00:00",
+   "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+   "event_id": "shine-20261215-mixed",
+   "status": "official_domain_check",
    "revision": 1
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-15T00:07:00+00:00",
-  "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
-  "count": 1517
+  "last_updated": "2026-12-16T00:25:00+00:00",
+  "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+  "note": "TECH-227窗内登记：新增15条URL，更新8条既有条目（7入口重试+Ledger线索复查）。"
  }
 }

@@ -1246,3 +1246,37 @@
 {"event_id": "kara-20261214-equity", "investor_id": "paul-graham", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kara-tc-1", "kara-off-1"]}
 {"event_id": "kara-20261214-equity", "investor_id": "matt-bellamy", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kara-tc-1", "kara-off-1"]}
 {"event_id": "kara-20261214-equity", "investor_id": "jason-miller", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["kara-tc-1", "kara-off-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "nea", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "juniper-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "battery-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "sound-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "zanbato", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "b-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "south-park-commons", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "lightspeed", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "menlo-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "dfj-growth", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "salesforce-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "wing-vc", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "goodfire-20261215-equity", "investor_id": "work-bench", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["goodfire-off-1", "goodfire-tc-1"]}
+{"event_id": "freebuff-20261215-equity", "investor_id": "standard-capital", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["freebuff-off-1", "freebuff-tc-1", "freebuff-si-1"]}
+{"event_id": "freebuff-20261215-equity", "investor_id": "y-combinator", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["freebuff-off-1", "freebuff-tc-1", "freebuff-si-1"]}
+{"event_id": "freebuff-20261215-equity", "investor_id": "vercel", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["freebuff-off-1", "freebuff-tc-1", "freebuff-si-1"]}
+{"event_id": "freebuff-20261215-equity", "investor_id": "pioneer", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["freebuff-off-1", "freebuff-tc-1", "freebuff-si-1"]}
+{"event_id": "shine-20261215-mixed", "investor_id": "fidelity", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["shine-off-1", "shine-tc-1"]}
+{"event_id": "shine-20261215-mixed", "investor_id": "deerfield-management", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["shine-off-1", "shine-tc-1"]}
+{"event_id": "shine-20261215-mixed", "investor_id": "baillie-gifford", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["shine-off-1", "shine-tc-1"]}
+{"event_id": "shine-20261215-mixed", "investor_id": "tees-river", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["shine-off-1", "shine-tc-1"]}
+{"event_id": "shine-20261215-mixed", "investor_id": "oaktree", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["shine-off-1", "shine-tc-1"]}
+{"event_id": "neuralwatt-20261215-equity", "investor_id": "blue-bear-capital", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["neuralwatt-off-1", "neuralwatt-tc-1"]}
+{"event_id": "neuralwatt-20261215-equity", "investor_id": "powerhouse-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["neuralwatt-off-1", "neuralwatt-tc-1"]}
+{"event_id": "neuralwatt-20261215-equity", "investor_id": "remarkable-ventures-climate", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["neuralwatt-off-1", "neuralwatt-tc-1"]}
+{"event_id": "neuralwatt-20261215-equity", "investor_id": "translink-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["neuralwatt-off-1", "neuralwatt-tc-1"]}
+{"event_id": "neuralwatt-20261215-equity", "investor_id": "banyan-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["neuralwatt-off-1", "neuralwatt-tc-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "blackbird", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "iconiq", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "dst-global", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "skip-capital", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "bond", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "founders-fund", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}
+{"event_id": "halter-20261215-equity", "investor_id": "icehouse-ventures", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["halter-off-1", "halter-cbn-1"]}

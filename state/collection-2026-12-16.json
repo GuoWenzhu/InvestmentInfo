@@ -1,0 +1,77 @@
+{
+ "issue_id": "01a27c26-8eb7-70c2-9602-8baa54f80336",
+ "issue_identifier": "TECH-227",
+ "collected_at": "2026-12-16T00:25:00+00:00",
+ "window_start": "2026-12-15T00:00:32Z",
+ "window_end": "2026-12-16T00:00:31Z",
+ "window_note": "标准48小时窗口（2026-12-15T00:00:32Z-2026-12-16T00:00:31Z），与上轮（TECH-224）window_end无缝衔接。窗内为美东周二（12-15）全天。8入口全部成功读取零失败：TC 12-15批次20条逐条核验出4笔新融资（Goodfire $200M Series C NEA领投/Freebuff $13.3M Series A Standard Capital领投/SHINE超$300M Series F股权+信贷混合/Neuralwatt $7M种子Blue Bear领投）+Sequoia Stripe-only基金募集进行中排除留痕；CBN 12-15批次出1笔（Halter $255M Series F @$5.3B，feed全文+官方PR双源）；Sifted 12-15批次5条全部软文/观点/盘点排除，Ledger线索复查正文仍WAF-403、第三方均为转写无独立佐证，维持待核验；Accel/启明零新增（启明Vol.40周报正文核验10条全非融资）；NVCA连续第3日可达快照不变；Techstars目录独角兽29→30留痕（不生成事件）；company_official按事件路径7次核验（5个官方PR/博客全文200+shine newsroom目录+Axios 403转引路径）。窗内新增5笔、更正0笔、回补0笔；待核验线索1项维持；待回补候选5项不变。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-16T00:00:37Z）窗内12-15批次20条逐条核验：4笔入账——Goodfire $200M Series C（NEA领投，官方博客+TC+Semafor估值口径）、Freebuff $13.3M Series A（Standard Capital领投，TC文内自行更正$15M为累计口径；官方博客+SiliconANGLE佐证）、SHINE超$300M Series F股权+信贷混合（官方PR+TC拆分$187M+$130M；Axios Pro口径$310M差异留痕）、Neuralwatt $7M种子（Blue Bear Capital领投，官方PR全文+TC独家）；1条排除留痕——Sequoia Stripe-only continuation基金'raising billions'募集进行中未关闭、金额未披露、单一来源Axios，按QuantumLight $1bn先例不录入；2条正文核验——Tuesday Labs Voxel机器人（无融资排除）、Neuralwatt（入账）；13条类目排除（安全4/产品5/企业监管3/观点1）。12-14批次上轮已核验。窗内新增4笔。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条）；12-15批次5条全部排除——欧洲AI主权（brnd软文）、数字欧元分析、Future 50投资者盘点、Q4最想加入50强（名录）、2026健康科技最活跃投资者（盘点）；Ledger veterans线索复查：文章正文仍WAF-403，搜索快照导语口径升级为'closed an $8m pre-seed round'（trio of former execs），第三方AT Pulse/Navigators/Headstart/Muum均为同一Sifted独家的AI转写，无独立佐证，公司仍匿名——维持待核验不录入。文章页WAF-403持续（连续零产出1次）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-15T19:09Z）；12-15批次2条：Halter $255M Series F @$5.3B（19:09Z，feed全文与官方PR逐项一致）入账；2026 IPO复盘'Where Are They Now'（12:00Z，SpaceX/Anthropic领涨+Cerebras破发统计）观点排除；12-14 Crunchbase Predicts上轮已处理。周榜供给正常第5轮。窗内新增1笔。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200（fetch渲染核验）；最新仍TravelPlus IPO评论（12-11）+Blue Origin投资评论（12-7）等，均上轮已处理；窗内零新增（连续第8次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200（fetch渲染核验）；新增Vol.40周报（2026.12.15）正文核验：10条全为投资企业合作/产品/临床动态（数坤-Mayo/讯兔-纳斯达克/文远知行GENESIS 2.0/生数Vidu S3/天鹜FlashFold/大晓Kairos 3.2/可灵KnowVis/壁仞语言保护/天辰生物II期/瑞凝生物入组），零离散融资；窗内零新增（连续第19次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第3次可达（consecutive_reachable=3）；Q3 2026 PitchBook-NVCA Venture Monitor快照与上轮口径一致（美国VC deal value $515.8B through Q3/AI占82.7%/基金募集$108.5B且$500M+基金占78.1%仅占关闭数量6.0%/Q3仅18家IPO/992独角兽$5.7T），无新季度报告发布；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标变化：独角兽计数29→30、合并市值$315B→$316B（名录页未标注具体新增公司，留痕为目录变化观察，不生成事件，目录更新仅写公司/cohort口径）；总融资$58B/创始人11,173不变；连续第63个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-16T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "按事件路径7次核验：halterhq.com/news/halter-raises-series-f官方PR全文200（$255M F @$5.3B、Blackbird领投、ICONIQ/DST新入、员工老股转让独立口径——高置信基础）；shinefusion.com官方PR全文200（>$300M Series F股权+信贷资本、五机构参与未具名领投、累计>$1.3B）+/newsroom目录确认发布时间12-15；goodfire.com/blog/our-series-c官方博客全文200（$200M Series C NEA领投+新入/回投名单）；freebuff.com/blog/we-raised-15m-to-keep-ai-free官方博客全文200（$15M含$13.3M Series A Standard Capital领投、官方metrics）；neuralwatt.com官方PR全文200（PR Newswire分发同文Yahoo Finance；$7M种子Blue Bear领投、累计$9.25M）；Axios直连403（Stripe-only基金与Shine $310M口径经TC转引/搜索快照核验）。官方域名本轮新增确认：goodfire.com、freebuff.com、shinefusion.com、neuralwatt.com、halterhq.com。"
+  }
+ ],
+ "pending_backfill_candidates": [
+  "antares-2026xx-series-c：2026-07 $470M Series C（TC 2026-07-27报道回溯+官方PR回溯引用；tectonicdefense口径Paradigm+Caffeinated Capital联合领投待一手核验）",
+  "clickhouse-2026xx-series-d：2026-01 $400M Series D @$15B（TC回溯口径Dragoneer领投，官方PR回溯引用）",
+  "perplexity-2025xx-equity：2025-09 $200M@$20B（TC回溯；项目启动前历史轮，低优先级）",
+  "既有候选不变：rogo-2026-04 Series C、conduct-2026-06 Series A"
+ ],
+ "pending_verification_leads": [
+  "sifted-20261214-ledger-veterans-8m：Sifted独家'Ledger veterans raise $8m round for new cybersecurity startup'（12-14T16:07Z）——12-16复查：正文仍WAF-403；搜索快照导语'closed an $8m pre-seed round'（trio of former execs，关联Ledger CTO Charles Guillemet年末离职线索）；AT Pulse/Navigators/Headstart/Muum均为同一独家AI转写非独立佐证；公司仍匿名。维持待核验，待正文可达或多源佐证后核验录入"
+ ],
+ "publication_comment_id": null,
+ "published_at": null
+}

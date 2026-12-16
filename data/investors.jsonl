@@ -803,3 +803,20 @@
 {"investor_id": "paul-graham", "name": "Paul Graham", "aliases": ["Paul Graham"], "parent_id": null}
 {"investor_id": "matt-bellamy", "name": "Matt Bellamy", "aliases": ["Matt Bellamy"], "parent_id": null}
 {"investor_id": "jason-miller", "name": "Jason Miller", "aliases": ["Jason Miller"], "parent_id": null}
+{"investor_id": "zanbato", "name": "Zanbato", "aliases": ["Zanbato"], "parent_id": null}
+{"investor_id": "b-capital", "name": "B Capital", "aliases": ["B Capital Group"], "parent_id": null}
+{"investor_id": "wing-vc", "name": "Wing Venture Capital", "aliases": ["Wing VC", "Wing Ventures"], "parent_id": null}
+{"investor_id": "work-bench", "name": "Work-Bench", "aliases": ["Workbench"], "parent_id": null}
+{"investor_id": "juniper-ventures", "name": "Juniper Ventures", "aliases": ["Juniper Ventures"], "parent_id": null}
+{"investor_id": "standard-capital", "name": "Standard Capital", "aliases": ["Standard Capital"], "parent_id": null}
+{"investor_id": "vercel", "name": "Vercel", "aliases": ["Vercel Inc.", "vercel.com"], "parent_id": null}
+{"investor_id": "pioneer", "name": "Pioneer（主体待核验）", "aliases": ["Pioneer"], "parent_id": null}
+{"investor_id": "icehouse-ventures", "name": "Icehouse Ventures", "aliases": ["Icehouse Ventures", "Icehouse"], "parent_id": null}
+{"investor_id": "deerfield-management", "name": "Deerfield Management", "aliases": ["Deerfield"], "parent_id": null}
+{"investor_id": "tees-river", "name": "Tees River", "aliases": ["Tees River"], "parent_id": null}
+{"investor_id": "oaktree", "name": "Oaktree Capital Management", "aliases": ["Oaktree"], "parent_id": null}
+{"investor_id": "blue-bear-capital", "name": "Blue Bear Capital", "aliases": ["Blue Bear"], "parent_id": null}
+{"investor_id": "powerhouse-ventures", "name": "Powerhouse Ventures", "aliases": ["Powerhouse"], "parent_id": null}
+{"investor_id": "remarkable-ventures-climate", "name": "Remarkable Ventures Climate", "aliases": ["RVC"], "parent_id": null}
+{"investor_id": "translink-capital", "name": "Translink Capital", "aliases": ["Translink"], "parent_id": null}
+{"investor_id": "banyan-ventures", "name": "Banyan Ventures", "aliases": ["Banyan"], "parent_id": null}
