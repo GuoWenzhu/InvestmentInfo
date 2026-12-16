@@ -1210,12 +1210,12 @@
     "halter-20261215-equity"
    ],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-15T00:00:32Z",
    "window_end": "2026-12-16T00:00:31Z",
    "report_path": "reports/2026-12-16-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a27c2f-95de-799e-8766-837961edfedc",
+   "publication_note": "已交付Issue评论并附报告/采集/追踪附件（2026-12-16T00:10:23Z）；同Issue不重复发布。"
   }
  ]
 }
