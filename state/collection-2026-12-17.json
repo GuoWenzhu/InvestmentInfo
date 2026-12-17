@@ -1,0 +1,81 @@
+{
+ "issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+ "issue_identifier": "TECH-230",
+ "collected_at": "2026-12-17T00:25:00+00:00",
+ "window_start": "2026-12-16T00:00:31Z",
+ "window_end": "2026-12-17T00:00:25Z",
+ "window_note": "标准48小时窗口（2026-12-16T00:00:31Z-2026-12-17T00:00:25Z），与上轮（TECH-227）window_end无缝衔接。窗内为美东周三（12-16）全天。8入口全部成功读取零失败：TC 12-16批次20条逐条核验出5笔（Cyera $1B Series H@$20B Cyberstarts领投官方PR全文+官方博客/Ramp $3B primary@$78B Coatue领投官方PRNewswire全文+TC+Reuters/Bloomberg多源/Orange Collective Fund I $56M官方fund-i页+TC/Cognition收购Zellic+V12条款未披露官方博客+TC/Valency $6.2M种子TC创始人专访单源中置信）+2条排除留痕（Ribbit Capital SEC Form D三载体各$500M目标且零实缴、Fervo $4.3B/$4.8B DOE贷款按SHINE DOE先例排除）+13条类目排除；TC 12-16归档页与feed逐条核对无滚动缺口；Sifted 12-16批次7条出2笔（Lore Space $10M pre-seed Kindred领投Sifted独家+Space.com全名单+Garuda投资方PR三源、Yonder £38.6M=£28.6M股权+£10M BlackRock债务官方博客+Prosus+Finextra多源）其余5条观点/盘点排除；CBN 12-16批次1条（11月独角兽统计观点排除），周榜缺位第6轮；Accel零新增（连续第9次）；启明12/2026新增2条（36氪冯大刚对话邝子平访谈+上证智鹰奖项）均非融资零离散融资（连续第20次零产出）；NVCA连续第4次可达快照不变；Techstars目录市值$316B→$311B留痕（连续第64个成功采集日零产出）；company_official按事件路径10次核验（cyera.com PR全文6932字符+博客、cognition.com博客全文、ramp PRNewswire全文72633字符、orangecollective.vc/fund-i全文、valency.io无融资PR核验、businesswire 403经cyera.com官方替代路径、lorespace.com直连失败经Space.com官网链接留痕）。窗内新增7笔、更正0笔、回补0笔；validate疑似重复组1项（ramp-20261015 vs ramp-20261216：同公司同类型不同轮次，10月$1.85B@$60B与12月$3B@$78B，人工复核为不同轮不合并）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-16T23:05:17Z）；12-16批次20条逐条核验：5笔入账——Cyera $1B Series H@$20B（In Brief，官方PR+官方博客双源）、Ramp $3B primary@$78B（官方PRNewswire+Reuters/Bloomberg/Axios/FinSMEs/FirstMark多源，TC文'is raising'进行时按官方'announced'完成时登记）、Orange Collective Fund I $56M（官方fund-i页+TC+Dealroom）、Cognition收购Zellic+V12条款未披露（官方博客+TC）、Valency $6.2M种子（创始人受访TC单源中置信，官网无PR按Kara先例）；2条排除留痕——Ribbit Capital三SEC Form D载体各$500M目标、实缴为零、按QuantumLight/Sequoia先例不录入，Fervo DOE贷款$4.3B（标题$4.8B口径冲突留痕）按SHINE DOE贷款先例排除；13条类目排除（Tesla robotaxi审批/Google Titanium产品/StrictlyVC活动/州AG政策/黄仁勋时间线/Muse产品/相机评测/朝韩黑客/Google-FTC/Echo Show/Meta青少年/Adobe功能/Vanta裁员）。12-16归档页（20条）与feed逐条核对无滚动缺口。窗内新增5笔。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（24条，lastBuildDate 12-16T23:57:31Z）；12-16批次7条：2笔入账——Lore Space $10M pre-seed（15:53，SpaceX/Blue Origin/Firefly/JPL背景Lauren Lyons创业，Space.com全12家名单Kindred领投+Garuda投资方PR+Dealroom；Sifted正文页未直接抓取、多源交叉核验）、Yonder £38.6M股权+债务（14:25，官方博客+Prosus+Finextra/fintech.global拆分）；5条排除——决策brnd软文、2027 burn list观点、DeepMind校友特写、2026企业CVC首投盘点、BBB £2.5bn/年投资机构特写（非离散基金关账）；Ledger veterans线索未复查（无新触发）。窗内新增2笔。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200；12-16批次1条：'New Unicorns Hit A 2026 Low In November'（12:00，11月独角兽新增统计+Anthropic IPO影响复盘）统计观点排除；12-15批次上轮已处理。周榜（Week's 10 Biggest）最新仍12-11，本周版待12-18（周五）发布，周榜供给缺位第6轮。窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；最新仍TravelPlus IPO评论（12-11）+Blue Origin评论（12-7）等，均上轮已处理；窗内零新增（连续第9次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026新增2条均非融资——'启明头条｜36氪冯大刚对话邝子平：理性与感性'（访谈观点）、'启明荣誉｜荣获上海证券报2026上证智鹰·金融资奖项'（奖项荣誉）；Vol.40（12-15）上轮已核验零融资；窗内零新增（连续第20次零产出）；中国窗口依赖启明单一入口持续（36氪/YC未启用）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第4次可达；Q3 2026 PitchBook-NVCA Venture Monitor快照不变（$515.8B through Q3/AI占82.7%/基金$108.5B且$500M+占78.1%/Q3仅18家IPO/992独角兽$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标变化：合并市值$316B→$311B（回撤，Yahoo Finance日更口径），独角兽30不变、总融资$58B、创始人11,173不变（目录变化留痕，不生成事件）；连续第64个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-17T00:25:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "按事件路径10次核验：cyera.com官方PR全文（$1B Series H@$20B、Cyberstarts领投、8机构参与名单）+官方博客（CEO Yotam Segev，'Series H funding'口径）——BusinessWire分发稿直连403经官方新闻室替代路径核验；cognition.com/blog/zellic-joining-cognition官方博客全文（收购Zellic+V12、条款未披露）；ramp PRNewswire官方稿全文（$3B@$78B、Coatue领投+3家联合领投+13+家参与、快照截断于GIC留痕）；orangecollective.vc/fund-i官方页全文（$56M Fund I、Blue Opal anchor、YC机构LP、150 YC校友LP、每批次4家×$1-2M）；valency.io官方站核验无融资PR（中置信维持，Kara先例）；lorespace.com直连失败、官方域名lorespace.io经Space.com正文链接登记待下轮直接核验。官方域名本轮新增确认：cyera.com、cognition.com、orangecollective.vc、valency.io、yonder.com。"
+  }
+ ],
+ "duplicate_candidates_reviewed": [
+  "ramp-20261015-equity vs ramp-20261216-equity：同公司+ramp+equity疑似重复组——人工复核为不同轮次融资（2026-10-15 $1.85B@$60B Dragoneer领投 vs 2026-12-16 $3B@$78B Coatue领投，披露日/金额/领投方均不同），不合并，均保留"
+ ],
+ "pending_backfill_candidates": [
+  "cyera-2026xx-equity：2026-06 $600M@$12B（TC 12-16文内回溯链接+官方press-releases URL在档）",
+  "ramp-2026xx-equity：2026-06-04 $750M@$44B（TC 12-16文内回溯链接）",
+  "cognition-2026xx-acquisition：2026-10 Corridor Security收购（TC 12-16文内Dealroom回溯链接，约10月下旬）",
+  "既有候选不变：antares 2026-07 $470M Series C、clickhouse 2026-01 $400M Series D、perplexity 2025-09、rogo 2026-04 Series C、conduct 2026-06 Series A"
+ ],
+ "pending_verification_leads": [
+  "sifted-20261214-ledger-veterans-8m：不变（正文WAF-403持续，零独立佐证，维持待核验）",
+  "lorespace.io官方域名直接核验（本轮Space.com链接指向，直连未完成）"
+ ],
+ "publication_comment_id": null,
+ "published_at": null
+}

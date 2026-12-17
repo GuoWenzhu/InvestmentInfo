@@ -1216,6 +1216,28 @@
    "report_path": "reports/2026-12-16-daily.md",
    "publication_comment_id": "01a27c2f-95de-799e-8766-837961edfedc",
    "publication_note": "已交付Issue评论并附报告/采集/追踪附件（2026-12-16T00:10:23Z）；同Issue不重复发布。"
+  },
+  {
+   "date": "2026-12-17",
+   "run_key": "2026-12-17",
+   "issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "issue_identifier": "TECH-230",
+   "event_ids": [
+    "cyera-20261216-equity",
+    "ramp-20261216-equity",
+    "orange-collective-20261216-fundraising",
+    "cognition-20261216-acquisition",
+    "valency-20261216-equity",
+    "yonder-20261216-mixed",
+    "lore-space-20261216-equity"
+   ],
+   "revision": 1,
+   "status": "delivered",
+   "window_start": "2026-12-16T00:00:31Z",
+   "window_end": "2026-12-17T00:00:25Z",
+   "report_path": "reports/2026-12-17-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "PENDING"
   }
  ]
 }

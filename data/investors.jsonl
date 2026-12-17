@@ -820,3 +820,21 @@
 {"investor_id": "remarkable-ventures-climate", "name": "Remarkable Ventures Climate", "aliases": ["RVC"], "parent_id": null}
 {"investor_id": "translink-capital", "name": "Translink Capital", "aliases": ["Translink"], "parent_id": null}
 {"investor_id": "banyan-ventures", "name": "Banyan Ventures", "aliases": ["Banyan"], "parent_id": null}
+{"investor_id": "tpg", "name": "TPG", "aliases": [], "parent_id": null}
+{"investor_id": "capital-research-global-investors", "name": "Capital Research Global Investors", "aliases": [], "parent_id": null}
+{"investor_id": "natwest", "name": "NatWest（NatWest Boxed/集团战略投资）", "aliases": ["NatWest Group"], "parent_id": null}
+{"investor_id": "rtp-global", "name": "RTP Global", "aliases": [], "parent_id": null}
+{"investor_id": "latitude", "name": "Latitude（纽约早期风投）", "aliases": [], "parent_id": null}
+{"investor_id": "blue-opal-capital", "name": "Blue Opal Capital", "aliases": [], "parent_id": null}
+{"investor_id": "house-fund", "name": "The House Fund", "aliases": ["House Fund"], "parent_id": null}
+{"investor_id": "javelin-venture-partners", "name": "Javelin Venture Partners", "aliases": ["Javelin"], "parent_id": null}
+{"investor_id": "ion-stoica", "name": "Ion Stoica（Databricks联创/UC伯克利教授，天使）", "aliases": [], "parent_id": null}
+{"investor_id": "jeff-hammerbacher", "name": "Jeff Hammerbacher（Cloudera联创，天使）", "aliases": [], "parent_id": null}
+{"investor_id": "freddy-kerrest", "name": "Freddy Kerrest（Okta联创，天使）", "aliases": [], "parent_id": null}
+{"investor_id": "precursor-ventures", "name": "Precursor Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "possible-ventures", "name": "Possible Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "blueprint", "name": "Blueprint（Lore Space参投方，Space.com口径）", "aliases": [], "parent_id": null}
+{"investor_id": "1st-kind", "name": "1st Kind", "aliases": ["1st Kind Capital"], "parent_id": null}
+{"investor_id": "karman-ventures", "name": "Karman Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "np-hard-ventures", "name": "NP-Hard Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "spotlight-venture-partners", "name": "Spotlight Venture Partners", "aliases": [], "parent_id": null}
