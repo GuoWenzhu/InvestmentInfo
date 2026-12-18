@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+ "issue_identifier": "TECH-233",
+ "collected_at": "2026-12-18T00:12:00+00:00",
+ "window_start": "2026-12-17T00:00:25Z",
+ "window_end": "2026-12-18T00:00:30Z",
+ "window_note": "标准48小时窗口（2026-12-17T00:00:25Z-2026-12-18T00:00:30Z），与上轮（TECH-230）window_end无缝衔接。窗内为美东周四（12-17）全天。8入口全部成功读取零失败：TC 12-17批次feed 20条+归档页24条交叉核对（滚出4条全部补核验），3笔入账（Crux $100M Series C G2+CalSTRS联合领投官方博客+EINPresswire+WSGR+SiliconANGLE多源高置信 / Autofac $4.5M pre-seed Root Ventures领投BusinessWire官方PR全文快照+TC多源高置信、官方pre-seed vs TC'seed'口径冲突按官方登记 / Marathon Fusion $25M Series A TC独家单源官网newsroom无PR按Kara/Valency先例中置信）+21条类目排除（Pocket $200M ARR运营指标无新融资、Mercor安全事件、Mistral模型发布、Lutnick/Nvidia/TikTok政策等）；Sifted 12-17批次5条出0笔——Viktor $2bn访谈为已在账事件viktor-20261207-equity（12-08录入）后续报道不重复计入，其余4条政策/盘点/播客/产品排除；CBN 12-17批次1条Navigate Ventures访谈排除，引用的Valarian $50M Series A经核验披露于2026-07-13窗外→登记待回补线索，周榜缺位第7轮；Accel列表页无日期致 apparent 新条目，逐篇datePublished核验均窗外旧文（blue-origin 12-07等），连续第10次零产出；启明12/2026组与上轮相同无新增（连续第21次零产出）；NVCA Q3 2026快照不变；Techstars市值$311B→$313B目录留痕（连续第65个零产出日）；company_official按事件路径6次核验（crux.com博客+press 200、autofacind.com 200、marathonfusion.com newsroom 200无Series A PR、BusinessWire 403经快照核验）。窗内新增3笔、更正0笔、回补0笔；validate valid=true 287笔+1项疑似重复组（ramp-20261015 vs ramp-20261216，上轮已复核不同轮次不合并）+7单测OK。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-17T23:24:59Z）；12-17批次feed 20条+归档页24条交叉核对，滚出4条（Crux融资+Spotify产品+Lutnick听证+安全特写）全部补核验无缺口；3笔入账——Crux $100M Series C（官方crux.com博客+EINPresswire PR+WSGR+SiliconANGLE多源）、Autofac $4.5M pre-seed（BusinessWire官方PR全文快照+TC，官方pre-seed vs TC'seed'口径冲突按官方登记）、Marathon Fusion $25M Series A（TC独家单源官网无PR中置信）；18条类目排除留痕（Pocket $200M ARR无新融资、Mercor安全事件、Mistral模型发布等）。窗内新增3笔。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200；12-17批次5条出0笔新事件：Viktor $2bn访谈为已在账事件viktor-20261207-equity（12-08录入）的后续报道不重复计入，Burnham英国AI政策/欧洲枢纽数据盘点/2026播客观点/Revolut信用卡产品发布4条排除；Ledger veterans线索无新触发未复查。窗内零新增。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（10条）；12-17批次1条：Navigate Ventures创始人访谈（观点排除）——文中引用Valarian $50M Series A（NEA领投）经核验披露于2026-07-13（窗外），登记为待回补线索；周榜（Week's 10 Biggest）最新仍12-11，本周版待12-18周五发布后核验，供给缺位第7轮。窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；逐篇核对新增 apparent 条目日期——blue-origin投资公告12-07、Mint Security 12-01、Marlowe 11-23、SE3 11-12等均窗外旧文（列表页无日期致误判新条目，已逐篇datePublished核验）；最新仍TravelPlus IPO评论（12-11）；窗内零新增（连续第10次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026组与上轮相同（冯大刚对话邝子平访谈+上证智鹰奖项+Vol.40已核验），无新增条目；窗内零新增（连续第21次零产出）；中国窗口依赖启明单一入口持续。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第5次可达；Q3 2026 PitchBook-NVCA Venture Monitor快照不变；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标变化：合并市值$311B→$313B（回升，Yahoo Finance日更口径），独角兽30、总融资$58B、创始人11,173不变（目录变化留痕，不生成事件）；连续第65个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-18T00:12:00+00:00",
+   "status": "success_with_output",
+   "evidence_url": "per_event",
+   "notes": "按事件路径6次核验：crux.com官方博客全文200（CEO署名$100M Series C领投口径）+crux.com/press 200；autofacind.com 200官方域名确认（页面含Root/融资信息）；marathonfusion.com/news 200（newsroom无Series A PR——TC独家单源中置信维持，2025 Seed轮标题留痕）；BusinessWire（Autofac PR）直连403经检索快照核验全文+TC/Dealroom/FinSMEs三源一致。官方域名本轮新增确认：crux.com、autofacind.com、marathonfusion.com。"
+  }
+ ]
+}

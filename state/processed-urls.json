@@ -953,11 +953,11 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-15T00:30:00+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "excluded_not_event",
-   "reason": "RSS入口：其余10-14条目为观点/职业分享/榜单（14家葡萄牙金融科技、68家影响力初创）/分析（pre-seed投资者展望）/量子专题，非融资公告",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -1759,11 +1759,11 @@
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-10-19T00:09:36+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "NVCA指定入口恢复可达（HTTP 200，10-19）；Q3 2026 Venture Monitor报告页",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -2862,22 +2862,24 @@
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 1
+   "status": "entrypoint_ok",
+   "revision": 1,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 1
+   "status": "entrypoint_ok",
+   "revision": 1,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://news.crunchbase.com/",
@@ -2895,11 +2897,12 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 1
+   "status": "entrypoint_ok",
+   "revision": 1,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.businesswire.com/news/home/20261022672609/en/Waymo-Google-and-Microsoft-Alums-Raise-%2430M-to-Build-the-Data-Layer-for-Physical-AI",
@@ -4376,11 +4379,11 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "入口可达性记录（TECH-79采集）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -4388,11 +4391,11 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-11-22T00:25:00+00:00",
-   "issue_id": "01a2008d-bca6-7000-aedd-6245c0ec5d8e",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "入口可达性记录（TECH-79采集）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -4400,11 +4403,11 @@
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-11-22T00:25:00+00:00",
-   "issue_id": "01a2008d-bca6-7000-aedd-6245c0ec5d8e",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "入口可达性记录（TECH-79采集）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -4412,11 +4415,11 @@
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-11-22T00:25:00+00:00",
-   "issue_id": "01a2008d-bca6-7000-aedd-6245c0ec5d8e",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "入口可达性记录（TECH-79采集）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -4424,11 +4427,11 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-11-22T00:25:00+00:00",
-   "issue_id": "01a2008d-bca6-7000-aedd-6245c0ec5d8e",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "入口可达性记录（TECH-79采集）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -5122,11 +5125,11 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-10-31T00:19:20+00:00",
-   "last_collected_at": "2026-12-10T00:05:00+00:00",
-   "issue_id": "01a25d40-4d15-7f0e-9188-d7a95a784ebd",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "入口可达性记录（TECH-82采集）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1
   },
   {
@@ -13448,11 +13451,12 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 2
+   "status": "entrypoint_ok",
+   "revision": 2,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://techcrunch.com/2026/12/04/",
@@ -13515,11 +13519,12 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-15T00:30:00+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 3
+   "status": "entrypoint_ok",
+   "revision": 3,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise",
@@ -13550,11 +13555,12 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 2
+   "status": "entrypoint_ok",
+   "revision": 2,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
@@ -13607,44 +13613,47 @@
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 3
+   "status": "entrypoint_ok",
+   "revision": 3,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 3
+   "status": "entrypoint_ok",
+   "revision": 3,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.techstars.com/portfolio",
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "revision": 3
+   "status": "entrypoint_ok",
+   "revision": 3,
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-06T00:01:17+00:00",
-   "issue_id": "01a248a6-f742-7251-bffb-4214e3cc37a4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
-   "reason": "恢复200（Q3 2026 Venture Monitor页面；失败计数1/3清零，连续可达1）",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）",
    "revision": 2
   },
   {
@@ -15959,56 +15968,70 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://sifted.eu/feed",
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://news.crunchbase.com/feed/",
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.accel.com/news",
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.techstars.com/portfolio",
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-14T00:02:00+00:00",
-   "issue_id": "01a271d9-bd31-755d-9262-0bf71388cb33"
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "entrypoint_ok",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -16360,84 +16383,91 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://sifted.eu/feed",
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://news.crunchbase.com/feed/",
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.accel.com/news",
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.techstars.com/portfolio",
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-17T00:25:00+00:00",
-   "issue_id": "01a27700-38dd-7bac-8aaa-fac5d9a1e9c4",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
-   "status": "source_entry_reachable",
+   "status": "entrypoint_ok",
    "revision": 2,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18"
+   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "reason": "入口读取成功（12-17窗口批次）"
   },
   {
    "url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol40-20261215",
@@ -17111,11 +17141,451 @@
    "status": "excluded_not_event",
    "revision": 1,
    "reason": "机构特写非离散基金关账"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "accepted_event",
+   "revision": 1,
+   "reason": "crux-20261217-equity TC独家"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "accepted_event",
+   "revision": 1,
+   "reason": "autofac-20261217-equity TC独家出潜"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "accepted_event",
+   "revision": 1,
+   "reason": "marathon-fusion-20261217-equity TC独家"
+  },
+  {
+   "url": "https://www.crux.com/blog/why-were-building-a-new-kind-of-capital-platform",
+   "canonical_url": "https://www.crux.com/blog/why-were-building-a-new-kind-of-capital-platform",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "official_fulltext",
+   "revision": 1,
+   "reason": "crux官方博客CEO署名全文200"
+  },
+  {
+   "url": "https://www.einpresswire.com/article/963214226/crux-announces-100-million-series-c-led-by-g2-venture-partners-calstrs-to-modernize-financing-for-us-energy-buildout",
+   "canonical_url": "https://www.einpresswire.com/article/963214226/crux-announces-100-million-series-c-led-by-g2-venture-partners-calstrs-to-modernize-financing-for-us-energy-buildout",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "official_pr",
+   "revision": 1,
+   "reason": "Crux官方PR分发稿"
+  },
+  {
+   "url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-crux-on-dollar100-million-series-c.html",
+   "canonical_url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-crux-on-dollar100-million-series-c.html",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "corroboration",
+   "revision": 1,
+   "reason": "交易律师公告交叉核验"
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+   "canonical_url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "corroboration",
+   "revision": 1,
+   "reason": "SiliconANGLE交叉核验"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20261203198992/en/Autofac-Raises-%244.5M-to-Build-the-First-Automated-Fluid-Line-Factory-for-Critical-Industries",
+   "canonical_url": "https://www.businesswire.com/news/home/20261203198992/en/Autofac-Raises-%244.5M-to-Build-the-First-Automated-Fluid-Line-Factory-for-Critical-Industries",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "official_wire_snapshot",
+   "revision": 1,
+   "reason": "Autofac官方PR直连403经检索快照核验全文"
+  },
+  {
+   "url": "https://dealroom.co/news/182804-autofac-raises-4-5m-to-automate-critical-industry-fluid-lines/",
+   "canonical_url": "https://dealroom.co/news/182804-autofac-raises-4-5m-to-automate-critical-industry-fluid-lines/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "corroboration",
+   "revision": 1,
+   "reason": "Dealroom News交叉核验"
+  },
+  {
+   "url": "https://www.finsmes.com/2026/12/autofac-raises-4-5m-in-pre-seed-funding.html",
+   "canonical_url": "https://www.finsmes.com/2026/12/autofac-raises-4-5m-in-pre-seed-funding.html",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "corroboration",
+   "revision": 1,
+   "reason": "FinSMEs交叉核验"
+  },
+  {
+   "url": "https://dealroom.co/news/182953-marathon-fusion-raises-25m-to-produce-cancer-isotopes-before-fusion-powe/",
+   "canonical_url": "https://dealroom.co/news/182953-marathon-fusion-raises-25m-to-produce-cancer-isotopes-before-fusion-powe/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "corroboration",
+   "revision": 1,
+   "reason": "Dealroom News转述TC独家"
+  },
+  {
+   "url": "https://www.marathonfusion.com/news/",
+   "canonical_url": "https://www.marathonfusion.com/news/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "official_domain_check",
+   "revision": 1,
+   "reason": "marathonfusion.com newsroom 200无Series A PR（中置信维持）"
+  },
+  {
+   "url": "https://autofacind.com/",
+   "canonical_url": "https://autofacind.com/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "official_domain_check",
+   "revision": 1,
+   "reason": "autofacind.com官方域名200确认"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "事故报道"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "诉讼报道"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品/代工"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "安全事件（负向信号留痕非融资）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "政策听证"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "政策听证"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "模型发布非融资"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "政策听证"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "运营指标/产品（$200M ARR口径，无新融资）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "观点/行业"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "监管处罚"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "政策听证（归档页滚出条目）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+   "canonical_url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "行业特写（归档页滚出条目）"
+  },
+  {
+   "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
+   "canonical_url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "英国AI产业政策"
+  },
+  {
+   "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
+   "canonical_url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "年度数据盘点"
+  },
+  {
+   "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
+   "canonical_url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "播客观点"
+  },
+  {
+   "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+   "canonical_url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "创始人访谈——回顾事件已在账viktor-20261207-equity（2026-12-08录入），不重复计入"
+  },
+  {
+   "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+   "canonical_url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "产品发布"
+  },
+  {
+   "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+   "canonical_url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "VC访谈观点；引用的Valarian $50M Series A披露于2026-07-13窗外，登记为待回补线索"
   }
  ],
  "_meta": {
-  "last_updated": "2026-12-17T00:25:00+00:00",
-  "issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
-  "note": "TECH-230窗内登记：新增46条URL，更新7条入口条目。"
+  "last_updated": "2026-12-18T00:12:00+00:00",
+  "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+  "note": "TECH-233窗内登记：新增40条URL，更新7条入口条目。"
  }
 }

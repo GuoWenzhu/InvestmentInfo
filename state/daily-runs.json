@@ -1238,6 +1238,24 @@
    "report_path": "reports/2026-12-17-daily.md",
    "publication_comment_id": "01a28155-ae4d-7c77-ac3c-59019a1873a8",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-17T00:10:05Z，comment 01a28155-ae4d-7c77-ac3c-59019a1873a8）；同Issue不重复发布。窗口（2026-12-16T00:00:31Z-2026-12-17T00:00:25Z）新增7笔（披露日2026-12-16，美东周三全天）：Cyera $1B Series H@$20B（Cyberstarts领投，官方PR+博客双源，6月12B→20B）/Ramp $3B primary@$78B（Coatue领投+Thrive/Founders Fund/TPG联合领投+13家资管长钱参与，官方PRNewswire+Reuters/Bloomberg多源，年内三轮44B→60B→78B）/Orange Collective $56M Fund I（Blue Opal anchor+YC机构LP+150 YC校友LP，官方fund-i页）/Cognition收购Zellic+V12条款未披露（官方博客，两月内第二笔网络安全并购）/Valency $6.2M种子（TC创始人专访单源，官网无PR，中置信留审）/Yonder £38.6M混合=£28.6M股权（Northzone+Prosus联合领投）+£10M BlackRock债务（官方博客+Prosus+Finextra）/Lore Space $10M pre-seed（Kindred领投+12家，Sifted独家+Space.com全名单+Garuda投资方PR）；窗内披露$4.0722B+£38.6M，披露率6/7，Top1 Ramp约74%；Ribbit SEC Form D三载体零实缴与Fervo DOE贷款按先例排除留痕；TC 12-16归档页核对无feed滚动缺口；CBN周榜缺位第6轮；Techstars 64日零产出、启明20日零产出处置仍待授权；台账277→284（equity230/acq21/fund18/mixed12/debt3；high237/med46/low1）；validate valid=true+1疑似重复组（ramp-20261015 vs ramp-20261216）复核为不同轮次不合并+7单测OK；processed-urls 1532→1578；待回补+3共8项（cyera-2026-06/ramp-2026-06/cognition-Corridor）；官方域名确认cyera.com/cognition.com/orangecollective.vc/valency.io/yonder.com，lorespace.io待核；main主提交55fc884（完整SHA 55fc884c13f80ae76120cef66200b0a339984bb9）已推送（0c3331c..55fc884），回执提交随后。"
+  },
+  {
+   "date": "2026-12-18",
+   "run_key": "2026-12-18",
+   "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
+   "issue_identifier": "TECH-233",
+   "event_ids": [
+    "crux-20261217-equity",
+    "autofac-20261217-equity",
+    "marathon-fusion-20261217-equity"
+   ],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-17T00:00:25Z",
+   "window_end": "2026-12-18T00:00:30Z",
+   "report_path": "reports/2026-12-18-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
   }
  ]
 }
