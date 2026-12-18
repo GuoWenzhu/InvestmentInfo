@@ -1250,12 +1250,12 @@
     "marathon-fusion-20261217-equity"
    ],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-17T00:00:25Z",
    "window_end": "2026-12-18T00:00:30Z",
    "report_path": "reports/2026-12-18-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a2867c-14d4-7a08-b0d3-09449613253f",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-18T00:10:08Z，comment 01a2867c-14d4-7a08-b0d3-09449613253f）；同Issue不重复发布。窗口（2026-12-17T00:00:25Z-2026-12-18T00:00:30Z）新增3笔（披露日2026-12-17，美东周四全天）：Crux $100M Series C（G2+CalSTRS联合领投，官方crux.com博客+EINPresswire PR+WSGR+SiliconANGLE多源）/Autofac $4.5M pre-seed（Root Ventures领投+Discipulus/Acequia/Mana，BusinessWire官方PR全文快照+TC，官方pre-seed vs TC seed口径冲突按官方登记）/Marathon Fusion $25M Series A（TC独家单源官网无PR，中置信留审，未具名领投不猜）；窗内披露$129.5M披露率3/3 Top1-Crux约77%；Sifted Viktor访谈为已在账viktor-20261207-equity后续报道不重复计入；CBN引用Valarian $50M Series A核验为2026-07-13窗外→待回补+2共10项（valarian强证据+crux前轮SeriesB低确定性）；周榜缺位第7轮；Accel列表页无日期apparent新条目逐篇核验均窗外旧文（第10次零产出）；启明第21次零产出；Techstars市值$311B→$313B留痕（第65个零产出日）；台账284→287（equity233/acq21/fund18/mixed12/debt3；high239/med47/low1）；validate valid=true+1已复核疑似重复组+7单测OK；processed-urls 1578→1618；官方域名确认crux.com/autofacind.com/marathonfusion.com；main主提交1e428a6已推送（3d51ad6..1e428a6），回执提交随后。"
   }
  ]
 }
