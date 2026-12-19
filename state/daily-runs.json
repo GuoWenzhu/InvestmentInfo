@@ -1263,13 +1263,13 @@
    "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
    "issue_identifier": "TECH-237",
    "event_ids": [],
-   "revision": 1,
-   "status": "ready_for_delivery",
+   "revision": 2,
+   "status": "delivered",
    "window_start": "2026-12-18T00:00:30Z",
    "window_end": "2026-12-19T00:04:29Z",
    "report_path": "reports/2026-12-19-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；零事件日如实说明：窗内新增0笔，周榜触发新增4项待回补线索（累计14项）。发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a28ba2-9fdf-733d-a361-54a898163dda",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-19T00:10:20Z，comment 01a28ba2-9fdf-733d-a361-54a898163dda）；同Issue不重复发布。窗口（2026-12-18T00:00:30Z-2026-12-19T00:04:29Z）零新增零更正（美东周五12-18全天零披露日，三入口交叉核对+TC REST API全窗核对）；台账287笔不变；CBN周榜缺位第8轮解决（12-18 20:53UTC发布，12-12至12-18口径）：10笔逐笔核对6笔已在账一致+4笔窗外未入账→待回补线索+4共14项（Databricks $4B@$236B 12-16官方PR强证据/Teamworks $390M 12-16官方博客强证据primary+secondary含Synergy-Sports并购同日/Airfield Bio $285M 12-17官方PR强证据[上轮窗口覆盖缺口实例，垂直媒体滞后1-2天]/Physical Intelligence $1.5B@$20.6B Forbes媒体单源低确定性）；TC窗内9条feed+REST-API交叉核对一致全部类目排除；Sifted 2条年度盘点排除；Accel第11次零产出、启明第22次、Techstars市值313B→315B第66个零产出日处置待授权；30天口径105笔披露95笔90.5%约$90.8B Top1 48.4% Top5 75.0%；validate valid=true 287笔+1前轮已复核疑似重复组+7单测OK；processed-urls 1618→1634；官方域名确认databricks.com/teamworks.com/airfieldbio.com；main主提交a6ae5d3（完整SHA a6ae5d34a0daf63d2cdaac0bdbec0c503600345f）已推送（c70f716..a6ae5d3），回执提交随后。"
   }
  ]
 }
