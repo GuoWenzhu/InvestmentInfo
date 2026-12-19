@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
+ "issue_identifier": "TECH-237",
+ "collected_at": "2026-12-19T00:25:00+00:00",
+ "window_start": "2026-12-18T00:00:30Z",
+ "window_end": "2026-12-19T00:04:29Z",
+ "window_note": "标准48小时窗口（2026-12-18T00:00:30Z-2026-12-19T00:04:29Z），与上轮（TECH-233）window_end无缝衔接。窗内为美东周五（12-18）全天至19:04 ET。8入口全部成功读取零失败：TC 12-18批次feed 9条与WordPress REST API窗口交叉核对（9条完全一致，无feed滚动缺口），0笔入账——9条全部类目排除（Casado安全观点、Sequoia/UC组合回报分析[UC Regents 06-30披露数据，基金IRR口径非新融资]、EFF/Google政策、Anthropic上市后分析、TC 2027活动日历、AdvancedMD安全事件、OpenAI/Thinking Machines产品、印度深科技VC分析）；Sifted 12-18批次2条均为年度盘点榜单（deeptech最活跃投资人2026/欧洲新独角兽2026）排除；CBN 12-18批次2条——周榜（Week's 10 Biggest，12-12至12-18口径）于20:53UTC发布、供给缺位第8轮解决：10笔中6笔已在账（ClickHouse 12-14/Antares 12-14/SHINE 12-15/Goodfire 12-15/Ramp 12-16/Cyera 12-16逐笔核对），4笔窗外未入账→全部登记待回补线索（Databricks $4B@$236B 12-16官方PR、Teamworks $390M 12-16官方博客+Hg领投+Sixth Street、Airfield Bio $285M Series A 12-17官方PR+Forbion投资者PR、Physical Intelligence $1.5B@$20.6B 12-16 Forbes报道单源媒体口径）+PCV访谈观点排除；Accel列表200无新增（最新仍12-11，连续第11次零产出）；启明12/2026组与上轮相同（连续第22次零产出）；NVCA Q3快照不变；Techstars市值$313B→$315B目录留痕（连续第66个零产出日）；company_official按回补线索路径3次官方页核验（databricks.com官方PR全文200 12-16、teamworks.com官方博客全文200 12-16、airfieldbio.com官方PR全文200 12-17）。窗内新增0笔、更正0笔、回补执行0笔、新增待回补线索+4（累计14项）；台账287笔不变；validate valid=true 287笔+1项已复核疑似重复组+7单测OK。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-18T23:43:33Z）；窗内批次9条，另以WordPress REST API（wp-json/wp/v2/posts，after/before按PT时区换算）交叉核对得同9条，feed与API完全一致无滚动缺口；9条全部类目排除——Casado AI安全观点、Sequoia/UC私募组合回报分析（UC Regents 2026-06-30披露文件+X转引，基金IRR/MOIC口径，非新融资事件）、EFF诉Google AI Search政策、Anthropic pacing vs华尔街分析、TC 2027活动日历、AdvancedMD 6.5万提供商下线安全事件、OpenAI ChatGPT实时视频、Thinking Machines实时模型预览、印度深科技VC风险偏好分析。窗内零新增。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200；12-18批次2条均为年度盘点（欧洲deeptech最活跃投资人2026、2026年成为独角兽的欧洲初创）——榜单回顾类排除，不生成事件；连续第2次零产出。窗内零新增。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（2条窗内）；周榜（Week's 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup，20:53UTC发布）供给缺位第8轮解决——口径Dec 12-18：10笔中6笔已在账（ClickHouse $500M Series E 12-14、Antares $465M Series D 12-14、SHINE >$300M Series F 12-15、Goodfire $200M Series C 12-15、Ramp $3B 12-16、Cyera $1B Series H 12-16，逐笔与台账核对一致），4笔未入账且披露日窗外（12-16/12-16/12-16/12-17）→登记待回补线索：Databricks $4B@$236B（TPG领投+Clearlake/JPMAM/T. Rowe联合，官方PR）、Teamworks $390M增长投资@$2.1B+（Hg领投+Sixth Street，primary+secondary组合，官方博客）、Airfield Bio $285M Series A出潜（RA Capital+Forbion联合领投，官方PR+Forbion投资者PR）、Physical Intelligence $1.5B@$20.6B（Avenir+Lux，Forbes报道'm reportedly secured'媒体单源口径）；PCV Series A策略访谈（观点排除，其自有基金$150M/$200M为8月已披露旧事）。窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "列表200；条目与上轮完全相同，最新仍TravelPlus IPO评论（12-11），无apparent新条目；窗内零新增（连续第11次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026组与上轮相同（冯大刚对话邝子平访谈+Vol.40 12-15+上证智鹰奖项+Vol.39 12-8），无新增条目；窗内零新增（连续第22次零产出）；中国窗口依赖启明单一入口持续。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第6次可达；Q3 2026 PitchBook-NVCA Venture Monitor快照不变（Q3投资$98.4B/5,012笔、AI占82.7%、$500M+基金募资占78.1%、Q3仅18家IPO）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标变化：合并市值$313B→$315B（Yahoo Finance日更口径），独角兽30、总融资$58B、创始人11,173不变（目录变化留痕，不生成事件）；连续第66个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-19T00:25:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "notes": "窗内无新事件故无事件核验路径调用；按回补线索路径3次官方页核验：databricks.com官方PR全文200（SAN FRANCISCO — December 16, 2026——$4B@$236B，TPG领投+Clearlake/JPMAM/T. Rowe Price联合领投，22家参与名单含a16z/BlackRock/CPP/Fidelity/GIC/Temasek/Thrive等）、teamworks.com官方博客全文200（DURHAM — 16 December 2026——$390M增长投资，Hg领投+Sixth Street参投，>$2.1B估值，primary+secondary组合，同日完成对Synergy Sports（自Sportradar）收购）、airfieldbio.com官方PR全文200（CAMBRIDGE, Mass — December 17, 2026——出潜+$285M超额认购Series A，RA Capital+Forbion联合领投，Jeito/Norwest/Abingworth/JJDC参与）。官方域名本轮确认：databricks.com、teamworks.com、airfieldbio.com。Forbion官网投资者PR（12-17）经检索结果标题+日期确认，未直连全文。"
+  }
+ ]
+}
