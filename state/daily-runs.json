@@ -1284,6 +1284,19 @@
    "report_path": "reports/2026-12-20-daily.md",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-20T00:07:59Z，comment 01a290c6-d350-7ae4-924d-5d9074af705e）；同Issue不重复发布。窗口（2026-12-19T00:04:29Z-2026-12-20T00:04:29Z）零新增零更正零回补执行（美东周六日历日12-19全天零披露日，8入口全部成功读取：TC 7条feed+REST交叉核对全类目排除/Sifted窗内零新增第3次/CBN无新发布/Accel第12次/启明第23次/NVCA Q3不变/Techstars市值315B→316B第67个零产出日）；台账287笔不变；30天口径102笔披露92笔90.2%约$87.0B Top1 50.4% Top5 77.4%；validate valid=true 287笔+1前轮已复核疑似重复组+7单测OK；processed-urls 1634→1635；main主提交324c794d85f99744acade3196169d67b0fd87a7b已推送（497067f..324c794），回执提交随后。",
    "publication_comment_id": "01a290c6-d350-7ae4-924d-5d9074af705e"
+  },
+  {
+   "date": "2026-12-21",
+   "run_key": "2026-12-21",
+   "issue_id": "01a295e9-fd03-72e1-bc3d-00b59e0ea49e",
+   "issue_identifier": "TECH-244",
+   "event_ids": [],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-20T00:04:29Z",
+   "window_end": "2026-12-21T00:04:29Z",
+   "report_path": "reports/2026-12-21-daily.md",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件；同Issue不重复发布。窗口（2026-12-20T00:04:29Z-2026-12-21T00:04:29Z）零新增零更正零回补执行（美东周日历日12-20全天零披露日，8入口全部成功读取：TC 6条feed+REST交叉核对一致，5条类目排除+TC Mobility周报roundup核验Deals部分6笔线索全部窗外12-14~12-16披露→待回补线索+6共20项；Sifted窗内零新增第4次/CBN无新发布/Accel第13次/启明第24次/NVCA Q3不变/Techstars指标全不变第68个零产出日）；台账287笔不变；30天口径101笔披露91笔90.1%约$87.2B Top1 50.4% Top5 77.3%；validate valid=true 287笔+1前轮已复核疑似重复组+7单测OK；processed-urls 1635→1642（+7：TC Mobility周报+6笔线索核验URL，8入口条目刷新）。"
   }
  ]
 }

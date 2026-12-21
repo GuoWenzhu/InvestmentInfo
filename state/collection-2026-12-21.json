@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a295e9-fd03-72e1-bc3d-00b59e0ea49e",
+ "issue_identifier": "TECH-244",
+ "collected_at": "2026-12-21T00:08:00+00:00",
+ "window_start": "2026-12-20T00:04:29Z",
+ "window_end": "2026-12-21T00:04:29Z",
+ "window_note": "标准48小时窗口（2026-12-20T00:04:29Z-2026-12-21T00:04:29Z），与上轮（TECH-241）window_end无缝衔接。窗内为美东周日历日12-20全天（假期季圣诞前一周的周日）。8入口全部成功读取零失败：TC窗内6条feed与WordPress REST API（按PT时区after=2026-12-19T16:04:29/before=2026-12-20T16:04:29）交叉核对完全一致无滚动缺口，5条类目排除（Dune导演AI访谈、参议院芯片出口管制、网络收音机评测、Chalamet SNL AI护栏、a16z Casado人物特写），1条TC Mobility周报为roundup型发布逐笔核验其Deals部分——6笔融资线索全部经官方PR/独立媒体核验为窗外（12-14~12-16）披露，按窗口规则登记待回补线索+6（累计14→20）不作为窗内新增；Sifted窗内零新增条目（lastBuildDate刷新为12-21T00:03Z但最新条目仍12-18两条年度盘点，已排除；连续第4次零产出）；CBN feed lastBuildDate仍12-18T20:53Z（周榜已于TECH-237处理完毕），窗内零新发布；Accel列表与上轮完全相同（最新仍12-11 TravelPlus IPO评论）——连续第13次零产出；启明12/2026组与上轮相同（连续第24次零产出）；NVCA Q3快照不变（第8次可达）；Techstars市值$316B不变（独角兽30/总融资$58B/创始人11,173均不变，连续第68个零产出日）。窗内新增0笔、更正0笔、回补执行0笔、新增待回补线索6（累计20项）；台账287笔不变；validate valid=true 287笔+1前轮已复核疑似重复组+7单测OK。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-20T21:49:46Z）；窗内6条与WordPress REST API（after=2026-12-19T16:04:29/before=2026-12-20T16:04:29 PT）交叉核对得同6条，完全一致无缺口；5条类目排除——'Dune'导演称片中无AI（媒体/娱乐访谈）、美参议院通过新芯片出口管制（政府政策）、网络收音机体验评测（硬件评测）、Chalamet SNL收尾呼吁AI护栏（媒体/娱乐）、a16z Casado人物特写（机构人物特写非融资）；第6条TC Mobility周报（12-20T17:05Z）为roundup型发布，正文核验其Deals部分6笔线索逐笔官方/独立核验均为窗外披露（Candela €25M官方candela.com PR全文12-16/Freight Company $20M seed Eclipse领投PRNewswire官方稿12-15/Reconex被Accel-KKR战略投资并合并ShipHawk官方accel-kkr.com公告12-16金额未披露/Tera $16M Series A Tamarack+King River领投Axios Pro 12-16单源/Westmag $80M Series A a16z+Lightspeed联合领投官方westmag.com PR全文12-14/Dynolt $5M pre-Series A Transition VC领投inc42 12-16T13:24+05:30元数据）→待回补线索+6；周报其余内容为运营里程碑（Kodiak无人化货运）、传闻（Rivian自动驾驶栈）、政策（Connected Vehicle Security Act）、企业事务（Faraday Future 8-K出售汽车业务、Scout $800M工厂投资[VW集团资本开支非初创融资]、GM高管晋升、Tesla运营/监管动态）逐项排除。窗内零新增。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（lastBuildDate刷新为12-21T00:03:36GMT但为feed重建，最新条目仍12-18两条年度盘点，TECH-239/241已排除）；窗内零新增条目；连续第4次零产出。窗内零新增。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuildDate仍12-18T20:53:14Z=最新条目即周榜，TECH-237已逐笔处理完毕）；窗内无新发布。窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable模式200成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11）、其后Blue Origin投资评论（12-07）、Mint Security Series A（12-01）、Marlowe（11-23），无apparent新条目；窗内零新增（连续第13次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026组与上轮完全相同（冯大刚对话邝子平、Vol.40 12-15、上证智鹰奖、Vol.39 12-8、大晓机器人、清科VENTURE50、Vol.38 12-2），无新增条目；窗内零新增（连续第24次零产出）；中国窗口依赖启明单一入口持续。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第8次可达；Q3 2026 PitchBook-NVCA Venture Monitor快照不变（全年至今$515.8B、Q3投资$98.4B/5,012笔、AI占82.7%、$500M+基金募资占78.1%、Q3仅18家IPO、992家活跃独角兽合计$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标全部不变：合并市值$316B（Yahoo Finance日更口径），独角兽30、总融资$58B、创始人11,173（留痕不生成事件）；连续第68个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-21T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "notes": "窗内无新事件故无入账级核验调用；roundup触发线索核验路径执行6次——candela.com官方PR全文200（12-16）、accel-kkr.com公告全文200（12-16）、westmag.com官方PR全文200（12-14）、PRNewswire Freight Company官方稿readable全文成功（12-15，raw直连Cloudflare拦截留痕）、inc42 Dynolt元数据datePublished=2026-12-16T13:24+05:30（媒体）、Axios Pro Tera URL日期12-16（媒体单源）——6笔全部窗外披露登记待回补线索（累计14→20），未获回补执行授权前不执行。"
+  }
+ ]
+}
