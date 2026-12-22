@@ -1308,10 +1308,12 @@
     "earendil-20261221-equity"
    ],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-21T00:04:29Z",
    "window_end": "2026-12-22T00:04:52Z",
-   "report_path": "reports/2026-12-22-daily.md"
+   "report_path": "reports/2026-12-22-daily.md",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-22T00:11:34Z，comment 01a29b16-d56c-7325-b625-89a4345923a5）；同Issue不重复发布。窗口（2026-12-21T00:04:29Z-2026-12-22T00:04:52Z）新增1笔（Earendil $25M Series Seed，USV/Accel/Balderton共同领投，官方PR+TC Exclusive高置信入账，台账287→288）、更正0、回补执行0、待回补线索+4共24项（CBN年度M&A统计稿暴露4笔未入账巨额M&A：SpaceX→Anysphere $60B/Nvidia→HuggingFace $12.9B/AMD→WorldLabs $8.2B/Stripe→OpenRouter $7.5B，披露日期待回补核验）；8入口全部成功（TC 16条feed+REST交叉核对一致15排除+1入账/Sifted 5条专题排除含1条403留痕/CBN统计稿聚合不生成事件/Accel 14次/启明25次/NVCA Q3不变/Techstars 69次零产出创始人计数-1留痕）；30天口径102笔披露92笔90.2%约$87.2B Top1 50.4% Top5 77.3%；validate valid=true 288笔+1前轮已复核疑似重复组+7单测OK；processed-urls 1642→1646；main主提交382213b已推送（c4a02a6..382213b），回执提交随后。",
+   "publication_comment_id": "01a29b16-d56c-7325-b625-89a4345923a5"
   }
  ]
 }
