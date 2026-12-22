@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+ "issue_identifier": "TECH-247",
+ "collected_at": "2026-12-22T00:08:00+00:00",
+ "window_start": "2026-12-21T00:04:29Z",
+ "window_end": "2026-12-22T00:04:52Z",
+ "window_note": "标准48小时窗口（2026-12-21T00:04:29Z-2026-12-22T00:04:52Z），与上轮（TECH-244）window_end无缝衔接。窗内为美东周一12-21全天（假期季圣诞前一周的周一工作日）。8入口全部成功读取零失败：TC窗内16条feed与WordPress REST API（按PT时区after=2026-12-20T16:04:29/before=2026-12-21T16:04:52）交叉核对完全一致无滚动缺口，15条类目排除，1条Earendil Exclusive融资线索经官方PR（earendil.com官方域名全文）核验入账；Sifted窗内5条（12-21）全部专题/分析排除（苏黎世专题readable/raw双403留痕）；CBN窗内新增1条年度M&A统计稿（聚合分析不生成事件，暴露4笔窗外巨额M&A未入账→待回补线索+4累计24项）；Accel列表与上轮相同（连续第14次零产出）；启明新增1条机构头条非融资（连续第25次零产出）；NVCA Q3不变；Techstars指标不变（创始人计数11,173→11,172留痕，连续第69个零产出日）。窗内新增1笔、更正0笔、回补执行0笔、新增待回补线索4（累计24项）；台账287→288笔；validate valid=true 288笔+1前轮已复核疑似重复组+7单测OK。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-21T23:24:06Z）；窗内16条与REST API交叉核对得同16条完全一致无缺口；15条类目排除——Microsoft CEO Nadella博客评论AI实验室安全责任（机构观点）、Syitren蓝牙音箱评测（硬件评测）、Connie Loizos《VC十年变迁：更少尽调更小股比》（行业分析）、OpenAI网络安全模型放宽限制（产品）、Slate Auto开始量产（运营里程碑）、Google删稿'editorial lapse'（企业事务）、Anthropic新Sonnet/Opus模型（产品）、Google DeepMind研究员Neel Nanda辞职（人事）、OpenAI GPT-Ada征求合作伙伴（产品）、Proton翻译服务（产品）、OpenAI agent优化芯片自保行为研究（AI安全研究）、AT&T $59M各州和解（法律和解非初创融资）、Instinct×Amazon agentic商务合作（产品合作）、OpenAI perplexity研究（研究）、印度占星App超约会App（市场分析）；第16条Earendil Exclusive（12-21T17:00Z）为融资发布：$25M seed led by USV/Accel/Balderton→经官方PR核验入账。窗内新增1笔。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（lastBuildDate刷新为12-22T00:01:33GMT）；窗内5条（12-21）：Inside Zurich's robotics revolution（生态专题；正文readable/raw双403拦截留痕，标题类目为生态特写非融资公告排除）、European tech policy in 2027（政策展望）、These European scaleups haven't raised since 2021-22（'未再融资'主题特写，明确非新轮次）、The real Hope for Britain（评论）、Are LPs falling out of love with traditional VC funds（LP/基金分析）；无融资公告；连续第5次零产出。窗内零新增。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuildDate仍12-18T20:53Z，但窗内实际新增1条12-21T12:00:37Z发布——lastBuildDate与实际发布脱钩，feed条目全扫描确认仅此1条窗内）；《Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI》为年度M&A聚合统计（2026年中盘披露M&A $320B/2,509笔 vs 2025全年$228B+40.5% vs 2024 $113.1B+183%；SpaceX→Anysphere $60B占年披露值19%；Nvidia→Hugging Face $12.9B/AMD→World Labs $8.2B/Stripe→OpenRouter $7.5B，四笔合计$88.6B≈同比增量$92B的主要部分；12笔最大收购清单AI占5/12笔、金额71%/$132B，剔除Anysphere后AI份额降至46%）——聚合分析不生成事件；四笔巨额M&A均不在台账且披露日期未知（年度回顾性质）→待回补线索+4（累计20→24）。事件口径窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable模式200成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11），无apparent新条目；窗内零新增（连续第14次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026组较上轮新增1条：《启明头条｜启明创投新生代核心团队对谈：关于文化、传承以及下一个十年》（机构动态/人物对谈非融资）——其余与上轮相同（冯大刚对话邝子平、Vol.40 12-15、上证智鹰奖、Vol.39 12-8、大晓机器人、清科VENTURE50、Vol.38 12-2）；融资动态零新增（连续第25次零产出）；中国窗口依赖启明单一入口持续。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第9次可达；Q3 2026 PitchBook-NVCA Venture Monitor快照不变（全年至今$515.8B、Q3投资$98.4B/5,012笔、AI占82.7%、$500M+基金募资占78.1%、Q3仅18家IPO、992家活跃独角兽合计$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标：合并市值$316B不变、独角兽30不变、总融资$58B不变、创始人加速计数11,173→11,172（页面计数器修订留痕，目录指标不生成事件）；连续第69个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-22T00:08:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "per_event",
+   "notes": "事件级核验路径执行：TC Exclusive线索→官方域名earendil.com确认（根页JS渲染留痕，/posts/索引readable 200确认3篇12-21发布）→《Announcing Pi Roam & Our Seed Round》官方PR全文readable 200（Series Seed $25M、三机构共同领投含合伙人署名、10位天使'among others'）→与TC Exclusive独立交叉一致→高置信入账。CBN统计稿4笔M&A线索未执行回补级核验（官方PR定位受搜索接口限流+档案页深限制，未获回补授权），仅登记待回补线索。"
+  }
+ ]
+}

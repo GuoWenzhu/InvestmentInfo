@@ -1355,3 +1355,16 @@
 {"event_id": "marathon-fusion-20261217-equity", "investor_id": "ubermorgen-ventures", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["marathon-tc-1", "marathon-dealroom-1", "marathon-official-1"]}
 {"event_id": "marathon-fusion-20261217-equity", "investor_id": "rosecliff-ventures", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["marathon-tc-1", "marathon-dealroom-1", "marathon-official-1"]}
 {"event_id": "marathon-fusion-20261217-equity", "investor_id": "drumbeat-capital", "role": "undisclosed", "investment_amount": null, "currency": "USD", "evidence_ids": ["marathon-tc-1", "marathon-dealroom-1", "marathon-official-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "usv", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "accel", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "balderton", "role": "lead", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "tobi-lutke", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "peter-steinberger", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "cal-henderson", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "david-cramer", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "fernando-terres", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "gustav-soderstrom", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "ivan-zhang", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "jan-oberhauser", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "karri-saarinen", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "earendil-20261221-equity", "investor_id": "vlad-yatsenko", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}

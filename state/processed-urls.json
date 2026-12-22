@@ -953,13 +953,13 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-15T00:30:00+00:00",
-   "last_collected_at": "2026-12-21T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1,
-   "last_issue_id": "01a290c3-9fa1-7ae2-9ce8-0c842b41e3db"
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
@@ -1760,13 +1760,13 @@
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-10-19T00:09:36+00:00",
-   "last_collected_at": "2026-12-21T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1,
-   "last_issue_id": "01a290c3-9fa1-7ae2-9ce8-0c842b41e3db"
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://nvca.org/wp-content/uploads/2026/10/Q3-2026-PitchBook-NVCA-Venture-Monitor.pdf",
@@ -2901,13 +2901,13 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-21T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 1,
    "reason": "入口读取成功（12-17窗口批次）",
-   "last_issue_id": "01a290c3-9fa1-7ae2-9ce8-0c842b41e3db"
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://www.businesswire.com/news/home/20261022672609/en/Waymo-Google-and-Microsoft-Alums-Raise-%2430M-to-Build-the-Data-Layer-for-Physical-AI",
@@ -4384,25 +4384,26 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-12-21T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1,
-   "last_issue_id": "01a290c3-9fa1-7ae2-9ce8-0c842b41e3db"
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://sifted.eu/feed",
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
-   "revision": 1
+   "revision": 1,
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://www.accel.com/news",
@@ -4433,12 +4434,13 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-30T00:12:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
-   "revision": 1
+   "revision": 1,
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://news.kalshi.com/p/kalshi-series-g-40-billion-valuation",
@@ -5131,13 +5133,13 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-10-31T00:19:20+00:00",
-   "last_collected_at": "2026-12-21T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
    "revision": 1,
-   "last_issue_id": "01a290c3-9fa1-7ae2-9ce8-0c842b41e3db"
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
@@ -13458,12 +13460,13 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 2,
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://techcrunch.com/2026/12/04/",
@@ -13526,12 +13529,13 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-10-15T00:30:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise",
@@ -13562,12 +13566,13 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 2,
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
@@ -13644,24 +13649,26 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-10-24T01:34:19+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-05T00:04:36+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "event_id": null,
    "status": "entrypoint_ok",
    "reason": "入口读取成功（12-17窗口批次）",
-   "revision": 2
+   "revision": 2,
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://techcrunch.com/2026/12/05/",
@@ -15975,30 +15982,33 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "status": "entrypoint_ok",
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://sifted.eu/feed",
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "status": "entrypoint_ok",
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://news.crunchbase.com/feed/",
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "status": "entrypoint_ok",
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://www.accel.com/news",
@@ -16025,20 +16035,22 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "status": "entrypoint_ok",
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-14T00:02:00+00:00",
-   "last_collected_at": "2026-12-18T00:12:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28673-43b7-79b9-9808-eb6e3fa71444",
    "status": "entrypoint_ok",
-   "reason": "入口读取成功（12-17窗口批次）"
+   "reason": "入口读取成功（12-17窗口批次）",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6"
   },
   {
    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -16390,12 +16402,12 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-19T00:25:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
    "reason": "入口读取成功（12-18窗口批次）"
   },
   {
@@ -16403,12 +16415,12 @@
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-19T00:25:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
    "reason": "入口读取成功（12-18窗口批次）"
   },
   {
@@ -16416,12 +16428,12 @@
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-19T00:25:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
    "reason": "入口读取成功（12-18窗口批次）"
   },
   {
@@ -16455,12 +16467,12 @@
    "canonical_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
    "source_id": "nvca",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-19T00:25:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
    "reason": "入口读取成功（12-18窗口批次）"
   },
   {
@@ -16468,12 +16480,12 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-19T00:25:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
    "issue_id": "01a28b9d-4385-7802-a439-f0509b714d87",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 3,
-   "last_issue_id": "01a2814c-d391-7e90-843e-871f2f8d0c18",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
    "reason": "入口读取成功（12-18窗口批次）"
   },
   {
@@ -17849,6 +17861,58 @@
    "status": "media_lead",
    "revision": 1,
    "note": "Axios Pro报道（URL日期2026/12/16）：Tera $16M Series A Tamarack+King River领投@$96M估值（空间推理AI机器人视觉导航）——回补线索（媒体单源，待官方核验）"
+  },
+  {
+   "url": "https://earendil.com/posts/announcing-roam-and-seed/",
+   "canonical_url": "https://earendil.com/posts/announcing-roam-and-seed/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-22T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
+   "issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "event_id": "earendil-20261221-equity",
+   "status": "accepted_event_evidence",
+   "reason": "官方域名earendil.com博客全文200：《Announcing Pi Roam & Our Seed Round》（12-21）：Series Seed $25M，USV(Fred Wilson)/Accel(Daniel Levine)/Balderton(Daniel Waterhouse)共同领投+10位天使'among others'；同公告Pi Roam公测+Radius服务",
+   "revision": 1
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "canonical_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-22T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
+   "issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "event_id": "earendil-20261221-equity",
+   "status": "accepted_event_evidence",
+   "reason": "TC Exclusive全文（12-21T17:00Z）：$25M seed led by USV, Accel, Balderton；Vienna；Pi Durable周下载240万次（CEO口径）；资金用于扩团队与围绕开源软件构建业务",
+   "revision": 1
+  },
+  {
+   "url": "https://earendil.com/posts/",
+   "canonical_url": "https://earendil.com/posts/",
+   "source_id": "company_official",
+   "first_collected_at": "2026-12-22T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
+   "issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "event_id": "earendil-20261221-equity",
+   "status": "official_domain_check",
+   "reason": "官方域名posts索引200：确认《Announcing Pi Roam & Our Seed Round》《Pi Goes Roaming》《Looking Ahead》均为2026-12-21（Mon, 21 Dec 2026）发布，与TC时间线一致",
+   "revision": 1
+  },
+  {
+   "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+   "canonical_url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-22T00:08:00+00:00",
+   "last_collected_at": "2026-12-22T00:08:00+00:00",
+   "issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "last_issue_id": "01a29b10-b193-7276-bfb3-598bfc0edbf6",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "reason": "CBN年度M&A统计稿（12-21T12:00:37Z，窗内唯一新发布）：聚合数据分析非单一事件，不生成新融资——登记4笔窗外未入账巨额M&A待回补线索（SpaceX→Anysphere $60B/Nvidia→Hugging Face $12.9B/AMD→World Labs $8.2B/Stripe→OpenRouter $7.5B，披露日期待回补核验）；聚合口径：2026年中盘披露M&A $320B/2,509笔，较2025全年$228B+40.5%，四笔AI交易合计$88.6B",
+   "revision": 1
   }
  ],
  "_meta": {
