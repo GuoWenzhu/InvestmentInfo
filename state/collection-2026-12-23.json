@@ -1,0 +1,74 @@
+{
+ "issue_id": "01a2a036-f7fa-71dc-b65c-94047d179ed1",
+ "issue_identifier": "TECH-250",
+ "collected_at": "2026-12-23T00:09:00+00:00",
+ "window_start": "2026-12-22T00:04:52Z",
+ "window_end": "2026-12-23T00:04:46Z",
+ "window_note": "标准48小时窗口（2026-12-22T00:04:52Z-2026-12-23T00:04:46Z），与上轮（TECH-247）window_end无缝衔接。窗内为美东周一12-22全天（冬至日，圣诞前一周工作日）。8入口全部成功读取零失败：TC窗内9条feed与WordPress REST API（按PT时区after=2026-12-21T16:04:52/before=2026-12-22T16:10:00）交叉核对完全一致无滚动缺口，9条全部类目排除；Sifted窗内10条（12-22）中2条融资线索（Quantum Systems/SAP-Pigment）经官方PR+多源替代链核验入账（Sifted正文页WAF 403同Starforge/Riverlane/Suprema先例），其余8条年度盘点/榜单类目排除；CBN窗内新增1条月度专栏《5 Interesting Startup Deals》（12-22T12:00Z）：5笔deals逐一比对台账——Starforge已在账（2026-11-26），SenseNet（11月）/Freckle（12月）/EarthEn（近日）/OS Benefits（近日）4笔均未入账且披露日期原文模糊→待回补线索+4；启明新增Vol.41周报（2026.12.22），企业融资栏目2条（士泽生物逾3亿元D轮/正序生物B轮金额未披露）经原始披露日核验分别为2026-12-16/2026-12-15均为窗外→待回补线索+2；Accel列表与上轮相同（连续第15次零产出）；NVCA Q3不变（第10次可达）；Techstars市值$316B→$319B页面指标修订留痕（第70个零产出日）。窗内新增2笔（equity 1+acquisition 1，均披露2026-12-22）、更正0笔、回补执行0笔、新增待回补线索6（累计24→30）；台账288→290笔；validate通过0疑似重复+7单测OK。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200（lastBuildDate 12-22T21:13:33Z）；窗内9条与REST API交叉核对完全一致无缺口；9条类目排除——Friend pendant $999/月订阅（产品定价）、AI agent意识讨论（分析）、SpaceX Starship首次一箭双回收（运营里程碑）、Uber×WeRide伦敦扩展（合作扩展）、Cognition Devin登录iPhone/iPad（产品发布，Exclusive但无融资）、FTC诉Roblox（法律）、Meta Muse社交互连（产品）、加密战争分析（分析）、印度非营利反垄断投诉Muse（监管）；窗内零新增。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "https://sifted.eu/feed",
+   "accepted_event_ids": [
+    "quantum-systems-20261222-equity",
+    "sap-pigment-20261222-acquisition"
+   ],
+   "notes": "RSS 200（lastBuildDate刷新12-23T00:02:25GMT）；窗内10条（12-22）：2条融资线索入账——Quantum Systems $11bn估值融资（正文403→官方PR+Tech.eu全文+Reuters/TNW替代链高置信）、SAP收购Pigment约$3bn（正文403→SAP官方PR全文+CNBC/Axios价格交叉高置信）；其余8条年度盘点/榜单类目排除（decacorns列表、国债基础设施brnd赞助内容、2026金融科技最活跃投资者榜、18家fintech to watch、15人年度人物榜、17家AI制造 to watch、2026独角兽背后投资者榜、机器人最活跃投资者榜）；连续零产出终结。窗内新增2笔。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuildDate仍12-18T20:53Z，脱钩留痕持续）；窗内新增1条12-22T12:00:40Z月度专栏《5 Interesting Startup Deals You May Have Missed》：SenseNet $43M Series B/Idealist Capital领投（'last month announced'=11月披露，窗外）、Starforge €6.6M pre-seed（已在账starforge-20261126-equity一致）、Freckle $6.7M含seed/Reach Capital领投（'this month'=12月，日期不明）、EarthEn $4.2M seed/Transition VC领投（'recently'）、OS Benefits $3.3M seed/Artemis Fund领投（'recently'）——除Starforge外4笔均未入账且披露日期原文模糊→待回补线索+4（累计24→28）；12-21 M&A统计稿4笔巨额线索维持登记。事件口径窗内零新增。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable 200成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11），无apparent新条目；窗内零新增（连续第15次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；12/2026组新增1条：《启明周报Vol.41 2026.12.22》全文readable 200核验——企业融资栏目2条：士泽生物（XellSmart）逾3亿元D轮（上海国投先导+深创投联合领投、启明追加；界面新闻/投资界/投中网/证券时报核验原始披露2026-12-16窗外）、正序生物（CorrectSequence）B轮金额未披露（博裕/联新/凯风/孚腾/礼来亚洲/诚通科创/浦东创投/国君创投/启明等；IT桔子12-14、张通社/科创板日报/医药魔方12-15核验窗外）→均按线索规则登记待回补+2（累计28→30）；其余8条为合作/产品/临床动态非融资；融资动态按窗口口径零新增（连续第26次）；中国窗口依赖启明单一入口持续。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第10次可达；Q3 2026 PitchBook-NVCA Venture Monitor快照不变（年初至今$515.8B、Q3 $98.4B/5,012笔、AI占82.7%、$500M+基金占募资78.1%、Q3仅18家IPO、992家独角兽$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；目录指标：合并市值$316B→$319B（页面指标修订留痕）、独角兽30不变、总融资$58B不变、创始人加速计数11,172不变；连续第70个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-23T00:09:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "per_event",
+   "accepted_event_ids": [
+    "quantum-systems-20261222-equity",
+    "sap-pigment-20261222-acquisition"
+   ],
+   "notes": "事件级核验路径5次：①quantum-systems.com官方域名确认→官方PR页（fetch工具403，检索快照引文+Tech.eu全文逐字转载双向核验）②tech.eu全文200核验（CFO/co-CEO引语、最终关闭2027Q1初）③news.sap.com官方PR全文readable 200核验（排他谈判/条款未披露/2027H1交割/co-CEO留任）④CNBC/Axios价格口径交叉（$3B约数）⑤启明Vol.41两笔融资原始披露日核验（窗外→线索登记，不执行回补级核验）。窗内新增2笔。"
+  }
+ ]
+}
