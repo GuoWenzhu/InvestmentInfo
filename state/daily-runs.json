@@ -1331,6 +1331,24 @@
    "report_path": "reports/2026-12-23-daily.md",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-23T00:2xZ，comment 01a2a03e-5a8d-7ddf-9deb-80eb3e8a561f）；同Issue不重复发布。窗口（2026-12-22T00:04:52Z-2026-12-23T00:04:46Z）新增2笔（Quantum Systems D轮扩展首关@$11B估值金额未披露/SAP-Pigment约$3bn排他收购官宣status-proposed，均披露2026-12-22高置信，Sifted发现→官方一手核验，两篇Sifted正文WAF 403同先例）、更正0、回补执行0、待回补线索+6共30项（CBN月度专栏4笔：SenseNet/Freckle/EarthEn/OS Benefits日期原文模糊；启明Vol.41两笔：士泽生物逾3亿D轮12-16/正序生物B轮12-15多源定日窗外）；8入口全部成功（TC 9条feed+REST交叉一致全排除/Sifted 6次零产出终结/CBN lastBuildDate脱钩留痕/Accel 15次/启明26次/NVCA第10次可达/Techstars市值316B→319B修订留痕第70个零产出日处置待授权）；30天口径104笔披露93笔89.4%约$90.2B Top1 48.7% Top5 74.7%；validate valid=true 290笔+1前轮已复核疑似重复组+7单测OK；processed-urls 1646→1655；main主提交0012f74（完整SHA 0012f74c7e2b7707898eb67b98d2ecf064e1eff2）已推送（e095e95..0012f74），回执提交随后。",
    "publication_comment_id": "01a2a03e-5a8d-7ddf-9deb-80eb3e8a561f"
+  },
+  {
+   "date": "2026-12-24",
+   "run_key": "2026-12-24",
+   "issue_id": "01a2a55d-52d1-7bfa-904f-0cc97bff0053",
+   "issue_identifier": "TECH-253",
+   "event_ids": [
+    "terra-security-20261223-acquisition",
+    "sonosilicon-20261223-equity-a1",
+    "sonosilicon-20261223-equity-a2"
+   ],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-23T00:04:46Z",
+   "window_end": "2026-12-24T00:04:46Z",
+   "report_path": "reports/2026-12-24-daily.md",
+   "publication_note": "",
+   "publication_comment_id": null
   }
  ]
 }

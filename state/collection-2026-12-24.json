@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a2a55d-52d1-7bfa-904f-0cc97bff0053",
+ "issue_identifier": "TECH-253",
+ "collected_at": "2026-12-24T00:10:00+00:00",
+ "window_start": "2026-12-23T00:04:46Z",
+ "window_end": "2026-12-24T00:04:46Z",
+ "window_note": "标准48小时窗口（2026-12-23T00:04:46Z-2026-12-24T00:04:46Z），与上轮（TECH-250）window_end无缝衔接。窗内为美东周二12-23全天（平安夜前夕）。8入口全部成功读取零失败（TC feed与REST API首抓均瞬时失败、重试成功，留痕）：TC窗内6条feed与WordPress REST API交叉核对完全一致无滚动缺口，5条类目排除+1条并购线索入账；Sifted窗内4条新增（12-23）全部分析/年度盘点类目排除（AI-raising-billions分析/欧洲新基金年度盘点/赛道排名/20大股权交易年度榜）；CBN窗内新增1条12-23年度统计稿（5 Charts）排除——文中点名交易核对：Isomorphic $5B Series C已在账一致、SpaceX-Cursor $60B已登记待回补线索（TECH-247），无新线索；启明窗内新增'启明星'荷声科技条目（北京12-23发布，上轮扫描后）→A1/A2双轮公告按dedup规则拆分2笔入账；Accel列表与上轮相同（连续第16次零产出）；NVCA Q3不变（第11次可达）；Techstars指标全不变（$319B/30独角兽/$58B/11,172创始人，第71个零产出日）。窗内新增3笔（acquisition 1+equity 2，均披露2026-12-23）、更正0笔、回补执行0笔、新增待回补线索0（累计30）；台账290→293笔；validate valid=true，疑似重复候选2组：ramp组（前轮已复核）+sonosilicon A1/A2组（本轮双轮拆分规则复核为不同轮次、event_group_id关联不吞并）+7单测OK；processed-urls 1655→1668。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed首抓瞬时失败→重试200成功（lastBuildDate 12-23T23:04:49Z）；REST API首抓aborted→重试200成功；窗内6条与REST API（per_page=20）交叉核对完全一致无缺口：5条类目排除（Altman联邦AI安全机构提议=政策评论、Tesla Cybercab首交付=产品里程碑、Anthropic agent运营特稿=特稿、Cloudflare 3000%攻击响应=数据报告、Lucid工厂=独家特稿）+1条并购线索入账（PANW收购Terra Security，12-23T18:12Z）→官方PR核验高置信入账。窗内新增1笔。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（lastBuildDate刷新12-24T00:02:13GMT）；窗内4条新增（12-23）全部类目排除：AI公司融巨额但产品少人用=分析观点、2026欧洲新基金全list=年度盘点（基金募集类年份汇总非新披露）、2026突破赛道排名=盘点、欧洲年度20大股权交易=年度榜单（大额交易均在账）；零新增（连续第1次零产出，上轮终结后重启计数）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200（lastBuildDate仍12-18T20:53Z，脱钩留痕持续）；窗内新增1条12-23T12:00:37Z年度统计稿《These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026》：纯统计口径排除；点名交易逐一核对台账——Isomorphic Labs $5B Series C（11月）已在账一致、SpaceX-Cursor $60B已在待回补线索（TECH-247登记）、公共公司并购统计（$224B/48笔$1B+）为聚合口径无离散新线索→零新增（连续第6次）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable 200成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11）；窗内零新增（连续第16次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200；窗内新增'启明星|荷声科技连续完成A1、A2两轮融资，启明创投领投A1轮'（发布于北京12-23白天，上轮08:09扫描后出现，位列Vol.41之上）→领投方官方稿全文核验+sonosilicon.com官方域名核验+界面/投资界/36氪/投中网/智东西/经济观察网/Dealroom多源同日交叉，双轮公告拆分入账2笔（A1启明领投+A2吉利资本领投——A2领投为5源媒体一致口径、启明官方稿仅'共同参与'差异留痕）；其余条目与上轮相同（Vol.41两条融资线索维持窗外待回补登记）。窗内新增2笔。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第11次可达；Q3 2026快照不变（年初至今$515.8B、Q3 $98.4B/5,012笔、AI占82.7%、$500M+基金占募资78.1%、Q3仅18家IPO、992家独角兽$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；指标：合并市值$319B、独角兽30、总融资$58B、创始人11,172——全部不变；连续第71个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-24T00:10:00+00:00",
+   "status": "accepted_event",
+   "evidence_url": "per_event",
+   "notes": "事件级核验4次全部成功：paloaltonetworks.com官方域名PR全文readable 200（intent to acquire/条款未披露/FY2027Q3交割/Arora与Peled引语）；terra.security官方域名核验200（Agentic Offensive Security Platform/Terra Platform™/TORCH与标的业务一致；terrasecurity.com为无关域名ClouDNS博客已排除）；sonosilicon.com官方域名核验200（荷声科技|Sonosilicon/Sino-Dutch合资与融资稿一致）；启明新闻室官方稿（领投方一手）全文200。窗内新增3笔。"
+  }
+ ]
+}

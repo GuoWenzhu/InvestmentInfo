@@ -865,3 +865,11 @@
 {"investor_id": "jan-oberhauser", "name": "Jan Oberhauser（个人）", "aliases": [], "parent_id": null}
 {"investor_id": "karri-saarinen", "name": "Karri Saarinen（个人）", "aliases": [], "parent_id": null}
 {"investor_id": "vlad-yatsenko", "name": "Vlad Yatsenko（个人）", "aliases": [], "parent_id": null}
+{"investor_id": "geely-capital", "name": "吉利资本（Geely Capital）", "aliases": ["吉利控股资本"], "parent_id": null}
+{"investor_id": "smic-juyuan", "name": "中芯聚源（SMIC Capital）", "aliases": ["中芯聚源私募基金"], "parent_id": null}
+{"investor_id": "danlu-capital", "name": "丹麓资本（Danlu Capital）", "aliases": [], "parent_id": null}
+{"investor_id": "shuimu-vc", "name": "水木创投（Shuimu Venture Capital）", "aliases": [], "parent_id": null}
+{"investor_id": "jiacheng-capital", "name": "嘉程资本（Jiacheng Capital）", "aliases": [], "parent_id": null}
+{"investor_id": "zhuopu-capital", "name": "拙朴投资（Zhuopu Investment）", "aliases": [], "parent_id": null}
+{"investor_id": "delian-capital", "name": "德联资本（Delian Capital）", "aliases": [], "parent_id": null}
+{"investor_id": "aix-guanggu", "name": "艾克斯光谷（Aix Guanggu）", "aliases": [], "parent_id": null}
