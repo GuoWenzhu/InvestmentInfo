@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a2aa83-6e89-7480-b4fd-b2b3e1338c0b",
+ "issue_identifier": "TECH-256",
+ "collected_at": "2026-12-25T00:10:00+00:00",
+ "window_start": "2026-12-24T00:04:46Z",
+ "window_end": "2026-12-25T00:10:00Z",
+ "window_note": "标准窗口（2026-12-24T00:04:46Z-2026-12-25T00:10:00Z），与上轮（TECH-253）window_end无缝衔接。窗内为美东周三12-24（平安夜，假日效应）。8入口全部成功读取零失败：TC窗内6条（12-24）与WordPress REST API交叉核对完全一致无滚动缺口，6条全部类目排除（评论×2/产品评测×1/法律和解×1/产品集成×1/法院裁决×1）零新增；Sifted窗内2条（12-24）均为年度盘点/Siftmas回顾类目排除零新增；CBN feed 200但lastBuildDate仍12-18T20:53Z脱钩留痕持续，顶部条目与上轮相同（12-23统计稿/12-22月度专栏均已处理）窗内零新增（连续第7次）；Accel列表与上轮相同（最新仍12-11 TravelPlus IPO评论）零新增（连续第17次）；启明新闻室无窗内新增（顶部仍荷声科技12-23已入账，Vol.41等维持窗外待回补登记）零新增；NVCA页面200连续第12次可达，Q3快照不变；Techstars静态目录200，合并市值指标$319B→$320B（Yahoo Finance每日公开估值漂移，修订留痕，非事件），其余指标不变（30独角兽/$58B/11,172创始人），连续第72个零产出日。窗内新增0笔、更正0笔、回补执行0笔、新增待回补线索0（累计30）。台账293笔不变；零事件为真实零（全部入口成功读取），非采集失败。processed-urls 1668→1676。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200一次成功（lastBuildDate 12-24T22:33:17Z）；REST API（wp-json/wp/v2/posts per_page=20）200一次成功，20条与feed交叉核对完全一致无缺口。窗内6条（均12-24）全部类目排除：①OpenAI'反资本主义诗人'AI agent辩护=评论观点；②Maven Pet宠物项圈评测=产品评测；③'Why tech made us feel insane this year'=年末评论；④Roblox $75M德州儿童安全诉讼和解=法律和解支付非融资；⑤Things待办应用接入ChatGPT/Claude=产品集成公告；⑥荷兰法院禁售Meta智能眼镜=法院裁决。零新增。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200一次成功（lastBuildDate刷新12-25T00:01:46GMT）；窗内2条新增（12-24）全部类目排除：Sifted 2026年度预测回顾=年度盘点、12 Days of Siftmas 2026战绩回顾=年度盘点；零新增（连续第2次零产出）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200一次成功（lastBuildDate仍12-18T20:53Z，脱钩留痕持续）；顶部条目与上轮完全相同（12-23'5 Charts'统计稿/12-22月度专栏均已处理排除）——窗内零新增条目（连续第7次）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable 200一次成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11）；窗内零新增（连续第17次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200一次成功；无窗内新增——顶部仍为荷声科技A1/A2条目（北京12-23，上轮已拆分入账），其后Vol.41（12-22，两条融资线索维持窗外待回补登记）等条目与上轮相同；零新增（上轮accepted后首次零产出）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第12次可达；Q3 2026快照不变（$515.8B/Q3 $98.4B/5,012笔/AI 82.7%/$500M+基金78.1%/18 IPO/992独角兽$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；指标：合并市值$319B→$320B（页面注明'Source: Public company valuations updated daily from Yahoo Finance API'，公开持仓每日估值漂移，修订留痕非事件）、独角兽30、总融资$58B、创始人11,172均不变；连续第72个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-25T00:10:00+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "notes": "窗内零新增事件，无事件级核验触发（per-event来源不适用可达性计数）。"
+  }
+ ]
+}

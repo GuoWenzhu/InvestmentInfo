@@ -1349,6 +1349,20 @@
    "report_path": "reports/2026-12-24-daily.md",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-24T00:14:48Z，comment 01a2a566-8232-729d-aff2-757ed4ef6549）；同Issue不重复发布。窗口（2026-12-23T00:04:46Z-2026-12-24T00:04:46Z）新增3笔（terra-security-20261223-acquisition约$550M约数官方未披露/sonosilicon-20261223-equity-a1启明领投/sonosilicon-20261223-equity-a2吉利资本领投媒体五源口径差异留痕，双轮拆分event_group_id关联）、更正0、回补执行0、待回补线索+0累计30；8入口全部成功（TC feed与REST API首抓瞬时失败重试成功留痕；Sifted/CBN/Accel/NVCA零产出；Techstars第71个零产出日）；30天口径100笔披露87笔87.0%约$37.2B Top1 26.9% Top5 59.1%（窗口推移算术效应：11-23端移出Zscaler $43.9B/Decart $7.5B）；validate valid=true 293笔+疑似重复候选2组（ramp前轮已复核+sonosilicon A1/A2双轮拆分复核）+7单测OK；processed-urls 1655→1668；main主提交e69554f9f08182bd221f942452d36d9296ff1334已推送（e2a60ef..e69554f），回执提交随后。",
    "publication_comment_id": "01a2a566-8232-729d-aff2-757ed4ef6549"
+  },
+  {
+   "date": "2026-12-25",
+   "run_key": "2026-12-25",
+   "issue_id": "01a2aa83-6e89-7480-b4fd-b2b3e1338c0b",
+   "issue_identifier": "TECH-256",
+   "event_ids": [],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-24T00:04:46Z",
+   "window_end": "2026-12-25T00:10:00+00:00",
+   "report_path": "reports/2026-12-25-daily.md",
+   "publication_comment_id": null,
+   "publication_note": "报告已验证并准备交付；零事件日如实报告（8入口全部成功零失败，美东12-24平安夜窗内零新增）。发布回执以对应Issue最终评论为准，重试必须先查评论。"
   }
  ]
 }
