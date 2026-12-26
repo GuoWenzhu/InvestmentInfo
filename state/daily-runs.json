@@ -1363,6 +1363,20 @@
    "report_path": "reports/2026-12-25-daily.md",
    "publication_comment_id": "01a2aa87-10c6-72f9-ab4d-dbb13b385fa4",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-25T00:08:27Z，comment 01a2aa87-10c6-72f9-ab4d-dbb13b385fa4）；同Issue不重复发布。窗口（2026-12-24T00:04:46Z-2026-12-25T00:10:00Z）零事件日：8入口全部成功零失败（美东12-24平安夜），TC窗内6条+Sifted窗内2条全部类目排除（含Roblox $75M法律和解/荷兰法院裁决等非融资类目），Accel连续17次/启明上轮accepted后首次/CBN连续7次/Techstars连续72次零产出；零新增0更正0回补，待回补线索累计30；台账293笔不变；validate valid=true+2组前轮已复核候选+7单测OK；30天口径98笔披露85笔86.7%约$37.1B Top1 27.5% Top5 60.6%；processed-urls 1668→1676；main主提交5c6588f84f2b58884ceb390a1d8172a949c9ab23已推送（30ccf6b..5c6588f），回执提交随后。"
+  },
+  {
+   "date": "2026-12-26",
+   "run_key": "2026-12-26",
+   "issue_id": "01a2afa9-c8f2-7d93-9701-1230ec8d1c87",
+   "issue_identifier": "TECH-259",
+   "event_ids": [
+    "blackwall-20261020-equity"
+   ],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-25T00:10:00Z",
+   "window_end": "2026-12-26T00:09:53+00:00",
+   "report_path": "reports/2026-12-26-daily.md"
   }
  ]
 }

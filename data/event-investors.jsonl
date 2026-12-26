@@ -1368,3 +1368,7 @@
 {"event_id": "earendil-20261221-equity", "investor_id": "jan-oberhauser", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
 {"event_id": "earendil-20261221-equity", "investor_id": "karri-saarinen", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
 {"event_id": "earendil-20261221-equity", "investor_id": "vlad-yatsenko", "role": "participant", "investment_amount": null, "currency": "USD", "evidence_ids": ["earendil-official-1", "earendil-tc-1"]}
+{"event_id": "blackwall-20261020-equity", "investor_id": "avp", "role": "lead", "investment_amount": null, "currency": "UNK", "evidence_ids": ["blackwall-tc-1"]}
+{"event_id": "blackwall-20261020-equity", "investor_id": "dawn-capital", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["blackwall-tc-1"]}
+{"event_id": "blackwall-20261020-equity", "investor_id": "mmc-ventures", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["blackwall-tc-1"]}
+{"event_id": "blackwall-20261020-equity", "investor_id": "tera-ventures", "role": "participant", "investment_amount": null, "currency": "UNK", "evidence_ids": ["blackwall-tc-1"]}

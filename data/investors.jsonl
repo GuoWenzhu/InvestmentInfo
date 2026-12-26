@@ -873,3 +873,7 @@
 {"investor_id": "zhuopu-capital", "name": "拙朴投资（Zhuopu Investment）", "aliases": [], "parent_id": null}
 {"investor_id": "delian-capital", "name": "德联资本（Delian Capital）", "aliases": [], "parent_id": null}
 {"investor_id": "aix-guanggu", "name": "艾克斯光谷（Aix Guanggu）", "aliases": [], "parent_id": null}
+{"investor_id": "avp", "name": "AVP", "aliases": [], "parent_id": null}
+{"investor_id": "dawn-capital", "name": "Dawn Capital", "aliases": [], "parent_id": null}
+{"investor_id": "mmc-ventures", "name": "MMC Ventures", "aliases": [], "parent_id": null}
+{"investor_id": "tera-ventures", "name": "Tera Ventures", "aliases": [], "parent_id": null}

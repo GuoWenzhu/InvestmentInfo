@@ -1,0 +1,69 @@
+{
+ "issue_id": "01a2afa9-c8f2-7d93-9701-1230ec8d1c87",
+ "issue_identifier": "TECH-259",
+ "collected_at": "2026-12-26T00:09:53+00:00",
+ "window_start": "2026-12-25T00:10:00Z",
+ "window_end": "2026-12-26T00:09:53+00:00",
+ "window_note": "标准窗口（2026-12-25T00:10:00Z-2026-12-26T00:09:29Z），与上轮（TECH-256）window_end无缝衔接。窗内为美东周四12-25（圣诞节）。8入口全部成功读取零失败。窗内新增事件0笔；TC窗内2条（12-25）逐篇核验：①'A look back at the European unicorns of 2026'=年度盘点（2026欧洲57家新晋独角兽综述），点名交易逐一与台账核对——项目覆盖期内（≥10-09）在账：fractile 11-11/genesis-ai 11-17/modelml 11-17/aikido 12-03/daytona 10-23/conduct 12-10（TC 12-10原文回读确认即conduct-20261210-equity $100M）✓，未在账1笔：Blackwall $100M @$2.2B（10-20，TC原文全文核读+官网blackwall.com首页公告横幅交叉一致）→按10-24轮CB缺口补录先例执行历史回补blackwall-20261020-equity（historical_backfill=true，高置信，4家新投资人登记）；1-9月点名交易在项目覆盖起点10-09之前，不登记回补线索；②'2026 was the year AI pace-quitting'=评论观点排除。Sifted窗内零新增（顶部2条仍12-24已处理条目，lastBuildDate刷新12-26T00:03:15GMT）；CBN feed 200但lastBuildDate仍12-18T20:53Z脱钩留痕持续，顶部条目与上轮相同，窗内零新增（连续第8次）；Accel列表与上轮相同（最新仍12-11 TravelPlus IPO评论）零新增（连续第18次）；启明新闻室无窗内新增（顶部仍荷声科技12-23已入账；Vol.41两笔维持窗外待回补登记）零新增；NVCA页面200连续第13次可达，Q3快照不变；Techstars静态目录200，合并市值$320B→$321B（Yahoo Finance每日估值漂移，修订留痕非事件），其余指标不变（30独角兽/$58B/11,172创始人），连续第73个零产出日。窗内新增0笔、更正0笔、回补执行1笔（blackwall-20261020-equity，台账293→294）、新增待回补线索0（累计30；Blackwall由线索直接执行故不新增登记）。processed-urls 1676→1680（+4：TC盘点排除+pace-quitting排除+Blackwall TC原文accepted+官网accepted_event_evidence；32入口条目刷新）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200一次成功（lastBuildDate 12-25T23:44:59Z）+WordPress REST API 200一次成功，20条与feed交叉核对完全一致无缺口。窗内2条新增（均12-25）全部类目排除：①欧洲独角兽2026年度盘点（点名交易逐一与台账核对：覆盖期内6笔在账一致，Blackwall 10-20缺口→经TC原文+官网交叉执行历史回补；1-9月交易在覆盖起点前不登记）；②'pace-quitting'年度评论。窗内零新增事件，回补1笔经盘点回溯发现（记company_official/回溯核验路径）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200一次成功（lastBuildDate刷新12-26T00:03:15GMT）；顶部条目与上轮相同（12-24两条年度盘点已处理），窗内零新增（连续第3次零产出）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "feed 200一次成功（lastBuildDate仍12-18T20:53Z，脱钩留痕持续）；顶部条目与上轮完全相同——窗内零新增条目（连续第8次）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "页面200一次成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11）；窗内零新增（连续第18次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200一次成功；无窗内新增——顶部仍荷声科技A1/A2条目（北京12-23，已入账），其后启明观点×5/Vol.41（12-22，两笔融资线索维持窗外待回补登记）等与上轮相同；零新增（连续第2次）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第13次可达；Q3 2026快照不变（$515.8B/Q3 $98.4B/5,012笔/AI 82.7%/$500M+基金78.1%/18 IPO/992独角兽$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；指标：合并市值$320B→$321B（页面注明Source: Yahoo Finance API每日公开估值漂移，修订留痕非事件）、独角兽30、总融资$58B、创始人11,172均不变；连续第73个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-26T00:09:53+00:00",
+   "status": "accepted",
+   "evidence_url": "https://blackwall.com/",
+   "accepted_event_ids": [
+    "blackwall-20261020-equity"
+   ],
+   "notes": "事件级核验触发1次：TC独角兽盘点回溯发现Blackwall 10-20缺口→官方域名blackwall.com核验200（标题'Blackwall – Cybersecurity, Bot Protection & Web Security'与TC业务描述一致），首页公告横幅'Blackwall raises $100M at $2.2B valuation'与TC原文交叉一致→高置信回补入账；blackwall.io为新西兰无关公司，排除留痕。"
+  }
+ ]
+}
