@@ -1373,10 +1373,12 @@
     "blackwall-20261020-equity"
    ],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-25T00:10:00Z",
    "window_end": "2026-12-26T00:09:53+00:00",
-   "report_path": "reports/2026-12-26-daily.md"
+   "report_path": "reports/2026-12-26-daily.md",
+   "publication_comment_id": "01a2afaf-ec56-7c8a-80b7-54c767b666b6",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-26T00:11:11Z，comment 01a2afaf-ec56-7c8a-80b7-54c767b666b6）；同Issue不重复发布。窗口（2026-12-25T00:10:00Z-2026-12-26T00:09:29Z）窗内零新增零更正（美东12-25圣诞节），回补执行1笔：blackwall-20261020-equity（TC欧洲独角兽年度盘点点名核对台账缺口发现，10-20披露，Series C $100M@$2.2B估值，AVP领投/Dawn/MMC/Tera跟投，官网blackwall.com首页公告横幅与TC全文交叉一致高置信，historical_backfill=true，台账293→294），待回补线索累计30不变；8入口全部成功零失败（TC窗内2条12-25全部类目排除：年度盘点+评论；Sifted/CBN/Accel/启明零产出；NVCA第13次可达；Techstars第73个零产出日，市值$320B→$321B估值漂移留痕）；validate valid=true 294笔+2组前轮已复核候选+7单测OK；30天口径97笔披露84笔86.6%约$37.1B Top1 27.0% Top5 59.3%（窗口推移算术效应+集中度口径统一重算说明，上轮27.5%/60.6%对应约$36.3B基数差0.8B已留痕）；processed-urls 1676→1680；main主提交e47d08eb6f71be87b89c873ab6e745bfb27f88f4已推送（44fdd79..e47d08e），回执提交随后。"
   }
  ]
 }
