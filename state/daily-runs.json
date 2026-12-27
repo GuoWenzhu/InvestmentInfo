@@ -1387,12 +1387,12 @@
    "issue_identifier": "TECH-263",
    "event_ids": [],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-26T00:10:00Z",
    "window_end": "2026-12-27T00:10:33+00:00",
    "report_path": "reports/2026-12-27-daily.md",
-   "publication_comment_id": null,
-   "publication_note": null
+   "publication_comment_id": "01a2b4d7-f933-76e7-b9e0-f78e4057a160",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-27T00:13:02Z，comment 01a2b4d7-f933-76e7-b9e0-f78e4057a160）；同Issue不重复发布。窗口（2026-12-26T00:10:00Z-2026-12-27T00:10:33Z）窗内零新增零更正零回补（美东12-26圣诞次日），待回补线索累计30不变；8入口全部成功零失败（TC窗内5条12-26全部类目排除：安全报道/评论/研究新闻/Battlefield名录×2；Sifted/CBN/Accel/启明零产出；NVCA第14次可达；Techstars第74个零产出日）；validate valid=true 294笔+2组前轮已复核候选+7单测OK；30天口径11-27..12-26 96笔披露83笔86.5%约37.1B Top1 27.0% Top5 59.3%（窗口推移算术效应，移出starforge €6.6M移入0）；processed-urls 1680→1685；main主提交c0d35a448e1451ea8969e83377afe4641c8a84f0已推送（8592ad6..c0d35a4），回执提交随后。"
   }
  ]
 }
