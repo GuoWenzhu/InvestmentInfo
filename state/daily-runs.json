@@ -1415,11 +1415,12 @@
    "issue_identifier": "TECH-269",
    "event_ids": [],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-28T00:06:40Z",
    "window_end": "2026-12-29T00:07:58+00:00",
    "report_path": "reports/2026-12-29-daily.md",
-   "publication_note": "待发布：窗口（2026-12-28T00:06:40Z-2026-12-29T00:07:58Z）窗内零新增零更正零回补（美东周日19:06-周一19:05年末假期周），待回补线索+2（CBN年度记录盘点稿点名：OpenAI $122B Series G三月/Mistral $3.5B Series D九月）累计32；8入口全部成功零失败（TC窗内9条12-28全部类目排除；Sifted/Accel/启明融资零产出；CBN年度统计稿排除；NVCA第16次可达；Techstars第76个零产出日）；validate valid=true 294笔+2组前轮已复核候选+7单测OK；30天口径11-29..12-28与上轮完全一致（两端边界日均无披露事件）96笔披露83笔86.5%约37.1B Top1 27.0% Top5 59.3%；processed-urls 1693→1702。"
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-29T00:09:32Z，comment 01a2bf21-8093-7f39-adf4-ca0e9164f366）；同Issue不重复发布。窗口（2026-12-28T00:06:40Z-2026-12-29T00:07:58Z）窗内零新增零更正零回补（美东周日19:06-周一19:05年末假期周），待回补线索+2（CBN年度记录盘点稿点名：OpenAI $122B Series G三月/Mistral $3.5B Series D九月）累计32；8入口全部成功零失败（TC窗内9条12-28全部类目排除；Sifted/Accel/启明融资零产出；CBN年度统计稿排除；NVCA第16次可达；Techstars第76个零产出日）；validate valid=true 294笔+2组前轮已复核候选+7单测OK；30天口径11-29..12-28与上轮完全一致（两端边界日均无披露事件）96笔披露83笔86.5%约37.1B Top1 27.0% Top5 59.3%；processed-urls 1693→1702；main主提交1de7563d507b38db748297573b87648a55ecece4已推送（44322d0..1de7563），回执提交随后。",
+   "publication_comment_id": "01a2bf21-8093-7f39-adf4-ca0e9164f366"
   }
  ]
 }
