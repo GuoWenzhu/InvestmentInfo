@@ -1407,6 +1407,19 @@
    "report_path": "reports/2026-12-28-daily.md",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-28T00:07:28Z，comment 01a2b9f9-3fc9-7e42-9733-dac8b76047b1）；同Issue不重复发布。窗口（2026-12-27T00:10:33Z-2026-12-28T00:06:40Z）窗内零新增零更正零回补（美东周末假日静默延续），待回补线索累计30不变；8入口全部成功零失败（TC窗内8条12-27全部类目排除：政策/产品盘点/法律/AI安全政策/安全×2/Battlefield名录×2；Sifted/CBN/Accel/启明零产出；NVCA第15次可达；Techstars第75个零产出日）；validate valid=true 294笔+2组前轮已复核候选+7单测OK；30天口径11-28..12-27与上轮完全一致（两端边界日均无披露事件，样本集合不变）96笔披露83笔86.5%约37.1B Top1 27.0% Top5 59.3%；processed-urls 1685→1693；main主提交e03c2f798f908dff534627a1cfaa565c8a0636a9已推送（e4b2482..e03c2f7），回执提交随后。",
    "publication_comment_id": "01a2b9f9-3fc9-7e42-9733-dac8b76047b1"
+  },
+  {
+   "date": "2026-12-29",
+   "run_key": "2026-12-29",
+   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "issue_identifier": "TECH-269",
+   "event_ids": [],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-28T00:06:40Z",
+   "window_end": "2026-12-29T00:07:58+00:00",
+   "report_path": "reports/2026-12-29-daily.md",
+   "publication_note": "待发布：窗口（2026-12-28T00:06:40Z-2026-12-29T00:07:58Z）窗内零新增零更正零回补（美东周日19:06-周一19:05年末假期周），待回补线索+2（CBN年度记录盘点稿点名：OpenAI $122B Series G三月/Mistral $3.5B Series D九月）累计32；8入口全部成功零失败（TC窗内9条12-28全部类目排除；Sifted/Accel/启明融资零产出；CBN年度统计稿排除；NVCA第16次可达；Techstars第76个零产出日）；validate valid=true 294笔+2组前轮已复核候选+7单测OK；30天口径11-29..12-28与上轮完全一致（两端边界日均无披露事件）96笔披露83笔86.5%约37.1B Top1 27.0% Top5 59.3%；processed-urls 1693→1702。"
   }
  ]
 }

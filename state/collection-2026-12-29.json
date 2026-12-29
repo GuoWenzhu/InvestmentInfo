@@ -1,0 +1,66 @@
+{
+ "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+ "issue_identifier": "TECH-269",
+ "collected_at": "2026-12-29T00:07:58+00:00",
+ "window_start": "2026-12-28T00:06:40Z",
+ "window_end": "2026-12-29T00:07:58+00:00",
+ "window_note": "标准窗口（2026-12-28T00:06:40Z-2026-12-29T00:07:58+00:00），与上轮（TECH-266）window_end无缝衔接。窗内为美东周日19:06至周一19:05（12-28/12-29年末假期周，周一美东为节后首个工作日）。8入口全部成功读取零失败（CBN feed curl直抓403、换用fetch工具200成功读取全文，留痕）。窗内新增事件0笔；TC窗内9条（均12-28周一美东）feed与WordPress REST API（按PT时区after=2026-12-27T16:06:00/before=2026-12-28T16:30:00）交叉核对完全一致无滚动缺口，9条全部类目排除：①AI安全漏洞2027展望=安全分析评论；②word-guessing游戏与AI控制研究新闻（OpenAI/Anthropic）；③Megaspeed新加坡刑事指控=法律动态；④OpenAI roadmap创始人评论；⑤听写设备新年盘点=产品盘点；⑥Hinge约会App Gen Z策略=产品/营销新闻；⑦⑧Startup Battlefield 200年度精选名录×2（电商/零售/营销/娱乐/媒体16家+网络安全/政府/法律/监管20家）=目录收录；⑨储能2026年度回顾=行业分析。CBN窗内新增1条12-28T12:00:34Z年度记录盘点稿《From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026》=年度统计稿排除；点名离散交易逐一核对台账：Isomorphic $5B Series C已在账一致（isomorphic-20261117-equity）、SpaceX-Cursor $60B已在待回补线索（TECH-247）、OpenAI $122B Series G（3月）与Mistral $3.5B Series D（9月）未入账且未登记→按12-22年度盘点先例登记待回补线索+2（累计32）；Anthropic $91.6B IPO（11月）为IPO退出类型、非本项目融资台账类型留痕不登记；聚合口径（$800B+总额/AI $600B+/30笔$1B+ A/B/C/429笔$100M+早期/防务$39B/加州$435B）无离散新线索；lastBuildDate仍2026-12-18T20:53Z脱钩留痕持续（第11次）。Sifted窗内零新增（lastBuildDate刷新2026-12-29T00:01:53GMT，顶部仍12-24两条已处理条目，连续第6次零产出）；Accel列表与上轮相同（最新仍12-11 TravelPlus IPO评论，连续第21次零产出）；启明新闻室顶部新增1条12月荣誉条目（荣获清科2026年股权投资年度6项排名=荣誉榜单非融资）排除，荷声科技A1/A2（已入账）与Vol.41（士泽/正序两笔维持窗外待回补登记）等与上轮相同，融资零新增（连续第5次）；NVCA页面200连续第16次可达，Q3 2026快照不变；Techstars静态目录200，指标与上轮完全一致（合并市值$321B/30独角兽/$58B/11,172创始人），连续第76个零产出日。窗内新增0笔、更正0笔、回补执行0笔、新增待回补线索2（累计32）。台账294笔不变。processed-urls 1693→1702（+9：TC窗内9条排除；32入口条目时间戳刷新）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "notes": "feed 200一次成功（lastBuildDate 12-28T23:22:51Z）+WordPress REST API 200一次成功，窗内9条与feed交叉核对完全一致无缺口。9条（均12-28周一美东）全部类目排除：①AI安全漏洞2027展望=安全分析；②word-guessing游戏AI控制=研究新闻；③Megaspeed新加坡刑事指控=法律动态；④OpenAI roadmap评论=评论；⑤听写设备盘点=产品盘点；⑥Hinge Gen Z策略=产品新闻；⑦⑧Battlefield 200名录×2（电商零售16家+网安政府法律20家）=目录；⑨储能年度回顾=分析。窗内零新增事件（连续第11次零产出）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200一次成功（lastBuildDate刷新2026-12-29T00:01:53GMT）；顶部条目与上轮相同（12-24两条已处理），最新条目仍早于窗口起点，窗内零新增（连续第6次零产出）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "curl直抓403（UA拦截）→fetch工具200成功读取全文（留痕）。lastBuildDate仍2026-12-18T20:53Z（脱钩留痕持续第11次）。窗内新增1条12-28T12:00:34Z年度记录盘点稿：年度统计稿排除；点名离散交易逐一核对台账——Isomorphic $5B已在账一致、SpaceX-Cursor $60B已在待回补线索（TECH-247）、OpenAI $122B Series G（3月）/Mistral $3.5B Series D（9月）未入账未登记→待回补线索+2（累计32）；Anthropic $91.6B IPO为IPO类型非台账类型留痕；聚合口径无离散新线索→事件零新增（连续第11次）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable 200一次成功；列表条目与上轮完全相同——最新仍TravelPlus IPO评论（12-11）；窗内零新增（连续第21次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200一次成功；顶部新增1条荣誉条目（启明创投荣获清科2026年股权投资年度6项排名）=荣誉榜单类目排除；融资条目无窗内新增——荷声科技A1/A2（12-23已入账）、Vol.41（士泽生物/正序生物两笔维持窗外待回补登记）等与上轮相同；零新增（连续第5次）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "页面200连续第16次可达；Q3 2026快照不变（$515.8B/Q3 $98.4B/5,012笔/AI 82.7%/$500M+基金78.1%/18 IPO/992独角兽$5.7T）；季度统计源无事件影响。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；指标与上轮完全一致：合并市值$321B、独角兽30、总融资$58B、创始人11,172（无新增修订留痕）；连续第76个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-29T00:07:58+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "notes": "窗内零新增事件，无事件级核验触发（per-event来源不适用可达性计数）。"
+  }
+ ]
+}
