@@ -1,0 +1,72 @@
+{
+ "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+ "issue_identifier": "TECH-272",
+ "collected_at": "2026-12-30T00:26:37+00:00",
+ "window_start": "2026-12-29T00:07:58Z",
+ "window_end": "2026-12-30T00:04:50Z",
+ "window_note": "标准窗口（2026-12-29T00:07:58Z-2026-12-30T00:04:50Z），与上轮（TECH-269）window_end无缝衔接；Issue口径回看48小时（2026-12-28T00:04:50Z起）中12-28T00:04-00:07时段已由TECH-269窗口覆盖并经台账与processed-urls去重。窗内为美东周一19:07至周二19:04（年末假期周）。8入口中7成功、NVCA失败1：TC feed curl两次连接失败（exit 35）第三次200成功（lastBuildDate 12-30T00:02:31Z）+WordPress REST API 200交叉核对窗内9条完全一致无滚动缺口；Sifted feed 200（lastBuildDate刷新2026-12-30T00:06:22GMT）；CBN feed curl直抓本轮200成功（146KB，UA浏览器头，与上轮fetch工具路径并列留痕），lastBuildDate仍2026-12-18T20:53Z脱钩留痕持续（第12次）；Accel readable 200；启明页面200+Vol.42周报页200；Techstars静态目录200（指标$321B→$319B修订留痕，30独角兽/$58B/11,172不变）；NVCA连续5次失败（curl 000/403/000+fetch工具2次失败）→network_failure记录、连续失败1（未达观察门槛3）。窗内新增事件1笔：Future Ventures第五期基金（Fund V）关账$275M资本承诺（TC 12-29T19:44:30Z Connie Loizos特稿全文核验，feed+REST双通道一致，官网future.ventures 200核验，Chip Dispatch/Dealroom/TokenPost/AIFUC同日转引一致→高置信；fundraising类型，超额认购、LP延续>90%、回报主力SpaceX含xAI约9x/$7B利润口径），台账294→295笔。窗内排除：TC窗内9条中8条类目排除（Meta首席AI官调查报道/年度scoops回顾/XPeng CEO机器人评论/核电SMR行业分析/AI成本2027预测分析/Battlefield 200名录×2=目录收录）+Nvidia常青投资名录（2025年1月首发、2026年12月更新版）：名录类排除但点名交易逐一核对台账——Cognition $3B 12-03/Fal $1.3B 11-03/Baseten $3B 12-03已在账一致，OpenAI $122B（3月）/Mistral €3B（9月）/SpaceX-Cursor $60B（8月）已在待回补线索，Anthropic $30B（2月股权）/xAI $20B（1月股权）/Crusoe $3.9B Series F（9月@$30.9B）/Hugging Face←Nvidia $12.93B并购（9月）未入账未登记且为年度记录级→待回补线索+4；名录其余2026年点名交易（Fireworks $1.51B 7月/Skild $1.4B 1月/Wayve $1.2B 2月/River AI $1.1B 8月/Flapping $1B 10月/AMI Labs ~$1B 3月/Ineffable $1.1B/Humans& $480M 1月/Firmus $505M 4月/Hark $700M 5月/Recursive $650M 5月/ElevenLabs $500M 2月/Neura ~$1.4B/Kumo AI并购>$400M 6月等）为覆盖期前历史或中额，留痕不逐笔登记（名录URL已入processed-urls可追溯）；Sifted窗内1条年度M&A统计榜《The most active acquirers of European startups in 2026》（704 exits同比-21%，Mistral/Legora各5笔小额并购）统计稿排除，正文WAF 403（同Starforge/Riverlane先例）经feed+检索摘要核对无≥$1B离散新并购点名；CBN窗内1条《The Southeast's Share Of US Venture Funding Has Shrunk To A Pittance》（12-29T12:00:23Z Joanna Glasner）区域聚合统计稿排除（正文JS加载仅得标题/作者/dek：Q4东南部份额约1%历史新低），无离散交易点名；启明Vol.42周报（2026-12-29）企业融资栏目1条：因时科技C3轮数亿元人民币（启明追加）——原始披露2026-12-25（观点网/新浪财经/智东西/机器人前瞻12-25当天'今天宣布'报道，DoNews 12-27/盖世12-28转引；2月C1+C2合计数亿元、10月股改）→窗外+覆盖期内垂直渠道缺口（12-25官宣当日8入口无一覆盖）→待回补线索+1；Vol.42其余9条（文远知行-Uber伦敦/海博思创德国7GWh/德琪医药$20M里程碑/原力灵机DM1-Flash/梅卡曼德相机/天鹜科技平台/觅蜂科技RoboColiseum/先通医药获批/格博生物IND）均为合作/里程碑/产品/监管类目排除；Accel列表与上轮相同（9条，最新仍TravelPlus IPO评论12-11，连续第22次零产出）。窗内新增1笔、更正0笔、回补执行0笔、新增待回补线索5（累计37）。台账294→295笔。processed-urls 1702→1714（+12：TC窗内9条[8排除+1入账]+Nvidia名录+CBN统计稿+Sifted统计榜+启明Vol.42[重合1条]；7入口条目时间戳刷新，NVCA失败不留入口条目）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "accepted_event_ids": [
+    "future-ventures-20261229-fund"
+   ],
+   "notes": "feed curl两次连接失败（exit 35）第三次200成功（lastBuildDate 12-30T00:02:31Z）+REST API 200交叉一致（窗内9条无缺口）。窗内入账1笔：Future Ventures Fund V $275M关账（12-29T19:44:30Z特稿全文核验，官网future.ventures 200+多源同日转引→高置信）。其余8条类目排除：Meta首席AI官调查报道/年度scoops回顾/XPeng CEO评论/核电SMR分析/AI成本2027预测/Battlefield名录×2/Nvidia常青名录（名录排除但点名核对→待回补线索+4：Anthropic $30B 2月/xAI $20B 1月/Crusoe $3.9B 9月/HF←Nvidia $12.93B并购9月；Cognition/Fal/Baseten已在账一致）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "notes": "RSS 200（lastBuildDate刷新2026-12-30T00:06:22GMT）。窗内新增1条12-29T05:00:38GMT年度M&A统计榜（704 exits同比-21%，Mistral/Legora各5笔小额并购、最大退出归外国买家）=统计稿排除；正文WAF 403（同Starforge/Riverlane先例）经feed+检索摘要核对，无≥$1B离散新并购点名；窗内零新增（连续第7次零产出）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "notes": "curl直抓本轮200成功（146KB，浏览器UA，与上轮fetch工具路径并列留痕）。lastBuildDate仍2026-12-18T20:53Z脱钩留痕持续（第12次）。窗内新增1条12-29T12:00:23Z《The Southeast's Share Of US Venture Funding Has Shrunk To A Pittance》（Joanna Glasner）=区域聚合统计稿排除（正文JS加载仅得标题/作者/dek：Q4东南部份额约1%历史新低），无离散交易点名→事件零新增（连续第13次）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "notes": "readable 200一次成功；列表条目与上轮完全相同（9条，最新仍TravelPlus IPO评论12-11）；窗内零新增（连续第22次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "notes": "页面200+Vol.42周报页200。窗内新增Vol.42（2026-12-29）：企业融资栏目1条因时科技C3轮数亿元（启明追加）——原始披露2026-12-25（观点网/新浪/智东西/机器人前瞻12-25当天报道）→窗外+覆盖期垂直渠道缺口→待回补线索+1（累计37）；其余9条合作/里程碑/产品/监管类目排除；融资零新增（连续第6次）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "network_failure",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "notes": "连续5次失败：curl 000（exit 28超时）/403/000+fetch工具raw失败2次+readable中止→network_failure，连续失败0→1（未达观察门槛3，维持enabled）；Q3 2026快照以上轮为准（$515.8B/Q3 $98.4B/5,012笔）。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "notes": "静态目录200；指标修订留痕：合并市值$321B→$319B（页面侧回调，30独角兽/$58B/11,172创始人不变）；连续第77个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-30T00:26:37+00:00",
+   "status": "success",
+   "evidence_url": "https://future.ventures",
+   "accepted_event_ids": [
+    "future-ventures-20261229-fund"
+   ],
+   "notes": "事件级核验触发1次：future.ventures官网域名核验200（Future Ventures Fund V事件公司身份核验路径，per-event来源）。"
+  }
+ ]
+}

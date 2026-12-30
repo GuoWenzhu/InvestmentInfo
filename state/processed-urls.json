@@ -16415,65 +16415,65 @@
    "canonical_url": "https://techcrunch.com/feed/",
    "source_id": "techcrunch",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-29T00:07:58+00:00",
-   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 6,
    "last_issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
-   "reason": "入口读取成功（TECH-269窗口批次；feed 200 lastBuildDate 12-28T23:22:51Z；REST API 200交叉一致无缺口；窗内9条全部类目排除）"
+   "reason": "入口读取成功（TECH-272窗口批次；feed curl两次失败第三次200 lastBuildDate 12-30T00:02:31Z+REST API 200交叉一致窗内9条无缺口；窗内入账1笔）"
   },
   {
    "url": "https://sifted.eu/feed",
    "canonical_url": "https://sifted.eu/feed",
    "source_id": "sifted",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-29T00:07:58+00:00",
-   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 6,
    "last_issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
-   "reason": "入口读取成功（TECH-269窗口批次；RSS 200 lastBuildDate刷新2026-12-29T00:01:53GMT；窗内零新增）"
+   "reason": "入口读取成功（TECH-272窗口批次；RSS 200 lastBuildDate 12-30T00:06:22GMT；窗内1条统计榜排除）"
   },
   {
    "url": "https://news.crunchbase.com/feed/",
    "canonical_url": "https://news.crunchbase.com/feed/",
    "source_id": "crunchbase_news",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-29T00:07:58+00:00",
-   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 6,
    "last_issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
-   "reason": "入口读取成功（TECH-269窗口批次；curl 403→fetch工具200留痕；lastBuildDate仍12-18T20:53Z脱钩；窗内1条年度记录盘点稿排除）"
+   "reason": "入口读取成功（TECH-272窗口批次；curl直抓200 146KB；lastBuildDate仍12-18T20:53Z脱钩持续第12次；窗内1条区域统计稿排除）"
   },
   {
    "url": "https://www.accel.com/news",
    "canonical_url": "https://www.accel.com/news",
    "source_id": "accel",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-29T00:07:58+00:00",
-   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 6,
    "last_issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
-   "reason": "入口读取成功（TECH-269窗口批次；readable 200；列表与上轮相同，连续第21次零产出）"
+   "reason": "入口读取成功（TECH-272窗口批次；readable 200；列表与上轮相同连续第22次零产出）"
   },
   {
    "url": "https://www.qimingvc.com/cn/newsroom",
    "canonical_url": "https://www.qimingvc.com/cn/newsroom",
    "source_id": "qiming",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-29T00:07:58+00:00",
-   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 6,
    "last_issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
-   "reason": "入口读取成功（TECH-269窗口批次；页面200；顶部新增清科排名荣誉条目排除；融资零新增）"
+   "reason": "入口读取成功（TECH-272窗口批次；页面200+Vol.42周报200；因时科技C3线索+1）"
   },
   {
    "url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
@@ -16493,13 +16493,13 @@
    "canonical_url": "https://www.techstars.com/portfolio",
    "source_id": "techstars",
    "first_collected_at": "2026-12-15T00:07:00+00:00",
-   "last_collected_at": "2026-12-29T00:07:58+00:00",
-   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
    "event_id": null,
    "status": "entrypoint_ok",
    "revision": 6,
    "last_issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
-   "reason": "入口读取成功（TECH-269窗口批次；静态目录200；指标与上轮完全一致，第76个零产出日）"
+   "reason": "入口读取成功（TECH-272窗口批次；静态目录200；指标$321B→$319B修订留痕，第77个零产出日）"
   },
   {
    "url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol40-20261215",
@@ -18576,11 +18576,158 @@
    "event_id": null,
    "status": "excluded_not_financing",
    "reason": "窗内类目排除（TECH-269）：行业年度分析（储能2026回顾），非融资；pubDate 2026-12-28T14:04:00+00:00"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "canonical_url": "https://techcrunch.com/2026/12/30/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "调查报道（Meta首席AI官私下言论 vs 官方叙事），非融资（12-30T00:02:26Z，窗内）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "年度scoops回顾（新闻盘点），非融资（12-29T23:23:56Z）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "高管评论（XPeng CEO人形机器人观点），非融资（12-29T20:15Z）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "常青投资名录（2025年1月首发、2026年12月更新）=名录/目录类排除；点名交易逐一核对台账：Cognition $3B 12-03/Fal $1.3B 11-03/Baseten $3B 12-03已在账一致，OpenAI $122B 3月/Mistral €3B 9月/SpaceX-Cursor $60B 8月已在待回补线索；Anthropic $30B 2月股权/xAI $20B 1月股权/Crusoe $3.9B Series F 9月@$30.9B/Hugging Face←Nvidia $12.93B并购9月→待回补线索+4；其余2026点名（Fireworks $1.51B 7月/Skild $1.4B 1月/Wayve $1.2B 2月/River AI $1.1B 8月/Flapping $1B 10月/AMI Labs ~$1B 3月/Ineffable $1.1B/Humans& $480M 1月/Firmus $505M 4月/Hark $700M 5月/Recursive $650M 5月/ElevenLabs $500M 2月/Neura ~$1.4B/Kumo AI并购>$400M 6月等）覆盖期前历史或中额留痕不逐笔登记"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "行业分析（核电SMR功率趋势），非融资（12-29T16:17Z）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "Startup Battlefield 200名录（物流/工业18家），目录收录不生成融资事件（12-29T16:00Z）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "行业预测分析（AI成本2027），非融资（12-29T15:45Z）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "Startup Battlefield 200名录（企业/HR/招聘31家），目录收录不生成融资事件（12-29T15:00Z）"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "canonical_url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "source_id": "techcrunch",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": "future-ventures-20261229-fund",
+   "status": "accepted_event",
+   "revision": 1,
+   "reason": "窗内入账：Future Ventures第五期基金（Fund V）关账$275M资本承诺（12-29T19:44:30Z Connie Loizos特稿全文核验；feed+REST双通道一致；官网future.ventures 200；Chip Dispatch/Dealroom/TokenPost/AIFUC同日转引一致→高置信；fundraising类型）；同文SpaceX-Cursor $60B口径与在册待回补线索一致（TECH-247）"
+  },
+  {
+   "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+   "canonical_url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+   "source_id": "crunchbase_news",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "区域聚合统计稿（12-29T12:00:23Z Joanna Glasner：Q4东南部份额约1%历史新低）无离散交易点名；正文JS加载仅得标题/作者/dek，聚合口径无事件影响"
+  },
+  {
+   "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+   "canonical_url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+   "source_id": "sifted",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "年度M&A统计榜（12-29T05:00:38GMT：2026年704笔退出同比-21%但金额更高；Mistral/Legora各5笔小额并购；最大退出归非欧洲买家）统计稿排除；正文WAF 403（同Starforge/Riverlane/Quantum Systems先例）经feed+检索摘要核对无≥$1B离散新并购点名"
+  },
+  {
+   "url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol42-20261229",
+   "canonical_url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E5%91%A8%E6%8A%A5-%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E6%8A%95%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A6%81%E9%97%BB%E5%8D%81%E6%9D%A1-vol42-20261229",
+   "source_id": "qiming",
+   "first_collected_at": "2026-12-30T00:26:37+00:00",
+   "last_collected_at": "2026-12-30T00:26:37+00:00",
+   "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+   "event_id": null,
+   "status": "excluded_not_event",
+   "revision": 1,
+   "reason": "启明周报Vol.42（2026-12-29）转载集锦排除；企业融资栏目1条：因时科技C3轮数亿元人民币（中国互联网投资基金+中金资本联合领投，长江资本/中互具身灵智/太平科创/苏州苏创/上海临科跟投，深创投/启明追投）——原始披露2026-12-25（观点网/新浪财经/智东西/机器人前瞻12-25当天'今天宣布'报道，DoNews 12-27/盖世12-28转引；2月C1+C2合计数亿元、10月股改）→窗外+覆盖期内垂直渠道缺口（12-25官宣当日8入口无一覆盖）→待回补线索+1（累计37）；其余9条（文远知行-Uber伦敦/海博思创德国7GWh/德琪$20M里程碑/原力灵机DM1-Flash/梅卡曼德相机/天鹜平台/觅蜂RoboColiseum/先通获批/格博IND）合作/里程碑/产品/监管类目排除"
   }
  ],
  "_meta": {
   "last_updated": "2026-12-29T00:07:58+00:00",
   "issue_id": "01a2bf1d-0eff-7585-b836-75a1922133a3",
   "note": "TECH-269窗内TC 9条（12-28）类目排除；8入口条目时间戳刷新32条；总数1693→1702"
- }
+ },
+ "last_updated": "2026-12-30T00:26:37+00:00",
+ "issue_id": "01a2c443-89d3-7093-8ab8-2df8c0db5a9e",
+ "note": "TECH-272窗内TC 9条（8排除+1入账FV Fund V $275M）+Nvidia名录/CBN统计稿/Sifted统计榜/启明Vol.42排除；7入口时间戳刷新（NVCA失败不留条目）；总数1702→1714"
 }
