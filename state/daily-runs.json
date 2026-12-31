@@ -1437,6 +1437,19 @@
    "report_path": "reports/2026-12-30-daily.md",
    "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2026-12-30T00:33Z，comment 01a2c45d-16ad-7e21-ae18-54f8cb8feb47）；同Issue不重复发布。窗口（2026-12-29T00:07:58Z-2026-12-30T00:04:50Z）窗内新增1笔（Future Ventures Fund V $275M，TC特稿全文+官网域名+多源同日转引→高置信）零更正零回补，待回补线索+5（Nvidia常青名录12月更新点名：Anthropic $30B 2月/xAI $20B 1月/Crusoe $3.9B 9月/HF←Nvidia $12.93B并购9月；启明Vol.42发现因时科技C3原始披露12-25垂直渠道缺口）累计37；7入口成功+NVCA失败（连续5次抓取失败，network_failure，连续失败1未达门槛）；validate valid=true 295笔+2组前轮已复核候选+7单测OK；30天口径11-30..12-29 97笔披露84笔86.6%约37.4B Top1 26.8% Top5 58.9%（移出11-30四笔移入Fund V一笔）；processed-urls 1702→1714；main主提交9a2e0b1231d30a07cea4cb98df21aed415812c16已推送（5e64b10..9a2e0b1），回执提交随后。备注：Multica API TLS握手间歇性超时贯穿本轮（GODEBUG=tlsmlkem=0+config disable_tls_mlkem均无效，curl复测为间歇性路径丢包），status与评论均经多次重试成功交付。",
    "publication_comment_id": "01a2c45d-16ad-7e21-ae18-54f8cb8feb47"
+  },
+  {
+   "date": "2026-12-31",
+   "run_key": "2026-12-31",
+   "issue_id": "01a2c969-c6b7-7853-9898-f7b673b57cf3",
+   "issue_identifier": "TECH-275",
+   "event_ids": [],
+   "revision": 1,
+   "status": "ready_for_delivery",
+   "window_start": "2026-12-30T00:04:50Z",
+   "window_end": "2026-12-31T00:04:42Z",
+   "report_path": "reports/2026-12-31-daily.md",
+   "publication_note": "待发布：验证通过后写入本报告并交付Issue评论。"
   }
  ]
 }

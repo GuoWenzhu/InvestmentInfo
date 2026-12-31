@@ -1,0 +1,74 @@
+{
+ "issue_id": "01a2c969-c6b7-7853-9898-f7b673b57cf3",
+ "issue_identifier": "TECH-275",
+ "collected_at": "2026-12-31T00:08:34+00:00",
+ "window_start": "2026-12-30T00:04:50Z",
+ "window_end": "2026-12-31T00:04:42Z",
+ "window_note": "标准窗口（2026-12-30T00:04:50Z-2026-12-31T00:04:42Z），与上轮（TECH-272）window_end无缝衔接；Issue口径回看48小时（2026-12-29T00:04:42Z起）中12-29T00:04-00:07时段已由TECH-272窗口覆盖并经台账与processed-urls去重。窗内为美东周二19:04至周三19:04（跨年夜，年末假期周最后一天）。8入口全部成功零失败：TC feed curl一次200（lastBuildDate 12-30T19:35:35Z）+WordPress REST API 200交叉核对窗内6条完全一致无滚动缺口；CBN feed curl直抓200（155KB），lastBuildDate仍2026-12-18T20:53Z脱钩留痕持续（第13次）；Sifted RSS 200（lastBuildDate刷新2026-12-31T00:02:06GMT）；Accel readable 200；启明页面200；NVCA本轮200恢复（连续5次抓取失败后首次可达，连续失败1→0清零，恢复确认需连续2次可达）；Techstars静态目录200（指标页侧再回调$319B→$315B修订留痕，$58B/11,172创始人不变）。窗内新增事件0笔、更正0笔、回补执行0笔、新增待回补线索+1（CBN年度M&A统计稿点名Kelonia Therapeutics $7B被Eli Lilly收购——台账无、线索无、金额为该稿最大非AI点名交易，超Crusoe $3.9B登记先例门槛）累计38；同稿其余点名逐一核对：SpaceX→Anysphere $60B/Nvidia→HF $12.9B/AMD→World Labs $8.2B/Stripe→OpenRouter $7.5B均为12-22既有线索一致，Mailchimp $3.68B在账一致（mailchimp-20261119-acquisition），Miro $1.36B（2026-09）/Airtable $1.29B为覆盖期前旧闻（已在Mailchimp台账证据留痕），ezCater $2.3B与10-12窗外点名金额一致；中额点名14笔（Merida $2.88B/Orna $2.4B/Ajax $2.3B/Curevo $1.5B/Taalas $2.9B/Fin $3.6B/Cresta $2.7B/Blacklane $1.1B/Ollin $2.2B/Firefly Bio $1B/Excellergy $2B/Myricx $1.1B/Empower $1.5B/Alif $1.35B）按12-30先例留痕不逐笔登记（统计稿无逐笔日期，URL已入processed-urls可追溯）。TC窗内6条全部类目排除（Kalshi分析评论/年度黑客盘点/地热2027分析/Oura Ring评测/Google Docs教程/Battlefield金融科技名录）。台账295笔不变。processed-urls 1714→1721（+7：TC窗内6条排除+CBN统计稿1条；Sifted/Accel/启明/Techstars/NVCA入口时间戳刷新）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "accepted_event_ids": [],
+   "notes": "feed curl一次200（17KB，lastBuildDate 12-30T19:35:35Z）+REST API 200交叉一致（窗内6条无缺口）。窗内零入账，6条全部类目排除：Kalshi结构分析（WSJ调查评论，无新融资事实；$1B轮次10-29已在账）/2026年度黑客breach盘点/地热2027电网分析/Oura Ring 5 vs RingConn Gen 3产品评测/Google Docs AI关闭教程/Battlefield 21家金融科技·房产科技·智慧城市名录（目录收录）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "accepted_event_ids": [],
+   "notes": "curl直抓200（155KB）。lastBuildDate仍12-18T20:53Z脱钩留痕持续（第13次）。窗内1条12-30T12:00:35Z《Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom》=年度M&A聚合统计稿排除（73笔≥$1B、同比+30.4%、披露总额$320B+）；全文可读，点名交易逐一核对台账→待回补线索+1（Kelonia $7B）；4笔AI巨额与Mailchimp/ezCater均在账或在线索一致；Miro/Airtable覆盖期前留痕；中额14笔留痕不逐笔登记→事件零新增（连续第14次）。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "accepted_event_ids": [],
+   "notes": "RSS 200（lastBuildDate刷新2026-12-31T00:02:06GMT）。窗内零新增条目（最新仍12-29T05:00:38GMT年度M&A统计榜，上轮已处理）（连续第8次零产出）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "accepted_event_ids": [],
+   "notes": "readable 200一次成功；列表条目与上轮完全相同（9条，最新仍TravelPlus IPO评论12-11）；窗内零新增（连续第23次零产出）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "accepted_event_ids": [],
+   "notes": "页面200。列表最新仍Vol.42（2026-12-29，上轮已处理）；邝子平AI投资观点稿12-22以来已在册（观点类目T4排除）；融资零新增（连续第7次）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success",
+   "evidence_url": "https://nvca.org/pitchbook-nvca-venture-monitor/",
+   "accepted_event_ids": [],
+   "notes": "curl 200一次成功（174KB）；Q3 2026快照与上轮在册一致（$515.8B/全年+Q3 $98.4B/基金$500M+占78.1%/992独角兽$5.7T）无新数据；连续失败1→0清零，恢复确认第1/2次（需连续2次可达才标记恢复）。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "accepted_event_ids": [],
+   "notes": "静态目录200；指标页侧再回调：合并市值$319B→$315B（修订留痕；$58B总融资/11,172创始人不变）；连续第78个成功采集日零产出（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2026-12-31T00:08:34+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "per_event",
+   "accepted_event_ids": [],
+   "notes": "窗内零新增事件，无事件级核验触发（per-event来源不适用可达性计数）。"
+  }
+ ]
+}
