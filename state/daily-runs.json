@@ -1458,12 +1458,12 @@
    "issue_identifier": "TECH-278",
    "event_ids": [],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2026-12-31T00:04:42Z",
    "window_end": "2027-01-01T00:04:28Z",
    "report_path": "reports/2027-01-01-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a2ce96-b1f0-782c-9161-11cdc5627b1a",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2027-01-01T00:11:51Z，comment 01a2ce96-b1f0-782c-9161-11cdc5627b1a）；同Issue不重复发布。窗口（2026-12-31T00:04:42Z-2027-01-01T00:04:28Z）窗内零新增零更正零回补（美东跨年夜12-31全天），待回补线索+1（TC年度独角兽名录点名Prometheus $12B Series B，JPMorgan Chase与BlackRock领投，June分组=覆盖期前）累计39；8入口全部成功零失败（NVCA连续可达2/2恢复确认完成；TC feed+REST双通道一致，feed缺1条厨房清单稿由REST补齐；Sifted文章页WAF-403按先例feed+检索摘要交叉核对，点名无新增：Isomorphic在账/Mistral线索一致/其余子规模；TC窗内6条全排除：名录点名核对→41条台账匹配一致+Oct-Dec组18条≤$400M子规模留痕为覆盖限制）；validate valid=true 295笔+2组前轮已复核候选+7单测OK；30天口径12-02..12-31 81笔披露70笔86.4%约35.5B Top1 28.2% Top5 62.0%（移出12-01十二笔披露9笔约1.53B，12-31无新增）；processed-urls 1721→1729；main主提交bde393191cfe4ef2a82e721198237081f9399c58已推送（aea1e3c..bde3931），回执提交随后。"
   }
  ]
 }
