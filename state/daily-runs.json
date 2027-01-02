@@ -1472,12 +1472,12 @@
    "issue_identifier": "TECH-281",
    "event_ids": [],
    "revision": 1,
-   "status": "ready_for_delivery",
+   "status": "delivered",
    "window_start": "2027-01-01T00:04:28Z",
    "window_end": "2027-01-02T00:04:27Z",
    "report_path": "reports/2027-01-02-daily.md",
-   "publication_comment_id": null,
-   "publication_note": "报告已验证并准备交付；发布回执以对应Issue最终评论为准，重试必须先查评论。"
+   "publication_comment_id": "01a2d3bb-b9e7-74d7-b9ea-67c5424663a5",
+   "publication_note": "已交付Issue评论并附日报/采集日志/Git追踪附件（2027-01-02T00:10:34+00:00，comment 01a2d3bb-b9e7-74d7-b9ea-67c5424663a5）；同Issue不重复发布。窗口（2027-01-01T00:04:28Z-2027-01-02T00:04:27Z）窗内零新增零更正零回补零新线索（美东跨年夜后段+元旦全天）；上轮TECH-278漏采稿补处理（TC FAA-ASI认股权证分析稿，双通道日期时移型漏采留痕，非融资事件，ASI $325M Series C在账一致）；6入口成功+NVCA详情页403×2经首页替代入口完成采集（连续失败保持0，连续可达3）；TC窗内3条全排除；validate valid=true 295笔+2组前轮已复核候选+7单测OK；30天口径12-03..01-01 75笔披露66笔88.0%约34.0B Top1 29.4% Top5 64.7%（移出12-02六笔披露4笔约1.51B，12-31/01-01无新增）；processed-urls 1729→1732；main主提交1b842b2a35942835c4782efb3ae4ea150b64e331已推送（de3932a..1b842b2），回执提交随后。"
   }
  ]
 }
