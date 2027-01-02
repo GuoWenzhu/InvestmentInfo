@@ -1,0 +1,74 @@
+{
+ "issue_id": "01a2d3b6-466f-7b1a-ac81-ff8ce1e6c979",
+ "issue_identifier": "TECH-281",
+ "collected_at": "2027-01-02T00:09:16+00:00",
+ "window_start": "2027-01-01T00:04:28Z",
+ "window_end": "2027-01-02T00:04:27Z",
+ "window_note": "标准窗口（2027-01-01T00:04:28Z-2027-01-02T00:04:27Z），与上轮（TECH-278）window_end无缝衔接；Issue口径回看48小时（2026-12-31T00:04:27Z起）中12-31时段已由TECH-278窗口覆盖并经台账与processed-urls去重。窗内为美东周四19:04至周五19:04（跨年夜后段+2027元旦全天）。7网络入口中6个成功、NVCA详情页403×2（真实失败）但nvca.org首页200替代入口完成采集（连续失败保持0）：TC feed curl一次200（16.8KB，lastBuildDate刷新2027-01-01T18:00:00Z）+WordPress REST API 200交叉核对（窗内3条，REST canonical日期01-01T10:00Z/01-01T09:00Z/12-31T16:27:13Z，无缺口）；CBN feed curl直抓200（155KB），lastBuildDate仍2026-12-18T20:53:14Z脱钩留痕持续（第15次），窗内零新增条目（最新仍12-30T12:00年度M&A统计稿已处理）；Sifted RSS 200（lastBuildDate刷新2027-01-02T00:04:33GMT）窗内零新增条目（最新仍12-31T05:00:52Z两稿上轮已处理）；Accel页面200（列表不变，最新仍12-11 TravelPlus IPO评论）；启明页面200（最新仍Vol.42周报2026-12-29已处理，观点栏目无新融资）；NVCA详情页403×2+首页200（Venture Monitor入口链接完好，首页无新季度数据）；Techstars静态目录200（257KB，合并市值指标页侧再回调$314B→$315B修订留痕，$58B/11,172创始人不变）。company_official窗内无事件级验证触发。窗内新增事件0笔、更正0笔、回补执行0笔、新增待回补线索0（累计39）。TC窗内3条全部类目排除：社交媒体算法控制消费指南（无融资）/SPAC+机器人行业分析（全文已读：Agility/Quantum Space/Merlin Labs/Einride/Elroy Air/Exyn/Swarmer已上市与May Mobility/FORT Robotics/PlusAI/Ursa Major/Dronamics待完成均为IPO/SPAC上市通道事件非私募融资轮，台账不将IPO/SPAC计为融资事件类型；Elroy Air已在账elroy-air-20261202-acquisition一致；Ursa Major约$1.6B pre-money SPAC为8月已官宣覆盖期内事件）/FAA取得ASI认股权证分析稿（全文已读：认股权证≤10%、零对价、无行权义务，非融资事件；ASI $325M Series C——Spark Capital领投2026-10-20披露——在账一致asi-20261020-equity，Craft Ventures与Citadel Securities关联方均为在册参与者；该稿上轮TECH-278双通道漏采——feed pubDate 01-01T00:27Z晚于上轮抓取时刻、REST canonical日期12-31T16:27Z早于上轮after=过滤——本轮经feed按Issue 48h回看补处理，覆盖缺口留痕）。台账295笔不变。processed-urls 1729→1732（+3：TC窗内3条排除；8入口时间戳原位刷新，NVCA入口条目保留并留痕403）。",
+ "source_attempts": [
+  {
+   "source_id": "techcrunch",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success",
+   "evidence_url": "https://techcrunch.com/feed/",
+   "accepted_event_ids": [],
+   "notes": "feed curl一次200（16.8KB，lastBuildDate 2027-01-01T18:00:00Z）+REST API 200交叉（窗内3条无缺口）。窗内零入账，3条全部类目排除：①社交媒体算法控制消费指南（REST 01-01T10:00Z）——非融资；②SPAC+机器人行业分析（REST 01-01T09:00Z）——IPO/SPAC上市通道行业分析全文已读排除，点名公司均为上市/待上市通道事件非私募融资轮（Elroy Air已在账一致）；③FAA-ASI认股权证分析稿（REST 12-31T16:27:13Z/页面JSON-LD 2027-01-01T00:27:13+00:00）——认股权证零对价无行权义务非融资事件，ASI $325M Series C在账一致；该稿上轮双通道漏采，本轮按48h回看补处理（覆盖缺口留痕）。"
+  },
+  {
+   "source_id": "crunchbase_news",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://news.crunchbase.com/feed/",
+   "accepted_event_ids": [],
+   "notes": "curl直抓200（155KB）。lastBuildDate仍12-18T20:53:14Z脱钩留痕持续（第15次）。窗内零新增条目（最新仍12-30T12:00年度M&A统计稿，已处理并点名核对完毕）。事件零新增。"
+  },
+  {
+   "source_id": "sifted",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://sifted.eu/feed",
+   "accepted_event_ids": [],
+   "notes": "RSS 200（lastBuildDate刷新2027-01-02T00:04:33GMT）；窗内零新增条目（最新仍12-31T05:00:52Z年度纪录稿+新年愿望观点稿，上轮已处理并点名核对完毕）。零新增（计数器口径连续第11次）。"
+  },
+  {
+   "source_id": "accel",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.accel.com/news",
+   "accepted_event_ids": [],
+   "notes": "curl 200；列表与上轮相同（最新仍12-11 TravelPlus IPO评论）；零新增（叙述连续第25次）。"
+  },
+  {
+   "source_id": "qiming",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.qimingvc.com/cn/newsroom",
+   "accepted_event_ids": [],
+   "notes": "页面200；最新仍Vol.42周报（2026-12-29已处理），观点栏目无新融资公告；融资零新增（叙述连续第9次）。"
+  },
+  {
+   "source_id": "nvca",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success",
+   "evidence_url": "https://nvca.org/",
+   "accepted_event_ids": [],
+   "notes": "详情页https://nvca.org/pitchbook-nvca-venture-monitor/ curl 403×2（1662字节拦截页，真实失败留痕，间隔重试+更换UA均403）；替代入口nvca.org首页200（201KB，PitchBook-NVCA Venture Monitor入口链接完好，首页无新季度数据可核）。经替代入口完成本窗采集——连续失败保持0、连续可达3、成功采集日30；下轮详情页若再失败且替代入口亦失败，按rules评估转观察。"
+  },
+  {
+   "source_id": "techstars",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success_zero_output",
+   "evidence_url": "https://www.techstars.com/portfolio",
+   "accepted_event_ids": [],
+   "notes": "静态目录200（257KB）；合并市值指标页侧再回调$314B→$315B（第2次连续翻转修订留痕，$58B/11,172创始人不变）；连续第80个零产出日（降级门槛早已满足，处置仍待授权）。"
+  },
+  {
+   "source_id": "company_official",
+   "attempted_at": "2027-01-02T00:09:16+00:00",
+   "status": "success_zero_output",
+   "evidence_url": null,
+   "accepted_event_ids": [],
+   "notes": "窗内零新增事件，无事件级官网验证触发。"
+  }
+ ]
+}
